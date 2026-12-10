@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Vérification de certificat | Monicasa</title>
+<meta name="description" content="Vérification de l’authenticité des certificats de formation délivrés par CEPROLANG et Monicasa.">
+<meta name="theme-color" content="#24282B">
+<link rel="icon" type="image/svg+xml" href="img/icon-blue.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&amp;display=swap">
+<style>
+:root{
+  --ink:#24282B; --blue:#00BAE1; --blue-hover:#00A8CC;
+  --g85:#404346; --g70:#5E6164; --g25:#C1C2C4; --g12:#E0E1E1;
+  --paper:#FFFFFF; --mist:#F3F4F4; --blue-soft:#E3F7FC;
+  --font:'Poppins',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);font-weight:400;font-size:16px;line-height:1.65;min-height:100vh;display:flex;flex-direction:column}
+.wrap{width:100%;max-width:720px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.site{border-bottom:1px solid var(--g12);padding-block:14px}
+header.site a{display:inline-block;line-height:0}
+header.site img{height:44px;width:auto;display:block}
+main{flex:1;padding-block:48px 64px}
+.eyebrow{margin:0 0 10px;font-size:.78rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--g70)}
+h1{margin:0 0 16px;font-size:clamp(1.8rem,5vw,2.5rem);line-height:1.15;font-weight:600;letter-spacing:-.02em;text-wrap:balance}
+.intro{margin:0 0 32px;font-size:1.05rem;color:var(--g85);max-width:60ch}
+.card{border:1px solid var(--g25);border-radius:24px 24px 4px 24px;background:var(--paper);padding:28px}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:20px}
+.field label{font-weight:500;font-size:.95rem}
+.field input{font:inherit;font-size:1rem;color:var(--ink);background:var(--paper);border:1px solid var(--g25);border-radius:12px;padding:12px 14px;width:100%}
+.field input:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px var(--blue-soft)}
+.hint{font-size:.84rem;color:var(--g70);margin:0}
+.btn{font:inherit;font-weight:600;font-size:1rem;color:var(--ink);background:var(--blue);border:0;border-radius:999px;padding:14px 32px;cursor:pointer;transition:background .15s}
+.btn:hover{background:var(--blue-hover)}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn[disabled]{opacity:.6;cursor:wait}
+#result{margin-top:24px}
+.ok{background:var(--blue-soft);border:1px solid var(--blue);border-radius:18px;padding:24px}
+.ok h2{margin:0 0 16px;font-size:1.3rem;font-weight:600;letter-spacing:-.01em}
+.ok dl{margin:0;display:grid;gap:14px}
+.ok dt{font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--g70)}
+.ok dd{margin:2px 0 0;font-weight:500}
+.ko{background:var(--mist);border:1px solid var(--g25);border-radius:18px;padding:20px 24px}
+.ko p{margin:0;font-weight:500}
+@media (min-width:560px){
+  .ok dl{grid-template-columns:210px 1fr;gap:14px 20px}
+  .ok dd{margin:0}
+}
+.ok dd span{display:block}
+.ok dl > div.w{grid-column:1/-1}
+.ok .by{margin:0 0 18px;font-weight:500}
+footer{background:var(--ink);color:var(--g25);padding-block:28px;font-size:.88rem;line-height:1.6}
+footer p{margin:0}
+footer .priv{color:#fff;font-weight:500}
+footer a{color:var(--g25)}
+noscript p{margin:0 0 16px;font-weight:500}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap"><a href="/" aria-label="Monicasa, maison des langues — accueil"><img src="img/logo-wordmark.svg" alt="Monicasa" width="180" height="44"></a></div>
+</header>
+<main>
+  <div class="wrap">
+    <p class="eyebrow">Vérification</p>
+    <h1>Vérification de certificat</h1>
+    <p class="intro">Cette page permet de vérifier l’authenticité des certificats de formation délivrés par CEPROLANG et Monicasa.</p>
+    <noscript><p>JavaScript est nécessaire pour effectuer la vérification.</p></noscript>
+    <form class="card" id="vf" autocomplete="off" novalidate>
+      <div class="field">
+        <label for="q">Numéro de référence complet ou nom complet du titulaire</label>
+        <input type="text" id="q" name="q" maxlength="120" required spellcheck="false" autocomplete="off" aria-describedby="q-hint">
+        <p class="hint" id="q-hint">Référence complète inscrite sur le certificat (par exemple CPL/CERT-ELE/002/P07-09/2026) ou nom complet du titulaire. Les majuscules et les accents n’ont pas d’importance.</p>
+      </div>
+      <button class="btn" type="submit" id="go">Vérifier</button>
+    </form>
+    <div id="result" role="status" aria-live="polite"></div>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <p class="priv">Aucune donnée personnelle n’est publiée sur cette page.</p>
+    <p>© 2026 Monicasa, maison des langues · <a href="mailto:info@monicasa.ca">info@monicasa.ca</a></p>
+  </div>
+</footer>
+<script>
+(function(){
+'use strict';
+var ENDPOINT='https://script.google.com/macros/s/AKfycbxUmpR4Z0LPJ4Et9cZODZ1l620bTZ7UPvjkrEP-VAz16sFNqxlIQpBu2P27E2h2ljxicQ/exec';
+var ISSUERS={
+  CEPROLANG:{short:'CEPROLANG',name:'CENTRE D’ENSEIGNEMENT PROFESSIONNEL DES LANGUES (CEPROLANG)',contact:'NEQ 3381294456 · Tél. : 438 812-6767'},
+  MONICASA:{short:'Monicasa',name:'Monicasa, maison des langues inc.',contact:'NEQ 1182706102 · info@monicasa.ca'}
+};
+var FORM='Professeurs d’espagnol langue étrangère';
+var DUR='40 heures (30 h théorico-pratiques + 10 h de stage supervisé)';
+var MSG_KO='Aucun certificat ne correspond à ces informations.';
+var MSG_DOWN='Le service de vérification est momentanément indisponible. Réessayez dans un instant.';
+
+function el(tag,cls,text){
+  var n=document.createElement(tag);
+  if(cls){n.className=cls;}
+  if(text!==undefined){n.textContent=text;}
+  return n;
+}
+var form=document.getElementById('vf'),
+    qEl=document.getElementById('q'),
+    goEl=document.getElementById('go'),
+    out=document.getElementById('result');
+
+function clearResult(){out.textContent='';}
+function showKo(msg){
+  clearResult();
+  var box=el('div','ko');
+  box.appendChild(el('p',null,msg));
+  out.appendChild(box);
+}
+function showOk(rec,typedName){
+  clearResult();
+  var iss=ISSUERS[String(rec.e||'CEPROLANG').toUpperCase()]||ISSUERS.CEPROLANG;
+  var box=el('div','ok');
+  box.appendChild(el('h2',null,'✓ Certificat valide'));
+  box.appendChild(el('p','by','Ce certificat a été émis par '+iss.short+'.'));
+  var dl=el('dl');
+  var rows=[['Référence',rec.r]];
+  if(typedName){rows.push(['Titulaire',typedName]);}
+  rows.push(
+    ['Formation',rec.f||FORM],
+    ['Durée totale minimale',DUR],
+    ['Modalité',rec.m],
+    ['Période',rec.p],
+    ['Date de délivrance',rec.d]
+  );
+  rows.forEach(function(r){
+    var g=el('div',(r[0]==='Référence'||r[0]==='Durée totale minimale')?'w':null);
+    g.appendChild(el('dt',null,r[0]));
+    g.appendChild(el('dd',null,r[1]));
+    dl.appendChild(g);
+  });
+  var g2=el('div','w');
+  g2.appendChild(el('dt',null,'Émis par'));
+  var dd=el('dd');
+  dd.appendChild(el('span',null,iss.name));
+  dd.appendChild(el('span',null,iss.contact));
+  g2.appendChild(dd);
+  dl.appendChild(g2);
+  box.appendChild(dl);
+  out.appendChild(box);
+}
+function cleanName(v){return v.replace(/\s+/g,' ').slice(0,120);}
+
+function remoteCheck(v){
+  var ctl=('AbortController' in window)?new AbortController():null;
+  var timer=ctl?setTimeout(function(){ctl.abort();},20000):null;
+  return fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({q:v}),redirect:'follow',signal:ctl?ctl.signal:undefined})
+    .then(function(r){return r.json();})
+    .then(function(d){
+      if(d&&d.ok&&d.rec){showOk(d.rec,d.byName?cleanName(v):null);}
+      else if(d&&d.rate){showKo(d.msg||MSG_KO);}
+      else{showKo(MSG_KO);}
+    })
+    .catch(function(){showKo(MSG_DOWN);})
+    .then(function(){if(timer){clearTimeout(timer);}});
+}
+
+function check(raw){
+  var v=String(raw||'').trim().slice(0,120);
+  if(!v){showKo('Veuillez saisir un numéro de référence ou un nom.');return Promise.resolve();}
+  return remoteCheck(v);
+}
+
+qEl.addEventListener('input',clearResult);
+form.addEventListener('submit',function(ev){
+  ev.preventDefault();
+  goEl.disabled=true;
+  check(qEl.value).then(function(){goEl.disabled=false;});
+});
+
+/* Ouverture depuis le code QR : ?ref=CPL-CERT-ELE-002-P07-09-2026 → résultat affiché directement. */
+try{
+  var p=new URLSearchParams(window.location.search).get('ref');
+  if(p){qEl.value=p.trim().slice(0,120);check(qEl.value);}
+}catch(e){}
+})();
+</script>
+</body>
+</html>
