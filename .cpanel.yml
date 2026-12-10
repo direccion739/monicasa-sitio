@@ -4,4 +4,4 @@ deployment:
     - export TESTPATH=/home/monicasa/prueba.monicasa.ca/
     - export LIVEPATH=/home/monicasa/public_html/
     - /bin/cp -R *.html *.js *.css *.xml *.txt en es img $TESTPATH
-    - /bin/cp -R *.html *.js *.css *.xml *.txt en es img $LIVEPATH
+    - /bin/cp -R real/. $LIVEPATH
