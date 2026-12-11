@@ -180,6 +180,65 @@ footer.lightfoot h4{color:var(--g70)}
 .hi-card:not([hidden]){animation:hiIn .3s ease}
 @keyframes hiIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.hi-card:not([hidden]){animation:none}}
+
+.vhero .vbg-text{width:100%}
+.event .btn.mlogo .mw img{height:1.45em;vertical-align:-.34em;margin-right:1px}
+
+.vhero .vbg-car img,.vhero .vbg-car{filter:saturate(1.12) contrast(1.05)}
+.vhero .vbg-car img{filter:none}
+.vhero .vbg-shade{background:linear-gradient(90deg,rgba(255,255,255,.88) 0%,rgba(255,255,255,.82) 30%,rgba(255,255,255,.66) 46%,rgba(255,255,255,.3) 60%,rgba(255,255,255,.06) 76%,rgba(255,255,255,0) 100%)}
+.vhero .vbg-text h1,.vhero .vbg-text .sub{text-shadow:0 0 14px rgba(255,255,255,.9),0 0 4px rgba(255,255,255,.7)}
+@media (max-width:900px){.vhero .vbg-shade{background:rgba(255,255,255,.74)}}
+
+.vhero .vbg-text h1{max-width:none;font-size:clamp(1.15rem,5.3vw,2.7rem);line-height:1.12}
+.vhero .vbg-text h1 span{display:block;white-space:nowrap}
+.vhero .vbg-text .sub{max-width:none}
+.hz-row{margin-top:64px;display:flex;flex-wrap:wrap;align-items:center;gap:20px 44px}
+.hz-row .promo{margin:0;max-width:29rem}
+.hz-row .ctas{margin:0 0 0 24px;flex-direction:row;flex-wrap:nowrap;align-items:center;gap:16px}
+.hz-row .ctas .btn{justify-content:center;text-align:center}
+@media (max-width:900px){.hz-row{margin-top:26px}.hz-row .ctas{margin:0;flex-wrap:wrap}}
+
+.getstarted{background:linear-gradient(135deg,#00A9CE 0%,#0088A8 100%);color:#fff}
+.getstarted .gs-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.getstarted .gs-steps li{display:flex;gap:16px;align-items:center}
+.getstarted .gs-ico{flex:none;width:64px;height:64px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.getstarted .gs-ico svg{width:32px;height:32px;fill:none;stroke:#0B3B4A;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.getstarted small{display:block;font-size:1rem;letter-spacing:.04em;opacity:.95}
+.getstarted b{display:block;font-size:1.2rem;line-height:1.25}
+.getstarted .gs-cta{text-align:center;margin-top:68px}
+.getstarted .gs-cta h2{color:#fff;font-size:clamp(1.9rem,3.6vw,2.8rem);margin:0 0 8px}
+.getstarted .gs-cta p{margin:0 0 22px;font-size:1.1rem}
+.getstarted .gs-btn{background:#fff;color:#006B87;box-shadow:0 4px 0 rgba(0,0,0,.18)}
+.getstarted .gs-alt{display:block;margin-top:16px;color:#fff;text-decoration:underline}
+@media (max-width:820px){.getstarted .gs-steps{grid-template-columns:1fr}}
+
+.getstarted .gs-steps{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.getstarted .gs-ico{width:56px;height:56px}
+.getstarted b{font-size:1.08rem}
+.getstarted em{display:block;font-style:normal;font-size:.88rem;opacity:.95;margin-top:3px;line-height:1.3}
+.getstarted .gs-cta{margin-top:56px;margin-bottom:26px}
+.getstarted .gs-form{max-width:780px;margin:0 auto;background:#fff;color:var(--ink);box-shadow:0 18px 40px rgba(0,60,80,.25)}
+.getstarted .gs-form .btn{width:100%;justify-content:center}
+.getstarted .gs-form .check{flex-direction:row;align-items:flex-start;gap:10px;font-weight:400}
+.getstarted .gs-form .check input{width:auto;margin-top:4px}
+.getstarted .gs-form .hp{position:absolute;left:-9999px}
+.getstarted .gs-alt{text-align:center;margin:22px 0 0;text-decoration:none}
+.getstarted .gs-alt a{color:#fff;text-decoration:underline}
+@media (max-width:980px){.getstarted .gs-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.getstarted .gs-steps{grid-template-columns:1fr}.getstarted .gs-form{grid-template-columns:1fr}}
+
+.stepband{background:#D9DFE3;padding:clamp(24px,3vw,34px) 0;color:var(--ink)}
+.stepband .gs-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.stepband .gs-steps li{display:flex;gap:14px;align-items:center}
+.stepband .gs-ico{flex:none;width:54px;height:54px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.stepband .gs-ico svg{width:28px;height:28px;fill:none;stroke:#006B87;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.stepband small{display:block;font-size:.9rem;letter-spacing:.04em;color:#4B5B63}
+.stepband b{display:block;font-size:1.05rem;line-height:1.25}
+.stepband em{display:block;font-style:normal;font-size:.86rem;color:#4B5B63;margin-top:3px;line-height:1.3}
+.getstarted .gs-cta{margin-top:0}
+@media (max-width:980px){.stepband .gs-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.stepband .gs-steps{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -199,26 +258,26 @@ footer.lightfoot h4{color:var(--g70)}
   <div class="vbg-car" aria-hidden="true"><img src="img/car-0.jpg" alt="" width="1600" height="900"><img src="img/car-1.jpg" alt="" width="1600" height="900" loading="lazy"><img src="img/car-2.jpg" alt="" width="1600" height="900" loading="lazy"><img src="img/car-3.jpg" alt="" width="1600" height="900" loading="lazy"><img src="img/car-4.jpg" alt="" width="1600" height="900" loading="lazy"></div>
   <div class="vbg-shade" aria-hidden="true"></div>
   <div class="wrap vbg-text">
-      <h1 class="v2">École de langues à Montréal : espagnol, anglais et français</h1>
+      <h1 class="v2"><span>École de langues à Montréal :</span> <span>espagnol, anglais et français</span></h1>
       <p class="sub">Une nouvelle école où l'on parle <span class="hl">dès le premier cours.</span></p>
-      <a class="promo" href="cours-espagnol-montreal.html#formules">
+      <div class="hz-row"><a class="promo" href="cours-espagnol-montreal.html#formules">
         <span class="promo-tag">Prix de lancement</span>
         <span class="promo-why">pour l'ouverture de l'école</span>
         <span class="promo-price"><b>300 $</b><span class="promo-unit">+ taxes<br>25 h</span><s aria-label="Ensuite 350 $">350 $</s></span>
         <span class="promo-what">Espagnol en groupe · inscription d'ici le 31 janvier 2027</span>
       </a>
-      <div class="ctas" style="margin-top:28px">
+      <div class="ctas">
         <a class="btn btn-primary" href="#cours">Voir les cours</a>
         <a class="btn btn-ghost" href="prochains-groupes.html">Voir l'agenda</a>
-      </div>
+      </div></div>
   </div>
 </section>
 <section class="block soft-gray" id="approche">
   <div class="wrap split appro">
     <div>
     <p class="eyebrow">Chez Monicasa</p>
-    <h2>Vous comprenez, mais vous bloquez quand vient le temps de parler ?</h2>
-    <p class="body">Ça arrive à beaucoup de monde, surtout quand on a appris la langue dans les livres. Ici, vous parlez tout de suite, dans des groupes de 10 personnes au plus, avec des situations de la vie de tous les jours.</p>
+    <h2>Tu comprends, mais tu bloques quand vient le temps de parler ?</h2>
+    <p class="body">Ça arrive à beaucoup de monde, surtout quand on a appris la langue dans les livres. Ici, tu parles tout de suite, dans des groupes de 10 personnes au plus, avec des situations de la vie de tous les jours.</p>
     </div>
     <figure class="hero-mark mphoto"><div class="mvid"><img src="img/hero-clase.jpg" alt="Cours d'espagnol à Montréal : une enseignante présente un cours à un groupe d'adultes devant l'écran Monicasa" width="900" height="992"></div><svg class="moutline" viewBox="62.00 37.50 452.50 500.75" preserveAspectRatio="none" aria-hidden="true"><defs><mask id="mout" maskUnits="userSpaceOnUse" x="0" y="0" width="620" height="640"><rect width="620" height="640" fill="#fff"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#000"/></mask><linearGradient id="mgf" x1="0" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#6FE1F7"/><stop offset="1" stop-color="#00A6CE"/></linearGradient><filter id="msh" x="-20%" y="-20%" width="150%" height="150%"><feDropShadow dx="2" dy="9" stdDeviation="6" flood-color="#000" flood-opacity=".24"/></filter></defs><g mask="url(#mout)"><g filter="url(#msh)"><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(7.2,13.5)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(6.4,12.0)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(5.6,10.5)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(4.8,9.0)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(4.0,7.5)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(3.2,6.0)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(2.4,4.5)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(1.6,3.0)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(0.8,1.5)"/></g></g><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="none" stroke="url(#mgf)" stroke-width="11" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg></figure>
   </div>
@@ -233,7 +292,7 @@ footer.lightfoot h4{color:var(--g70)}
       <a class="card" href="cours-langues-enfants-montreal.html"><div class="top t-kids">Minis</div><div class="body"><h3>Cours pour enfants</h3><p>Dès 250 $ plus taxes · 15 h</p><span class="go">Voir le cours</span></div></a>
       <a class="card" href="formation-professeur-espagnol-ele.html"><div class="top t-ele">ELE</div><div class="body"><h3>Formation de professeurs d'espagnol</h3><p>10 semaines à Montréal</p><span class="go">Voir la formation</span></div></a>
     </div>
-    <p class="test-teaser" style="margin-top:22px">Vous hésitez sur votre niveau ? <a href="test-de-niveau.html">Faites notre test gratuit</a> (10 minutes).</p>
+    <p class="test-teaser" style="margin-top:22px">Tu hésites sur ton niveau ? <a href="test-de-niveau.html">Faites notre test gratuit</a> (10 minutes).</p>
   </div>
 </section>
 <section class="block soft-gray" id="pourquoi">
@@ -243,11 +302,11 @@ footer.lightfoot h4{color:var(--g70)}
       <li><svg class="why-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3ZM5 13.2v4L12 21l7-3.8v-4L12 17l-7-3.8Z"/></svg><h3>Des professeurs de métier</h3><p>Tous nos professeurs sont formés en enseignement des langues. Ils savent comment on apprend, et ça se sent dès le premier cours.</p></li>
       <li><svg class="why-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.9 6h-3a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8ZM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.8 1.9-4ZM4.3 14a8 8 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4H4.3Zm.8 2h3a15.7 15.7 0 0 0 1.4 3.6A8 8 0 0 1 5.1 16ZM8.1 8h-3a8 8 0 0 1 4.4-3.6A15.7 15.7 0 0 0 8.1 8ZM12 20c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.8-1.9 4Zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4Zm.3 5.6c.6-1.1 1.1-2.4 1.4-3.6h3a8 8 0 0 1-4.4 3.6Zm1.7-5.6a16.5 16.5 0 0 0 0-4h3.4a8 8 0 0 1 0 4h-3.4Z"/></svg><h3>L'espagnol avec des Latino-Américains</h3><p>Nos cours d'espagnol sont donnés par des professeurs dont c'est la langue maternelle. L'accent, les expressions et la culture sont authentiques.</p></li>
       <li><svg class="why-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.3 18.2 21l-1.6-7L22 9.2l-7.2-.6L12 2 9.2 8.6 2 9.2 7.4 14l-1.6 7L12 17.3Z"/></svg><h3>Des cours vivants et motivants</h3><p>Nos professeurs sont patients et dynamiques. Les cours sont intéressants, on y apprend avec plaisir et on garde la motivation.</p></li>
-      <li><svg class="why-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v11H7l-3 3V4Zm4 5h8V7H8v2Zm0 3h5v-2H8v2Z"/></svg><h3>Vous parlez dès le premier cours</h3><p>Beaucoup de conversation, en groupes de 10 personnes au plus. Peu à peu, la peur de parler disparaît.</p></li>
-      <li><svg class="why-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm0 2c-2.7 0-6 1.3-6 4v2h12v-2c0-2.7-3.3-4-6-4Zm8 0c-.3 0-.7 0-1 .1 1.2.9 2 2.1 2 3.9v2h5v-2c0-2.7-3.3-4-6-4Z"/></svg><h3>Une communauté pour pratiquer</h3><p>Ateliers, soupers et fêtes pour pratiquer hors des cours et rencontrer d'autres personnes qui apprennent comme vous.</p></li>
-      <li><svg class="why-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 10.4 3.3 3.3-1.4 1.4-3.9-3.9V6h2v6.4Z"/></svg><h3>Un horaire à votre mesure</h3><p>En privé, on s'adapte entièrement à vos disponibilités. En groupe, en ligne dès maintenant ou en classe dès janvier 2027.</p></li>
+      <li><svg class="why-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v11H7l-3 3V4Zm4 5h8V7H8v2Zm0 3h5v-2H8v2Z"/></svg><h3>Tu parles dès le premier cours</h3><p>Beaucoup de conversation, en groupes de 10 personnes au plus. Peu à peu, la peur de parler disparaît.</p></li>
+      <li><svg class="why-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm0 2c-2.7 0-6 1.3-6 4v2h12v-2c0-2.7-3.3-4-6-4Zm8 0c-.3 0-.7 0-1 .1 1.2.9 2 2.1 2 3.9v2h5v-2c0-2.7-3.3-4-6-4Z"/></svg><h3>Une communauté pour pratiquer</h3><p>Ateliers, soupers et fêtes pour pratiquer hors des cours et rencontrer d'autres personnes qui apprennent comme toi.</p></li>
+      <li><svg class="why-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 10.4 3.3 3.3-1.4 1.4-3.9-3.9V6h2v6.4Z"/></svg><h3>Un horaire à ta mesure</h3><p>En privé, on s'adapte entièrement à tes disponibilités. En groupe, en ligne dès maintenant ou en classe dès janvier 2027.</p></li>
     </ul>
-    <p class="why-safe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Zm-1.2 14.2-3.6-3.6 1.4-1.4 2.2 2.2 5-5 1.4 1.4-6.4 6.4Z"/></svg><span><b>Inscription sans risque :</b> si vous annulez avant le premier cours, on vous rembourse au complet.</span></p>
+    <p class="why-safe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Zm-1.2 14.2-3.6-3.6 1.4-1.4 2.2 2.2 5-5 1.4 1.4-6.4 6.4Z"/></svg><span><b>Inscription sans risque :</b> si tu annules avant le premier cours, on te rembourse au complet.</span></p>
   </div>
 </section>
 <section class="block soft" id="moments">
@@ -273,14 +332,27 @@ footer.lightfoot h4{color:var(--g70)}
     <p class="avis-more"><a href="temoignages.html">Lire tous les témoignages</a></p>
   </div>
 </section>
-<section class="block tight soft-gray" id="etapes">
+<section class="stepband" id="etapes"><div class="wrap"><ol class="gs-steps"><li><span class="gs-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><span><small>Étape 1</small><b>Choisis ton cours</b><em>Test de niveau facultatif, mais recommandé</em></span></li><li><span class="gs-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4V5z"/><path d="M8 9h8M8 12h5"/></svg></span><span><small>Étape 2</small><b>Inscris-toi</b><em>En ligne, ou écris-nous</em></span></li><li><span class="gs-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span><span><small>Étape 3</small><b>Règle ta place</b><em>Par carte ou virement Interac</em></span></li><li><span class="gs-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.5-5-2-8-1.5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-13C17 4 14 4.5 12 6z"/><path d="M12 6v13"/></svg></span><span><small>Étape 4</small><b>Viens parler</b><em>Facture par courriel, puis premier cours</em></span></li></ol></div></section>
+<section class="block getstarted" id="commencer">
   <div class="wrap">
-    <h2 class="steps-title">S'inscrire en 3 étapes</h2>
-    <ol class="steps3">
-      <li><a href="#cours"><span class="n">1</span><span>Choisissez votre cours<small>Langue, niveau et horaire</small></span></a></li>
-      <li><a href="test-de-niveau.html"><span class="n">2</span><span>Faites le test de niveau<small>Facultatif, 10 minutes</small></span></a></li>
-      <li><a href="inscription-cours.html"><span class="n">3</span><span>Inscrivez-vous en ligne<small>Remplissez le formulaire</small></span></a></li>
-    </ol>
+    
+    <div class="gs-cta">
+      <h2>On y va!</h2>
+      <p>Dis-nous ce que tu cherches, l'équipe Monicasa te répond rapidement.</p>
+    </div>
+    <form class="cf gs-form" id="cf" novalidate>
+      <label>Prénom et nom<input id="f-nom" name="name" type="text" autocomplete="name" maxlength="80" required></label>
+      <label>Courriel<input id="f-mail" name="email" type="email" autocomplete="email" maxlength="120" required></label>
+      <label>Cours<select id="f-langue" name="course"><option value="es">Espagnol</option><option value="en">Anglais</option><option value="fr">Français</option><option value="kids">Cours pour enfants</option><option value="ele">Formation de professeurs ELE</option></select></label>
+      <label>Ton expérience dans cette langue<select id="f-exp" name="experience" required><option value="">Choisis une réponse</option><option value="none">Aucune : je débute</option><option value="some">Quelques notions</option><option value="courses">J'ai déjà suivi des cours</option><option value="conversation">Je peux tenir une conversation</option><option value="unsure">Je ne sais pas</option></select></label>
+      <label class="full">Format qui t'intéresse<select id="f-format" name="format"><option value="unsure">Je ne sais pas encore</option><option value="group">Petit groupe</option><option value="private">Cours privé</option><option value="semi">Cours semi-privé</option><option value="intensive">Intensif</option><option value="online">En ligne</option><option value="home">À domicile (frais supplémentaires)</option></select></label>
+      <fieldset class="full" id="f-dispo"><legend>Tes disponibilités</legend><div class="opts"><label><input type="checkbox" name="availability" value="weekam">En semaine, le matin</label><label><input type="checkbox" name="availability" value="weekpm">En semaine, l'après-midi</label><label><input type="checkbox" name="availability" value="weekeve">En semaine, le soir</label><label><input type="checkbox" name="availability" value="weekend">La fin de semaine</label></div></fieldset>
+      <div class="hp" aria-hidden="true"><label>Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+      <label class="check full"><input id="f-ok" type="checkbox" required><span>J'accepte que ces renseignements soient transmis à Monicasa par courriel pour répondre à ma demande, conformément à sa <a href="politique-de-confidentialite.html">politique de confidentialité</a>.</span></label>
+      <div class="full"><button class="btn btn-primary" type="submit">Envoyer ma demande</button></div>
+      <p class="msg full" id="cfmsg" role="status" hidden></p>
+    </form>
+    <p class="gs-alt">Tu es prêt(e) ? <a href="inscription-cours.html">Inscris-toi directement en ligne</a> ou <a href="test-de-niveau.html">fais le test de niveau</a>.</p>
   </div>
 </section>
 <section class="block" id="blogue">
@@ -296,10 +368,10 @@ footer.lightfoot h4{color:var(--g70)}
   <div class="wrap faq4">
     <div class="sec-head"><div><p class="eyebrow">FAQ</p><h2>Questions fréquentes</h2></div><p></p></div>
     <div class="faq">
-      <details><summary>Je n'ai jamais étudié la langue. Est-ce que je peux m'inscrire ?</summary><p>Oui. Nos groupes Intro sont faits pour les vrais débutants, et vous parlez dès le premier cours.</p></details>
+      <details><summary>Je n'ai jamais étudié la langue. Est-ce que je peux m'inscrire ?</summary><p>Oui. Nos groupes Intro sont faits pour les vrais débutants, et tu parles dès le premier cours.</p></details>
       <details><summary>Combien y a-t-il de personnes par groupe ?</summary><p>10 au maximum. Un groupe démarre dès qu'il y a 5 inscriptions (niveaux Intro et Débutant) ou 3 (niveaux Intermédiaire et Avancé).</p></details>
-      <details><summary>Où se donnent les cours ?</summary><p>En ligne, chez vous ou, à partir de janvier 2027, dans nos locaux au 1700, boulevard Saint-Joseph Est, à Montréal.</p></details>
-      <details><summary>Et si je dois annuler ?</summary><p>Si vous annulez avant le premier cours, on vous rembourse au complet. Tous les détails sont dans nos <a href="conditions.html">conditions d'inscription</a>.</p></details>
+      <details><summary>Où se donnent les cours ?</summary><p>En ligne, chez toi ou, à partir de janvier 2027, dans nos locaux au 1700, boulevard Saint-Joseph Est, à Montréal.</p></details>
+      <details><summary>Et si je dois annuler ?</summary><p>Si tu annules avant le premier cours, on te rembourse au complet. Tous les détails sont dans nos <a href="conditions.html">conditions d'inscription</a>.</p></details>
     </div>
   </div>
 </section>
@@ -340,13 +412,13 @@ footer.lightfoot h4{color:var(--g70)}
   <div class="hi-card" id="hiCard" role="dialog" aria-label="Message de bienvenue de Mónica" hidden>
     <img class="hi-face" src="img/monica-portrait.jpg" alt="" width="44" height="44">
     <button class="hi-x" id="hiClose" type="button" aria-label="Fermer">&times;</button>
-    <p class="hi-msg">Bonjour, bienvenue chez Monicasa ! Une question ? Écrivez-moi.</p>
+    <p class="hi-msg">Bonjour, bienvenue chez Monicasa ! Une question ? Écris-moi.</p>
     <a class="hi-link js-wa" href="https://wa.me/14388126767?text=Bonjour%20Monicasa%20%21%20J%27aimerais%20avoir%20des%20informations%20sur%20vos%20cours." target="_blank" rel="noopener">Écrire sur WhatsApp</a>
   </div>
   <button class="hi-btn" id="hiBtn" type="button" aria-expanded="false" aria-controls="hiCard" aria-label="Une question ? Écrire à Mónica"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h11a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H9l-4 3v-3H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M16 9h4a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1h-1v3l-4-3h-4a1 1 0 0 1-1-1v-1"/></svg></button>
 </div>
 <div class="cookie" id="cookie" role="region" aria-label="Témoins de mesure d'audience" hidden>
-  <p><b>Témoins de mesure d'audience</b><br>Avec votre accord, nous utilisons Google Analytics pour savoir quelles pages sont consultées et améliorer le site. Rien n'est activé tant que vous n'avez pas accepté. <a href="politique-de-confidentialite.html#temoins">En savoir plus</a></p>
+  <p><b>Témoins de mesure d'audience</b><br>Avec ton accord, nous utilisons Google Analytics pour savoir quelles pages sont consultées et améliorer le site. Rien n'est activé tant que tu n'as pas accepté. <a href="politique-de-confidentialite.html#temoins">En savoir plus</a></p>
   <div class="cookie-btns"><button type="button" class="btn btn-ghost" data-consent="denied">Refuser</button><button type="button" class="btn btn-primary" data-consent="granted">Accepter</button></div>
 </div>
 <script>(function(){var s=document.getElementById('splash');if(!s||!document.documentElement.classList.contains('splash')){if(s)s.remove();return}

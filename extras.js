@@ -18,11 +18,11 @@
   /* le bouton n'apparaît que sur les pages de cours */
   var skip=!/(cours-espagnol|cours-anglais|cours-francais|cours-langues-enfants|spanish-classes|english-classes|french-classes|kids-language-classes|clases-espanol|clases-ingles|clases-frances|clases-idiomas-ninos)/.test(path);
   var T={
-    fr:{open:'Demander des infos',title:'Parlons de votre projet',sub:'Réponse par courriel, généralement en 24 h.',name:'Prénom et nom',mail:'Courriel',tel:'Téléphone (facultatif)',course:'Je suis intéressé(e) par',
+    fr:{open:'Demander des infos',title:'Parlons de ton projet',sub:'Réponse par courriel, généralement en 24 h.',name:'Prénom et nom',mail:'Courriel',tel:'Téléphone (facultatif)',course:'Je suis intéressé(e) par',
       courses:['Espagnol','Anglais','Français','Cours pour enfants','Formation ELE'],lvl:'Mon niveau',lvls:['Je débute','Quelques notions','Je peux converser','Je ne sais pas'],
       ok:'J’accepte que ces renseignements soient transmis à Monicasa par courriel pour répondre à ma demande, conformément à sa <a href="POL">politique de confidentialité</a>.',send:'Envoyer',close:'Fermer',
-      sending:'Envoi en cours…',sent:'Merci ! Nous avons bien reçu votre demande et vous répondrons par courriel.',badMail:'Indiquez un courriel complet pour qu’on puisse vous répondre.',noName:'Indiquez votre nom.',noOk:'Cochez la case pour continuer.',
-      fail:'L’envoi n’a pas fonctionné. Écrivez-nous à info@monicasa.ca ou ',wa:'par WhatsApp',pol:'politique-de-confidentialite.html',wam:'Bonjour Monicasa ! J’aimerais avoir des informations sur vos cours.'},
+      sending:'Envoi en cours…',sent:'Merci ! Nous avons bien reçu ta demande et nous te répondrons par courriel.',badMail:'Indique un courriel complet pour qu’on puisse te répondre.',noName:'Indique ton nom.',noOk:'Coche la case pour continuer.',
+      fail:'L’envoi n’a pas fonctionné. Écris-nous à info@monicasa.ca ou ',wa:'par WhatsApp',pol:'politique-de-confidentialite.html',wam:'Bonjour Monicasa ! J’aimerais avoir des informations sur vos cours.'},
     en:{open:'Ask for info',title:'Let’s talk about your goals',sub:'We reply by email, usually within 24 hours.',name:'First and last name',mail:'Email',tel:'Phone (optional)',course:'I’m interested in',
       courses:['Spanish','English','French','Classes for kids','ELE teacher training'],lvl:'My level',lvls:['I’m a beginner','Some basics','I can hold a conversation','I’m not sure'],
       ok:'I agree that this information will be sent to Monicasa by email to answer my request, in accordance with its <a href="POL">privacy policy</a>.',send:'Send',close:'Close',

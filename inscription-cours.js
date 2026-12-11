@@ -5,9 +5,9 @@ var WA='14388126767';
 var FORM_URL='https://script.google.com/a/macros/monicasa.ca/s/AKfycbyGUZUxr-B3WiyGAnqgVT52P6IqD4fRGuC8J0cWTVsqHFl9YNJiW94o7tZdFNAcM4BI/exec';
 var FMT={'indecis':'unsure','groupe-ligne':'group','groupe-presentiel':'group','prive-ligne':'private','prive-domicile':'home'};
 var M={
-fr:{noName:"Indiquez votre nom.",noContact:"Indiquez un courriel ou un téléphone pour que nous puissions vous répondre.",badMail:"Ce courriel ne semble pas valide.",noOk:"Veuillez accepter le traitement de vos renseignements.",
-sending:"Envoi en cours…",ok:"Merci ! Votre demande est reçue. Nous vous confirmons votre place par courriel ou par téléphone.",
-fail:"Pour confirmer votre demande, envoyez-nous le message déjà préparé par WhatsApp : ",here:"ouvrir WhatsApp",
+fr:{noName:"Indique ton nom.",noContact:"Indique un courriel ou un téléphone pour que nous puissions te répondre.",badMail:"Ce courriel ne semble pas valide.",noOk:"Accepte le traitement de tes renseignements.",
+sending:"Envoi en cours…",ok:"Merci ! Ta demande est reçue. Nous te confirmons ta place par courriel ou par téléphone.",
+fail:"Pour confirmer ta demande, envoie-nous le message déjà préparé par WhatsApp : ",here:"ouvrir WhatsApp",
 hello:"Bonjour Monicasa ! Je souhaite réserver ma place dans un cours.",lg:"Langue : ",nv:"Niveau : ",fm:"Format : ",gp:"Groupe ou date : ",mail:"Courriel : ",tel:"Téléphone : "},
 en:{noName:"Please enter your name.",noContact:"Please enter an email or a phone number so we can reply.",badMail:"This email doesn't look valid.",noOk:"Please accept the processing of your information.",
 sending:"Sending…",ok:"Thank you! Your request has been received. We'll confirm your place by email or phone.",

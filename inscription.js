@@ -3,9 +3,9 @@
   var lang=(document.documentElement.lang||'fr').slice(0,2);
   var WA='14388126767';
   var M={
-   fr:{noName:"Indiquez votre nom.",noContact:"Indiquez un courriel ou un téléphone pour que nous puissions vous répondre.",badMail:"Ce courriel ne semble pas valide.",noOk:"Veuillez accepter le traitement de vos renseignements.",
-       sending:"Envoi en cours…",ok:"Merci ! Votre inscription est reçue. Nous vous confirmons votre place par courriel ou par téléphone.",
-       fail:"Pour confirmer votre demande, envoyez-nous le message déjà préparé par WhatsApp : ",here:"ouvrir WhatsApp",
+   fr:{noName:"Indique ton nom.",noContact:"Indique un courriel ou un téléphone pour que nous puissions te répondre.",badMail:"Ce courriel ne semble pas valide.",noOk:"Accepte le traitement de tes renseignements.",
+       sending:"Envoi en cours…",ok:"Merci ! Ton inscription est reçue. Nous te confirmons ta place par courriel ou par téléphone.",
+       fail:"Pour confirmer ta demande, envoie-nous le message déjà préparé par WhatsApp : ",here:"ouvrir WhatsApp",
        hello:"Bonjour Monicasa ! Je souhaite m'inscrire à : ",stu:"Élève de Monicasa : ",n:"Personnes : ",mail:"Courriel : ",tel:"Téléphone : "},
    en:{noName:"Please enter your name.",noContact:"Please enter an email or a phone number so we can reply.",badMail:"This email doesn't look valid.",noOk:"Please accept the processing of your information.",
        sending:"Sending…",ok:"Thank you! Your registration has been received. We'll confirm your spot by email or phone.",
