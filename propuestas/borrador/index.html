@@ -189,6 +189,17 @@ footer.lightfoot h4{color:var(--g70)}
 .vhero .vbg-shade{background:linear-gradient(90deg,rgba(255,255,255,.88) 0%,rgba(255,255,255,.82) 30%,rgba(255,255,255,.66) 46%,rgba(255,255,255,.3) 60%,rgba(255,255,255,.06) 76%,rgba(255,255,255,0) 100%)}
 .vhero .vbg-text h1,.vhero .vbg-text .sub{text-shadow:0 0 14px rgba(255,255,255,.9),0 0 4px rgba(255,255,255,.7)}
 @media (max-width:900px){.vhero .vbg-shade{background:rgba(255,255,255,.74)}}
+
+.vhero{min-height:clamp(600px,86vh,780px)}
+.vhero .vbg-text{align-self:stretch;display:flex;flex-direction:column;padding-block:48px 44px}
+.vhero .vbg-text h1{max-width:none;font-size:clamp(1.15rem,5.3vw,3rem);line-height:1.12}
+.vhero .vbg-text h1 span{display:block;white-space:nowrap}
+.vhero .vbg-text .sub{max-width:none;margin-top:16px}
+.vhero .vbg-shade{background:linear-gradient(180deg,rgba(255,255,255,.9) 0%,rgba(255,255,255,.82) 30%,rgba(255,255,255,.4) 52%,rgba(255,255,255,.08) 72%,rgba(255,255,255,0) 100%)}
+.hz-row{margin-top:auto;padding-top:32px;display:flex;flex-wrap:wrap;align-items:flex-end;gap:20px 28px}
+.hz-row .promo{margin:0;max-width:30rem}
+.hz-row .ctas{margin:0}
+@media (max-width:900px){.vhero{min-height:0}.vhero .vbg-shade{background:linear-gradient(180deg,rgba(255,255,255,.86) 0%,rgba(255,255,255,.7) 45%,rgba(255,255,255,.15) 100%)}.hz-row{padding-top:200px}}
 </style>
 </head>
 <body>
@@ -208,18 +219,18 @@ footer.lightfoot h4{color:var(--g70)}
   <div class="vbg-car" aria-hidden="true"><img src="img/car-0.jpg" alt="" width="1600" height="900"><img src="img/car-1.jpg" alt="" width="1600" height="900" loading="lazy"><img src="img/car-2.jpg" alt="" width="1600" height="900" loading="lazy"><img src="img/car-3.jpg" alt="" width="1600" height="900" loading="lazy"><img src="img/car-4.jpg" alt="" width="1600" height="900" loading="lazy"></div>
   <div class="vbg-shade" aria-hidden="true"></div>
   <div class="wrap vbg-text">
-      <h1 class="v2">École de langues à Montréal : espagnol, anglais et français</h1>
+      <h1 class="v2"><span>École de langues à Montréal :</span> <span>espagnol, anglais et français</span></h1>
       <p class="sub">Une nouvelle école où l'on parle <span class="hl">dès le premier cours.</span></p>
-      <a class="promo" href="cours-espagnol-montreal.html#formules">
+      <div class="hz-row"><a class="promo" href="cours-espagnol-montreal.html#formules">
         <span class="promo-tag">Prix de lancement</span>
         <span class="promo-why">pour l'ouverture de l'école</span>
         <span class="promo-price"><b>300 $</b><span class="promo-unit">+ taxes<br>25 h</span><s aria-label="Ensuite 350 $">350 $</s></span>
         <span class="promo-what">Espagnol en groupe · inscription d'ici le 31 janvier 2027</span>
       </a>
-      <div class="ctas" style="margin-top:28px">
+      <div class="ctas">
         <a class="btn btn-primary" href="#cours">Voir les cours</a>
         <a class="btn btn-ghost" href="prochains-groupes.html">Voir l'agenda</a>
-      </div>
+      </div></div>
   </div>
 </section>
 <section class="block soft-gray" id="approche">
