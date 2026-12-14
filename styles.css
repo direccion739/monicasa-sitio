@@ -279,7 +279,7 @@ form.cf{display:grid;grid-template-columns:1fr 1fr;gap:18px;background:var(--mis
 .cf .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px}
 .cf .opts label{flex-direction:row;align-items:center;gap:10px;font-weight:400;background:#fff;border:1px solid var(--g25);border-radius:12px;padding:10px 14px;cursor:pointer}
 .cf .opts input{width:18px;height:18px;flex:none;margin:0;accent-color:var(--ink)}
-.cf .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.cf .hp,.hp{position:absolute!important;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none}
 .cf .check{flex-direction:row;align-items:flex-start;gap:10px;font-weight:300;font-size:.82rem;color:var(--g85);line-height:1.5}
 .cf .check input{width:18px;height:18px;flex:none;margin-top:2px;accent-color:var(--ink)}
 .cf .msg{grid-column:1/-1;font-size:.88rem;background:#fff;border-radius:12px;padding:12px 14px;border-left:4px solid var(--blue)}

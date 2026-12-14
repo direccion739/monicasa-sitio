@@ -167,10 +167,10 @@
   /* ---------- Textes de l'interface ---------- */
   var T={
     fr:{names:{es:'espagnol',en:'anglais',fr:'français'},start:'Commencer',idk:'Je ne sais pas',startQ:'Comment décrirais-tu ton espagnol\u00a0?',s0:'Je pars de zéro ou presque',s1:'Je me débrouille un peu',s2:'Je parle déjà assez bien',q:'Question',of:'sur',
-        res:'Votre niveau estimé en ',beg:'Débutant (A1)',plus:'C1 ou plus',
+        res:'Ton niveau estimé en ',beg:'Débutant (A1)',plus:'C1 ou plus',
         desc:{A0:'Tu peux commencer de zéro\u00a0: nos groupes débutants sont faits pour toi.',A1:'Tu comprends et utilises des expressions simples du quotidien.',A2:'Tu te débrouilles dans les situations courantes\u00a0: présentations, achats, sorties.',B1:'Tu peux raconter, donner ton avis et te débrouiller en voyage.',B2:'Tu discutes avec aisance et comprends l’essentiel de sujets complexes.',C1:'Tu t’exprimes avec nuance\u00a0; il reste à peaufiner le registre et la précision.'},
         score:'Bonnes réponses\u00a0: ',enroll:"M’inscrire à ce niveau",wa:'Recevoir mes conseils sur WhatsApp',course:'Voir les cours',again:'Refaire le test',
-        note:'Résultat indicatif basé sur la grammaire et le vocabulaire écrits. Nous le confirmons avec toi lors d’une courte conversation.',full:'Tu veux une évaluation plus exacte, qui inclut la compréhension écrite et expression orale\u00a0? Contacte-nous.',fullBtn:'Demander une évaluation complète',fullMsg:function(n){return 'Bonjour Monicasa\u00a0! J’aimerais une évaluation complète de mon niveau en '+n+' (compréhension écrite et expression orale).';},
+        note:'Résultat indicatif basé sur la grammaire et le vocabulaire écrits. Nous le confirmons avec toi lors d’une courte conversation.',full:'Tu veux une évaluation plus exacte, qui inclut la compréhension écrite et l’expression orale\u00a0? Contacte-nous.',fullBtn:'Demander une évaluation complète',fullMsg:function(n){return 'Bonjour Monicasa\u00a0! J’aimerais une évaluation complète de mon niveau en '+n+' (compréhension écrite et l’expression orale).';},
         waMsg:function(n,lv,s,tot){return 'Bonjour Monicasa\u00a0! J’ai fait le test de niveau en '+n+' : '+lv+' ('+s+'/'+tot+'). J’aimerais savoir quel cours me convient.';}},
     en:{names:{es:'Spanish',en:'English',fr:'French'},start:'Start',idk:'I don’t know',startQ:'How would you describe your Spanish?',s0:'Starting from zero or almost',s1:'I get by a little',s2:'I already speak fairly well',q:'Question',of:'of',
         res:'Your estimated level in ',beg:'Beginner (A1)',plus:'C1 or above',

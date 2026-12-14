@@ -81,10 +81,12 @@
     if (!r.start || day < r.start || day > r.end) return false;
     return r.weekly ? day.getDay() === r.start.getDay() : +day === +r.start;
   }
+  var LQ = { espagnol: "es", anglais: "en", francais: "fr" };
+  function withLang(url, r) { return LQ[r.cat] && url && url.indexOf("langue=") < 0 ? url + (url.indexOf("?") < 0 ? "?" : "&") + "langue=" + LQ[r.cat] : url; }
   function enrolable(r) { return r.cat === "espagnol" || r.cat === "anglais" || r.cat === "francais" || r.cat === "enfants"; }
   function button(r) {
     if (r.link) return { href: r.link.href, label: r.link.label, ext: true };
-    if (enrolable(r) && (r.href || enrolUrl)) return { href: r.href || enrolUrl, label: T.enrol, ext: false };
+    if (enrolable(r) && (r.href || enrolUrl)) return { href: withLang(r.href || enrolUrl, r), label: T.enrol, ext: false };
     return null;
   }
 

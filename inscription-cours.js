@@ -24,7 +24,7 @@ function say(t){msg.hidden=false;msg.textContent=t;}
 function opt(sel){return sel.options[sel.selectedIndex];}
 // Prellenado desde la prueba de nivel: ?langue=es&niveau=I2
 try{
-var q=new URLSearchParams(location.search), l=q.get('langue'), n=q.get('niveau');
+var q=new URLSearchParams(location.search), l=q.get('langue')||({espagnol:'es',spanish:'es',espanol:'es',anglais:'en',english:'en',ingles:'en',francais:'fr',french:'fr',frances:'fr'})[(q.get('cours')||'').toLowerCase()], n=q.get('niveau');
 if(l){var sl=$('c-langue'); for(var i=0;i<sl.options.length;i++){if(sl.options[i].value===l){sl.selectedIndex=i;break;}}}
 if(n){var sn=$('c-niveau'); for(var j=0;j<sn.options.length;j++){if(sn.options[j].value===n){sn.selectedIndex=j;break;}}}
 }catch(e){}
