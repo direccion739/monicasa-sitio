@@ -96,77 +96,23 @@
   var firstGroup = upcoming.filter(function (r) { return r.weekly; })[0] || upcoming[0];
   var cur = firstGroup ? new Date(firstGroup.start.getFullYear(), firstGroup.start.getMonth(), 1) : new Date(today.getFullYear(), today.getMonth() + 1, 1);
 
-  // Filtros
-  var bar = document.createElement("div");
-  bar.className = "tabs-nav agenda-filters";
-  bar.setAttribute("role", "group");
-  bar.setAttribute("aria-label", T.filter);
-  var keys = ["all"].concat(Object.keys(T.cats)).filter(function (k) { return k === "all" || rows.some(function (r) { return r.cat === k; }); });
-  keys.forEach(function (k) {
-    var b = document.createElement("button");
-    b.type = "button";
-    b.className = "tab-btn agenda-chip" + (k === "all" ? " active" : "");
-    b.dataset.filter = k;
-    b.setAttribute("aria-pressed", k === "all" ? "true" : "false");
-    b.textContent = k === "all" ? T.all : T.cats[k];
-    bar.appendChild(b);
-  });
-  box.appendChild(bar);
-
-  // Tarjetas
-  var listTitle = document.createElement("h2");
-  listTitle.className = "agenda-sub";
-  listTitle.textContent = T.listTitle;
-  box.appendChild(listTitle);
-  var cards = document.createElement("div");
-  cards.className = "gcards";
-  box.appendChild(cards);
-
-  function datesText(list) {
-    var r = list[0];
-    if (list.length > 1) { // actividades repetidas (p. ej. un taller al mes)
-      var years = {};
-      list.forEach(function (x) { years[x.start.getFullYear()] = 1; });
-      var one = Object.keys(years).length === 1;
-      var txt = list.map(function (x) { return one ? fmtShort.format(x.start) : fmt.format(x.start); }).join(", ");
-      return one ? txt + " " + list[list.length - 1].start.getFullYear() : txt;
-    }
-    if (!r.start) return r.datesNote ? esc(r.datesNote) : '<mark class="tbc">' + esc(tbc) + "</mark>";
-    if (r.weekly) return T.from + NB + fmt.format(r.start) + " " + T.to + NB + fmt.format(r.end);
-    return fmt.format(r.start);
-  }
-
-  function drawCards() {
-    var groups = [], seen = {};
-    rows.forEach(function (r) {
-      if (!visible(r) || isPast(r)) return;
-      var key = r.cat === "sorties" && !r.weekly && r.start ? r.cat + "|" + r.name + "|" + r.format + "|" + r.sched : null;
-      if (key && seen[key]) { seen[key].push(r); return; }
-      var g = [r];
-      if (key) seen[key] = g;
-      groups.push(g);
-    });
-    if (!groups.length) { cards.innerHTML = '<p class="agenda-note">' + T.none + "</p>"; return; }
-    cards.innerHTML = groups.map(function (g) {
-      var r = g[0], b = button(r);
-      return '<article class="gcard gc-' + r.cat + '">' +
-        '<p class="gtag">' + esc(r.format) + "</p>" +
-        "<h3>" + esc(r.name) + "</h3>" +
-        '<p class="gwhen">' + r.schedHtml.replace(/,\s*/, " · ") + "</p>" +
-        '<ul class="gmeta">' +
-        "<li><span>" + T.level + "</span>" + esc(r.level) + "</li>" +
-        "<li><span>" + T.dates + "</span>" + datesText(g) + "</li>" +
-        (r.where ? "<li><span>" + T.where + "</span>" + esc(r.where) + "</li>" : "") +
-        "<li><span>" + T.spots + "</span>" + r.spotsHtml.replace(/<a [^>]*>[^<]*<\/a>/, "").trim() + "</li>" +
-        "</ul>" +
-        (b ? '<a class="btn btn-primary" href="' + esc(b.href) + '"' + (b.ext ? ' target="_blank" rel="noopener"' : "") + ">" + esc(b.label) + "</a>" : "") +
-        "</article>";
+  // Actividades (lista simple con fecha)
+  var actsBox = document.getElementById("acts");
+  var fmtMon = new Intl.DateTimeFormat(loc, { month: "short" });
+  function drawActs() {
+    if (!actsBox) return;
+    var list = rows.filter(function (r) { return r.cat === "sorties" && r.start && !isPast(r); }).sort(function (a, b) { return a.start - b.start; });
+    var actEnrol = box.dataset.actEnrol || "";
+    actsBox.innerHTML = list.map(function (r) {
+      var lib = /(Biblioth|Library|Biblioteca)/i.test(r.name);
+      var btn = r.link ? { href: r.link.href, label: r.link.label, ext: true } : (actEnrol ? { href: actEnrol, label: T.enrol, ext: false } : null);
+      var mona = /Mona/.test(r.name);
+      return '<article class="act-row"><div class="act-date"><b>' + r.start.getDate() + "</b><span>" + fmtMon.format(r.start).replace(".", "") + "</span></div>" +
+        '<div class="act-body"><h3>' + esc(r.name) + "</h3><p>" + esc(r.format) + " · " + r.schedHtml.replace(/<[^>]*>/g, "").replace(/,\s*/, " · ") + (r.where ? " · " + esc(r.where) : "") + "</p></div>" +
+        '<div class="act-cta">' + (btn ? '<a class="btn btn-primary" href="' + esc(btn.href) + '"' + (btn.ext ? ' target="_blank" rel="noopener"' : "") + ">" + esc(btn.label) + "</a>" : "") + "</div></article>";
     }).join("");
-    // Si "Places" ne contenait qu'un lien, la ligne reste vide: on la retire.
-    Array.prototype.forEach.call(cards.querySelectorAll(".gmeta li"), function (li) {
-      if (!li.textContent.replace(li.firstChild.textContent, "").trim()) li.parentNode.removeChild(li);
-    });
   }
+  drawActs();
 
   // Calendario
   var calTitle = document.createElement("h2");
@@ -254,23 +200,10 @@
   }
 
   function apply() {
-    rows.forEach(function (r) { r.tr.hidden = !visible(r); });
-    drawCards();
     selected = "";
     draw();
   }
 
-  bar.addEventListener("click", function (e) {
-    var b = e.target.closest(".agenda-chip");
-    if (!b) return;
-    filter = b.dataset.filter;
-    Array.prototype.forEach.call(bar.children, function (x) {
-      var on = x === b;
-      x.classList.toggle("active", on);
-      x.setAttribute("aria-pressed", on ? "true" : "false");
-    });
-    apply();
-  });
   head.addEventListener("click", function (e) {
     var b = e.target.closest(".cal-nav");
     if (!b) return;
