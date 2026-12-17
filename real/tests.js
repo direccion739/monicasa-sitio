@@ -42,21 +42,21 @@
       {l:'A1',q:'___ you like pizza?',o:['Do','Does','Are','Is'],a:0},
       {l:'A2',q:'Last weekend we ___ to the mountains.',o:['went','go','have gone','were go'],a:0},
       {l:'A2',q:'This book is ___ than that one.',o:['more interesting','interestinger','most interesting','more interestinger'],a:0},
-      {l:'A2',q:"I'm going ___ my friends tonight.",o:['to meet','meet','meeting','met'],a:0},
+      {l:'A2',q:"I’m going ___ my friends tonight.",o:['to meet','meet','meeting','met'],a:0},
       {l:'A2',q:'She ___ TV when I called her.',o:['was watching','watches','is watching','has watched'],a:0},
       {l:'A2',q:'How ___ money do you need?',o:['much','many','lot','more'],a:0},
       {l:'B1',q:'I ___ in Montreal since 2020.',o:['have lived','live','am living','lived'],a:0},
       {l:'B1',q:'If it rains tomorrow, we ___ at home.',o:['will stay','would stay','stayed','had stayed'],a:0},
       {l:'B1',q:'The report ___ by the manager yesterday.',o:['was written','wrote','has written','is written'],a:0},
-      {l:'B1',q:"I'm not used to ___ up so early.",o:['getting','get','got','gets'],a:0},
-      {l:'B1',q:"You ___ smoke here. It's forbidden.",o:["mustn't","don't have to","needn't","shouldn't have"],a:0},
+      {l:'B1',q:"I’m not used to ___ up so early.",o:['getting','get','got','gets'],a:0},
+      {l:'B1',q:"You ___ smoke here. It’s forbidden.",o:["mustn't","don’t have to","needn't","shouldn't have"],a:0},
       {l:'B2',q:'If I ___ you, I would accept the offer.',o:['were','am','will be','have been'],a:0},
       {l:'B2',q:'She suggested ___ earlier to avoid traffic.',o:['leaving','to leave','leave','left'],a:0},
       {l:'B2',q:'By the time we arrived, the film ___.',o:['had already started','has already started','already starts','was already start'],a:0},
       {l:'B2',q:'I wish I ___ more time yesterday.',o:['had had','had','have','would have'],a:0},
       {l:'B2',q:'The man ___ car was stolen called the police.',o:['whose','who','which',"that's"],a:0},
       {l:'C1',q:'Hardly ___ when the phone rang.',o:['had I sat down','I had sat down','did I sat down','I sat down'],a:0},
-      {l:'C1',q:"It's high time we ___ a decision.",o:['made','make','will make','are making'],a:0},
+      {l:'C1',q:"It’s high time we ___ a decision.",o:['made','make','will make','are making'],a:0},
       {l:'C1',q:'Not only ___ late, but he also forgot the tickets.',o:['was he','he was','he is','did he'],a:0},
       {l:'C1',q:'Little ___ that the house was being watched.',o:['did they know','they knew','knew they','they did know'],a:0},
       {l:'C1',q:'The meeting was called ___ because of the storm.',o:['off','out','up','over'],a:0}
@@ -66,10 +66,10 @@
       {l:'A1',q:'Nous ___ à Montréal.',o:['habitons','habitez','habite','habitent'],a:0},
       {l:'A1',q:'Il y a ___ pommes sur la table.',o:['des','du','de la','un'],a:0},
       {l:'A1',q:'Elle ___ deux enfants.',o:['a','as','est','ont'],a:0},
-      {l:'A1',q:'Tu aimes ___ café ?',o:['le','la','les','un'],a:0},
+      {l:'A1',q:'Tu aimes ___ café\u00a0?',o:['le','la','les','un'],a:0},
       {l:'A2',q:'Hier, je ___ au cinéma.',o:['suis allé','ai allé','vais','irai'],a:0},
       {l:'A2',q:'Quand j’étais petit, je ___ au parc tous les jours.',o:['jouais','ai joué','joue','jouerai'],a:0},
-      {l:'A2',q:'Tu connais Marie ? — Oui, je ___ connais.',o:['la','le','lui','les'],a:0},
+      {l:'A2',q:'Tu connais Marie\u00a0? — Oui, je ___ connais.',o:['la','le','lui','les'],a:0},
       {l:'A2',q:'Demain, nous ___ au restaurant.',o:['irons','sommes allés','allions','irions'],a:0},
       {l:'A2',q:'Je ___ lève à 7 heures tous les matins.',o:['me','te','se','le'],a:0},
       {l:'B1',q:'Il faut que tu ___ tes devoirs.',o:['fasses','fais','feras','faire'],a:0},
@@ -81,12 +81,12 @@
       {l:'B2',q:'Bien qu’il ___ tard, ils continuent de travailler.',o:['soit','est','sera','était'],a:0},
       {l:'B2',q:'Je doute qu’il ___ raison.',o:['ait','a','aura','avait'],a:0},
       {l:'B2',q:'Il faudrait que vous ___ plus tôt.',o:['partiez','partez','partirez','partiriez'],a:0},
-      {l:'B2',q:'Pourvu qu’il ___ beau demain !',o:['fasse','fait','fera','faisait'],a:0},
+      {l:'B2',q:'Pourvu qu’il ___ beau demain\u00a0!',o:['fasse','fait','fera','faisait'],a:0},
       {l:'C1',q:'___ fatigué qu’il soit, il ira travailler.',o:['Si','Tant','Très','Plus'],a:0},
       {l:'C1',q:'Il a fait ___ de ne pas me voir.',o:['semblant','l’air','sembler','paraître'],a:0},
       {l:'C1',q:'Quoi qu’il ___, je te soutiendrai.',o:['arrive','arrivera','arrivait','arrivé'],a:0},
       {l:'C1',q:'Il n’est pas sans ___ que la réunion est annulée.',o:['savoir','ignorer','connaître','penser'],a:0},
-      {l:'C1',q:'Au Québec, « il pleut à boire debout » signifie…',o:['Il pleut très fort','Il pleut un peu','Il va bientôt pleuvoir','Il fait beau'],a:0}
+      {l:'C1',q:'Au Québec, «\u00a0il pleut à boire debout\u00a0» signifie…',o:['Il pleut très fort','Il pleut un peu','Il va bientôt pleuvoir','Il fait beau'],a:0}
     ]
   };
   var LEVELS=['A1','A2','B1','B2','C1'];
@@ -98,7 +98,7 @@
   var MS_MAP=[['Intro','D1'],['D2','D3'],['I1','I2'],['I2','I3'],['AV1','AV2'],['AV3','AV3']];
   var MS_TXT={
     fr:{Intro:'Intro',D:'Débutant',I:'Intermédiaire',AV:'Avancé',
-        desc:{Intro:"Vous partez de zéro : premiers mots, salutations et phrases simples pour vous présenter.",D:'Vous construisez les bases : comprendre et utiliser les expressions du quotidien. Un cours de conversation (CV1 puis CV2) complète ce niveau.',I:'Vous vous débrouillez dans la plupart des situations, racontez et donnez votre avis. Un cours de conversation (CV3) complète ce niveau.',AV:'Vous discutez avec aisance ; il reste à travailler les nuances, le registre et la précision. Un cours de conversation (CV4) complète ce niveau.'}},
+        desc:{Intro:"Tu pars de zéro\u00a0: premiers mots, salutations et phrases simples pour te présenter.",D:'Tu construis les bases\u00a0: comprendre et utiliser les expressions du quotidien. Un cours de conversation (CV1 puis CV2) complète ce niveau.',I:'Tu te débrouilles dans la plupart des situations, tu racontes et tu donnes ton avis. Un cours de conversation (CV3) complète ce niveau.',AV:'Tu discutes avec aisance\u00a0; il reste à travailler les nuances, le registre et la précision. Un cours de conversation (CV4) complète ce niveau.'}},
     en:{Intro:'Intro',D:'Beginner',I:'Intermediate',AV:'Advanced',
         desc:{Intro:'You are starting from scratch: first words, greetings and simple sentences to introduce yourself.',D:'You are building the basics: understanding and using everyday expressions. Conversation classes (CV1 then CV2) complement this level.',I:'You handle most situations, tell stories and give your opinion. A conversation class (CV3) complements this level.',AV:'You discuss with ease; nuance, register and precision are what is left to work on. A conversation class (CV4) complements this level.'}},
     es:{Intro:'Intro',D:'Debutante',I:'Intermedio',AV:'Avanzado',
@@ -166,12 +166,12 @@
 
   /* ---------- Textes de l'interface ---------- */
   var T={
-    fr:{names:{es:'espagnol',en:'anglais',fr:'français'},start:'Commencer',idk:'Je ne sais pas',startQ:'Comment décririez-vous votre espagnol ?',s0:'Je pars de zéro ou presque',s1:'Je me débrouille un peu',s2:'Je parle déjà assez bien',q:'Question',of:'sur',
-        res:'Votre niveau estimé en ',beg:'Débutant (A1)',plus:'C1 ou plus',
-        desc:{A0:'Vous pouvez commencer de zéro : nos groupes débutants sont faits pour vous.',A1:'Vous comprenez et utilisez des expressions simples du quotidien.',A2:'Vous vous débrouillez dans les situations courantes : présentations, achats, sorties.',B1:'Vous pouvez raconter, donner votre avis et vous débrouiller en voyage.',B2:'Vous discutez avec aisance et comprenez l’essentiel de sujets complexes.',C1:'Vous vous exprimez avec nuance ; il reste à peaufiner le registre et la précision.'},
-        score:'Bonnes réponses : ',enroll:"M'inscrire à ce niveau",wa:'Recevoir mes conseils sur WhatsApp',course:'Voir les cours',again:'Refaire le test',
-        note:'Résultat indicatif basé sur la grammaire et le vocabulaire écrits. Nous le confirmons avec vous lors d’une courte conversation.',full:'Vous voulez une évaluation plus exacte, qui inclut la compréhension écrite et expression orale ? Contactez-nous.',fullBtn:'Demander une évaluation complète',fullMsg:function(n){return 'Bonjour Monicasa ! J’aimerais une évaluation complète de mon niveau en '+n+' (compréhension écrite et expression orale).';},
-        waMsg:function(n,lv,s,tot){return 'Bonjour Monicasa ! J’ai fait le test de niveau en '+n+' : '+lv+' ('+s+'/'+tot+'). J’aimerais savoir quel cours me convient.';}},
+    fr:{names:{es:'espagnol',en:'anglais',fr:'français'},start:'Commencer',idk:'Je ne sais pas',startQ:'Comment décrirais-tu ton espagnol\u00a0?',s0:'Je pars de zéro ou presque',s1:'Je me débrouille un peu',s2:'Je parle déjà assez bien',q:'Question',of:'sur',
+        res:'Ton niveau estimé en ',beg:'Débutant (A1)',plus:'C1 ou plus',
+        desc:{A0:'Tu peux commencer de zéro\u00a0: nos groupes débutants sont faits pour toi.',A1:'Tu comprends et utilises des expressions simples du quotidien.',A2:'Tu te débrouilles dans les situations courantes\u00a0: présentations, achats, sorties.',B1:'Tu peux raconter, donner ton avis et te débrouiller en voyage.',B2:'Tu discutes avec aisance et comprends l’essentiel de sujets complexes.',C1:'Tu t’exprimes avec nuance\u00a0; il reste à peaufiner le registre et la précision.'},
+        score:'Bonnes réponses\u00a0: ',enroll:"M’inscrire à ce niveau",wa:'Recevoir mes conseils sur WhatsApp',course:'Voir les cours',again:'Refaire le test',
+        note:'Résultat indicatif basé sur la grammaire et le vocabulaire écrits. Nous le confirmons avec toi lors d’une courte conversation.',full:'Tu veux une évaluation plus exacte, qui inclut la compréhension écrite et l’expression orale\u00a0? Contacte-nous.',fullBtn:'Demander une évaluation complète',fullMsg:function(n){return 'Bonjour Monicasa\u00a0! J’aimerais une évaluation complète de mon niveau en '+n+' (compréhension écrite et l’expression orale).';},
+        waMsg:function(n,lv,s,tot){return 'Bonjour Monicasa\u00a0! J’ai fait le test de niveau en '+n+' : '+lv+' ('+s+'/'+tot+'). J’aimerais savoir quel cours me convient.';}},
     en:{names:{es:'Spanish',en:'English',fr:'French'},start:'Start',idk:'I don’t know',startQ:'How would you describe your Spanish?',s0:'Starting from zero or almost',s1:'I get by a little',s2:'I already speak fairly well',q:'Question',of:'of',
         res:'Your estimated level in ',beg:'Beginner (A1)',plus:'C1 or above',
         desc:{A0:'You can start from zero: our beginner groups are made for you.',A1:'You understand and use simple everyday expressions.',A2:'You can handle common situations: introductions, shopping, going out.',B1:'You can tell stories, give your opinion and get by when travelling.',B2:'You discuss with ease and understand the gist of complex topics.',C1:'You express yourself with nuance; register and precision are what’s left to polish.'},
@@ -197,6 +197,8 @@
   root.querySelectorAll('[data-test]').forEach(function(b){
     b.addEventListener('click',function(){lang=b.getAttribute('data-test');i=0;answers=[];picker.hidden=true;track('level_test_start',{test_language:lang});if(lang==='es')startEs();else renderQ();});
   });
+
+  (function(){var h=(location.hash||'').replace('#','');if(/^(es|en|fr)$/.test(h)){var b=root.querySelector('[data-test="'+h+'"]');if(b)b.click();}})();
 
 
   /* ---------- Test adaptatif (espagnol) ---------- */

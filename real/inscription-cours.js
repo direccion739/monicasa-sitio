@@ -5,14 +5,14 @@ var WA='14388126767';
 var FORM_URL='https://script.google.com/a/macros/monicasa.ca/s/AKfycbyGUZUxr-B3WiyGAnqgVT52P6IqD4fRGuC8J0cWTVsqHFl9YNJiW94o7tZdFNAcM4BI/exec';
 var FMT={'indecis':'unsure','groupe-ligne':'group','groupe-presentiel':'group','prive-ligne':'private','prive-domicile':'home'};
 var M={
-fr:{noName:"Indiquez votre nom.",noContact:"Indiquez un courriel ou un téléphone pour que nous puissions vous répondre.",badMail:"Ce courriel ne semble pas valide.",noOk:"Veuillez accepter le traitement de vos renseignements.",
-sending:"Envoi en cours…",ok:"Merci ! Votre demande est reçue. Nous vous confirmons votre place par courriel ou par téléphone.",
-fail:"Pour confirmer votre demande, envoyez-nous le message déjà préparé par WhatsApp : ",here:"ouvrir WhatsApp",
-hello:"Bonjour Monicasa ! Je souhaite réserver ma place dans un cours.",lg:"Langue : ",nv:"Niveau : ",fm:"Format : ",gp:"Groupe ou date : ",mail:"Courriel : ",tel:"Téléphone : "},
-en:{noName:"Please enter your name.",noContact:"Please enter an email or a phone number so we can reply.",badMail:"This email doesn't look valid.",noOk:"Please accept the processing of your information.",
-sending:"Sending…",ok:"Thank you! Your request has been received. We'll confirm your place by email or phone.",
-fail:"To confirm your request, send us the message we've prepared on WhatsApp: ",here:"open WhatsApp",
-hello:"Hello Monicasa! I'd like to book my place in a class.",lg:"Language: ",nv:"Level: ",fm:"Format: ",gp:"Group or date: ",mail:"Email: ",tel:"Phone: "},
+fr:{noName:"Indique ton nom.",noContact:"Indique un courriel ou un téléphone pour que nous puissions te répondre.",badMail:"Ce courriel ne semble pas valide.",noOk:"Accepte le traitement de tes renseignements.",
+sending:"Envoi en cours…",ok:"Merci\u00a0! Ta demande est reçue. Nous te confirmons ta place par courriel ou par téléphone.",
+fail:"Pour confirmer ta demande, envoie-nous le message déjà préparé par WhatsApp\u00a0: ",here:"ouvrir WhatsApp",
+hello:"Bonjour Monicasa\u00a0! Je souhaite réserver ma place dans un cours.",lg:"Langue\u00a0: ",nv:"Niveau\u00a0: ",fm:"Format\u00a0: ",gp:"Groupe ou date\u00a0: ",mail:"Courriel\u00a0: ",tel:"Téléphone\u00a0: "},
+en:{noName:"Please enter your name.",noContact:"Please enter an email or a phone number so we can reply.",badMail:"This email doesn’t look valid.",noOk:"Please accept the processing of your information.",
+sending:"Sending…",ok:"Thank you! Your request has been received. We’ll confirm your place by email or phone.",
+fail:"To confirm your request, send us the message we’ve prepared on WhatsApp: ",here:"open WhatsApp",
+hello:"Hello Monicasa! I’d like to book my place in a class.",lg:"Language: ",nv:"Level: ",fm:"Format: ",gp:"Group or date: ",mail:"Email: ",tel:"Phone: "},
 es:{noName:"Escribe tu nombre.",noContact:"Escribe un correo o un teléfono para poder responderte.",badMail:"Este correo no parece válido.",noOk:"Por favor acepta el tratamiento de tus datos.",
 sending:"Enviando…",ok:"¡Gracias! Recibimos tu solicitud. Te confirmamos tu lugar por correo o por teléfono.",
 fail:"Para confirmar tu solicitud, envíanos por WhatsApp el mensaje ya preparado: ",here:"abrir WhatsApp",
@@ -24,7 +24,7 @@ function say(t){msg.hidden=false;msg.textContent=t;}
 function opt(sel){return sel.options[sel.selectedIndex];}
 // Prellenado desde la prueba de nivel: ?langue=es&niveau=I2
 try{
-var q=new URLSearchParams(location.search), l=q.get('langue'), n=q.get('niveau');
+var q=new URLSearchParams(location.search), l=q.get('langue')||({espagnol:'es',spanish:'es',espanol:'es',anglais:'en',english:'en',ingles:'en',francais:'fr',french:'fr',frances:'fr'})[(q.get('cours')||'').toLowerCase()], n=q.get('niveau');
 if(l){var sl=$('c-langue'); for(var i=0;i<sl.options.length;i++){if(sl.options[i].value===l){sl.selectedIndex=i;break;}}}
 if(n){var sn=$('c-niveau'); for(var j=0;j<sn.options.length;j++){if(sn.options[j].value===n){sn.selectedIndex=j;break;}}}
 }catch(e){}

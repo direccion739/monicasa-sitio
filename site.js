@@ -1,6 +1,6 @@
 (function(){
   /* ===== Réglages ===== */
-  var GA_ID = 'G-XXXXXXXXXX';            // ID de mesure Google Analytics 4 (à remplacer)
+  var GA_ID = 'G-2MLFJKM7WW';            // ID de mesure Google Analytics 4 (à remplacer)
   var WA_NUMBER = '14388126767';         // numéro WhatsApp, format international sans +
   var FORM_URL = 'https://script.google.com/a/macros/monicasa.ca/s/AKfycbyGUZUxr-B3WiyGAnqgVT52P6IqD4fRGuC8J0cWTVsqHFl9YNJiW94o7tZdFNAcM4BI/exec';  // application Web (Google Apps Script) qui reçoit le formulaire
   var CONSENT_KEY = 'monicasa-consent';

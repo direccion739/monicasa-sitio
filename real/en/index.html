@@ -26,135 +26,484 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,500&amp;display=swap">
 <link rel="icon" type="image/svg+xml" href="../img/icon-blue.svg">
-<link rel="stylesheet" href="../styles.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["EducationalOrganization", "LocalBusiness"], "@id": "https://monicasa.ca/#org", "name": "Monicasa", "alternateName": "Monicasa, maison des langues", "url": "https://monicasa.ca/en/", "telephone": "+1 438 812 6767", "email": "info@monicasa.ca", "description": "Language school in Montreal: Spanish, English and French classes in groups or private, online and at home (in-person classes from January 2027), community activities to practise together and Spanish teacher training.", "areaServed": {"@type": "City", "name": "Montréal"}, "founder": {"@type": "Person", "name": "Mónica Gutiérrez"}, "knowsLanguage": ["es", "en", "fr"]}</script>
+<link rel="stylesheet" href="../styles.css?v=1215">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["EducationalOrganization", "LocalBusiness"], "@id": "https://monicasa.ca/#org", "name": "Monicasa", "alternateName": "Monicasa, maison des langues", "url": "https://monicasa.ca/en/", "telephone": "+1 438 812 6767", "email": "info@monicasa.ca", "description": "Language school in Montreal: Spanish, English and French classes in groups or private, online and at home (also in-person classes), community activities to practise together and Spanish teacher training.", "areaServed": {"@type": "City", "name": "Montréal"}, "founder": {"@type": "Person", "name": "Mónica Gutiérrez"}, "knowsLanguage": ["es", "en", "fr"]}</script>
+<style>
+nav.main details.dd{position:relative}
+nav.main details.dd summary{list-style:none;cursor:pointer;color:var(--g85);padding-block:4px}
+nav.main details.dd summary::-webkit-details-marker{display:none}
+nav.main details.dd summary::after{content:" ▾";font-size:.8em}
+nav.main details.dd .dd-panel{position:absolute;top:calc(100% + 12px);left:-16px;background:#fff;border:1px solid var(--g12);border-radius:14px;box-shadow:0 12px 30px rgba(0,0,0,.12);padding:10px;display:flex;flex-direction:column;min-width:240px;z-index:50}
+nav.main details.dd .dd-panel a{padding:8px 10px;border-radius:8px}
+nav.main details.dd .dd-panel a:hover{background:var(--mist);text-decoration:none}
+@media (max-width:1080px){nav.main details.dd .dd-panel{position:static;box-shadow:none;border:0;padding:6px 0 0 12px;min-width:0}}
+.hero h1.v2{font-size:clamp(2.1rem,4.4vw,3.4rem);line-height:1.08;text-wrap:balance}
+.hero .sub{font-size:clamp(1.15rem,2vw,1.45rem);font-weight:500;color:var(--g85);margin:14px 0 0}
+.hero .sub .hl{font-weight:600}
+.pill{display:inline-flex;flex-wrap:wrap;gap:6px;align-items:center;margin:22px 0 0;padding:10px 16px;border-radius:999px;background:var(--blue-soft);color:var(--ink);font-weight:500;font-size:.92rem;text-decoration:none}
+.pill b{font-weight:700}
+.pill:hover{background:#d3f2fa}
+.soft-gray{background:var(--mist)}
+.mvid{position:relative;clip-path:url(#mclip);aspect-ratio:900/992;overflow:hidden}
+.mvid img{clip-path:none!important;width:100%;height:100%;object-fit:cover}
+@keyframes mvid{0%{transform:scale(1) translate(0,0)}50%{transform:scale(1.08) translate(-2%,1%)}100%{transform:scale(1.14) translate(1.5%,-1.5%)}}
+@media (prefers-reduced-motion:reduce){.mvid img{animation:none}}
+body.cookie-open .hi{display:none}
+.vbg{position:relative;overflow:hidden;min-height:clamp(440px,60vh,600px);display:flex;align-items:center;background:var(--mist)}
+.vbg-car{position:absolute;inset:0;background:url(../img/car-1.jpg) center/cover}
+.vbg-car img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:car 48s infinite}
+.vbg-car img:nth-child(1){animation-delay:0s}.vbg-car img:nth-child(2){animation-delay:6s}.vbg-car img:nth-child(3){animation-delay:12s}.vbg-car img:nth-child(4){animation-delay:18s}.vbg-car img:nth-child(5){animation-delay:24s}.vbg-car img:nth-child(6){animation-delay:30s}.vbg-car img:nth-child(7){animation-delay:36s}.vbg-car img:nth-child(8){animation-delay:42s}.vbg-car img:nth-child(9){animation-delay:48s}
+@keyframes car{0%{opacity:0;transform:scale(1)}2.08%{opacity:1}12.5%{opacity:1}14.6%{opacity:0;transform:scale(1.05)}100%{opacity:0;transform:scale(1.05)}}
+.vbg-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.93) 0%,rgba(255,255,255,.86) 34%,rgba(255,255,255,.7) 50%,rgba(255,255,255,.45) 66%,rgba(255,255,255,.26) 82%,rgba(255,255,255,.16) 100%)}
+.vbg-text{position:relative;z-index:1;padding-block:64px}
+.vhero{min-height:clamp(520px,78vh,720px)}
+.vhero .vbg-text h1{max-width:15ch;margin:0}
+.vhero .vbg-text .sub{margin-top:18px;max-width:30ch}
+.vhero .pill{margin-top:22px;max-width:34rem}
+.v2,main h2{color:#363A3D}
+#approche h2,#pourquoi h2,#avis h2,#blogue h2,#nous-trouver h2{color:#00809E}
+header.site .brand .lockup{position:relative;display:block;line-height:0}
+header.site .brand .logo-big{display:block;height:52px;width:auto}
+header.site .brand .lockup-tag{position:absolute;right:.6%;top:73%;font-size:.84rem;font-weight:500;letter-spacing:.06em;line-height:1;color:var(--g70);white-space:nowrap}
+@media (max-width:520px){header.site .brand .logo-big{height:42px}header.site .brand .lockup-tag{font-size:.72rem;letter-spacing:.04em}}
+.why4{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.why4 li{background:#fff;border-radius:20px;padding:24px 22px;border:1px solid var(--g12)}
+.why-ico{width:42px;height:42px;padding:9px;border-radius:12px;background:var(--blue-soft);fill:#00809E}
+.why4 h3{font-size:1.1rem;margin-top:14px}
+.why4 p{margin-top:8px;font-size:.92rem;color:var(--g70);line-height:1.5}
+@media (max-width:1000px){.why4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.why4{grid-template-columns:1fr}}
+.ph-box{border:2px dashed #9FDCEB !important;background:#F7FCFE !important}
+.stars{display:inline-flex;gap:2px;color:#F4B03E;vertical-align:middle}.stars svg{width:1.05em;height:1.05em;fill:currentColor}
+.rev{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2.2fr);gap:clamp(24px,4vw,56px);align-items:start}
+.rev-head .score{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.15rem}
+.rev-head .score .stars{font-size:1.25rem}
+.rev-head .score-sub{margin:6px 0 0;color:var(--g70);font-size:.98rem}
+.rev-head h2{font-size:clamp(2rem,3.6vw,3rem);margin-top:22px}
+.rev-nav{display:flex;gap:12px;margin-top:26px}
+.rev-nav button{width:46px;height:46px;border-radius:50%;border:2px solid var(--ink);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer;padding:0}
+.rev-nav button:hover{background:var(--ink);color:#fff}
+.rev-nav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.rev-track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
+.rev-track::-webkit-scrollbar{display:none}
+.rcard{flex:0 0 calc((100% - 18px)/2);min-width:0;scroll-snap-align:start;background:#fff;padding:26px 26px 28px;display:flex;flex-direction:column;border-radius:4px}
+.rcard .bub{width:68px;height:76px;display:block}
+.rcard .rate{align-self:flex-end;display:flex;align-items:center;gap:8px;font-weight:700;margin-top:-6px}
+.rcard h3{font-size:1.25rem;margin-top:10px;letter-spacing:.02em}
+.rcard .who{color:var(--g70);font-size:.86rem;margin-top:2px}
+.rcard blockquote{margin:14px 0 0;font-size:1.1rem;line-height:1.6;color:var(--ink)}
+.rcard .tr{display:block;margin-top:12px;color:var(--g70);font-size:.8rem}
+.rcard.cta{background:var(--blue-soft);justify-content:center;align-items:flex-start;gap:12px}
+.rcard.cta p{margin:0;font-size:1.05rem;line-height:1.5}
+@media (max-width:900px){.rev{grid-template-columns:1fr}.rev-nav{margin-top:18px}.rcard{flex-basis:86%}}
+.avis-more{margin-top:22px}.avis-more a{font-weight:600;color:#00809E}
+@media (max-width:900px){.quotes{grid-template-columns:1fr}.gscore{justify-self:start}}
+.steps-title{font-size:clamp(1.5rem,2.6vw,2rem);margin-bottom:22px}
+#etapes .steps3 li a{background:#fff}
+.posts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.post{display:flex;flex-direction:column;gap:8px;padding:24px;border-radius:20px;border:1px solid var(--g12);text-decoration:none;color:var(--ink);transition:transform .15s,border-color .15s}
+.post:hover{transform:translateY(-3px);border-color:#00809E}
+.post small{color:var(--g70)}.post h3{font-size:1.15rem}.post .go{font-weight:600;font-size:.9rem;color:#00809E;margin-top:auto}
+@media (max-width:700px){.posts{grid-template-columns:1fr}}
+.split-map{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px);align-items:center}
+.split-map h2{font-size:clamp(1.8rem,3.4vw,2.7rem);margin-top:14px}
+.addr{margin-top:16px;line-height:1.6}.addr a{color:#00809E;font-weight:600}
+.addr-note{margin-top:8px;color:var(--g70);font-size:.92rem}
+.mapfig{margin:0}
+.mapbox{position:relative;border-radius:24px;overflow:hidden;border:1px solid var(--g12);aspect-ratio:660/500;background:var(--mist)}
+.mapimg{display:block;width:100%;height:100%;object-fit:cover}
+.mappin{position:absolute;left:var(--px,50%);top:var(--py,50%);width:46px;height:auto;transform:translate(-50%,-92%);filter:drop-shadow(0 4px 5px rgba(0,0,0,.35))}
+.mapbox::after{content:"";position:absolute;left:var(--px,50%);top:var(--py,50%);width:56px;height:56px;border-radius:50%;background:rgba(0,166,206,.22);transform:translate(-50%,-50%)}
+.maplbl{position:absolute;left:var(--px,50%);top:var(--py,50%);transform:translate(34px,-26px);background:#fff;color:#0a6f86;font:700 .8rem Poppins,sans-serif;padding:4px 10px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.mapst{position:absolute;transform:translate(-50%,-50%);background:rgba(255,255,255,.92);color:#333;font:600 .72rem Poppins,sans-serif;padding:3px 9px;border-radius:6px;box-shadow:0 1px 5px rgba(0,0,0,.25);white-space:nowrap}
+.mapzoom{margin-top:12px;display:inline-flex;align-items:center;gap:8px;font:600 .9rem Poppins,sans-serif;color:#0a6f86;background:#fff;border:1.5px solid #0a6f86;border-radius:999px;padding:9px 18px;cursor:pointer}
+.mapzoom:hover{background:#0a6f86;color:#fff}
+dialog.mapdlg{width:min(1100px,94vw);max-height:92vh;padding:0;border:0;border-radius:20px;overflow:auto;background:#fff}
+dialog.mapdlg::backdrop{background:rgba(10,30,40,.65)}
+.mapbox.big{border-radius:0;border:0;aspect-ratio:1100/740}
+.mapbox.big .mappin{width:60px}
+.mapbox.big::after{width:80px;height:80px}
+.mapbox.big .maplbl{font-size:1rem;transform:translate(44px,-34px)}
+.mapbox.big .mapst{font-size:.85rem}
+.mapdlg-x{position:absolute;top:10px;right:10px;z-index:5;width:40px;height:40px;border-radius:50%;border:0;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.35);font-size:1.6rem;line-height:1;cursor:pointer}
+.mapdlg-foot{margin:0;padding:10px 18px;font-size:.8rem;color:var(--g70)}
+.mapdlg-foot a{color:inherit;text-decoration:underline}
+.mapfig figcaption{margin-top:8px;font-size:.78rem;color:var(--g70)}
+.mapfig figcaption a{color:inherit;text-decoration:underline}
+@media (max-width:900px){.split-map{grid-template-columns:1fr}}
+.why6{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:1000px){.why6{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.why6{grid-template-columns:1fr}}
+/* Seis razones con foto al centro */
+.why6.why-frame .why-mid{background:none;border:0;border-radius:0;padding:0}
+.why6.why-frame .why-mid .cp-photo{margin:0 auto}
+@media (min-width:1001px){
+.why6.why-frame{grid-template-columns:minmax(0,1fr) minmax(320px,440px) minmax(0,1fr);column-gap:32px;grid-template-rows:repeat(3,auto)}
+.why6.why-frame>li:nth-child(-n+3){grid-column:1}
+.why6.why-frame>li:nth-child(n+4):nth-child(-n+6){grid-column:3}
+.why6.why-frame>li:nth-child(3n+1){grid-row:1}
+.why6.why-frame>li:nth-child(3n+2){grid-row:2}
+.why6.why-frame>li:nth-child(3n){grid-row:3}
+.why6.why-frame>li.why-mid{grid-column:2;grid-row:1/4;align-self:center}
+}
+@media (max-width:1000px){
+.why6.why-frame>li.why-mid{grid-column:1/-1;order:-1;justify-self:center;width:min(100%,340px);margin-bottom:8px}
+}
+
+.why-line{margin:10px 0 0;font-size:1.02rem;line-height:1.4;color:var(--g85)}
+.why-pts{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}.why4 .why-pts li{background:none;border:0;border-radius:0;padding:0 0 0 26px;position:relative;font-size:.95rem;color:var(--g85);line-height:1.35}.why-pts li::before{content:"";position:absolute;left:0;top:.18em;width:16px;height:16px;border-radius:50%;background:var(--blue-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.3l2.3 2.3 4.7-4.9' fill='none' stroke='%2300809E' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}.why-safe{display:flex;gap:12px;align-items:center;margin-top:22px;padding:14px 18px;border-radius:14px;background:#fff;border:1px solid var(--g12);font-size:.95rem;color:var(--g85)}
+.why-safe svg{flex:none;width:26px;height:26px;fill:#00809E}
+.promo{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;margin-top:34px;max-width:26rem;padding:30px 22px 16px;background:#fff;border:2px solid var(--blue);border-radius:18px;box-shadow:0 12px 30px rgba(0,128,158,.2);color:var(--ink);text-decoration:none;transition:transform .2s,box-shadow .2s}
+.promo:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(0,128,158,.26)}
+.promo-tag{position:absolute;top:0;left:50%;transform:translate(-50%,-50%);white-space:nowrap;padding:8px 20px;border-radius:999px;background:linear-gradient(180deg,#6FE1F7,#00A6CE);color:#fff;font-weight:800;font-size:1rem;letter-spacing:.07em;text-transform:uppercase;box-shadow:0 5px 14px rgba(0,128,158,.35);text-shadow:0 1px 2px rgba(0,60,80,.35)}
+.promo-price{display:flex;align-items:center;justify-content:center;gap:12px}
+.promo-price b{font-size:clamp(2.6rem,4.6vw,3.3rem);line-height:1;font-weight:800;color:#00809E;letter-spacing:-.02em}
+.promo-unit{font-size:.85rem;line-height:1.25;color:var(--g70);text-align:left}
+.promo-price s{margin-left:4px;font-size:1.15rem;color:var(--g70);text-decoration-thickness:2px}
+.promo-what{font-size:.92rem;font-weight:500}
+.vhero.hero{padding-block:0}
+.appro .hero-mark.mphoto{justify-self:end;width:min(100%,440px)}
+@media (max-width:900px){.appro .hero-mark.mphoto{justify-self:center;width:min(86%,360px)}}
+.vbg-text h2{font-size:clamp(1.9rem,3.6vw,2.9rem);margin-top:14px;max-width:16ch}
+.vbg-text .body{margin-top:18px;max-width:42ch;color:var(--g85)}
+.vbg .btn{display:inline-flex}
+@media (max-width:900px){.vbg{min-height:0}.vbg-shade{background:rgba(255,255,255,.86)}.vbg-text{padding-block:56px}}
+@media (prefers-reduced-motion:reduce){.vbg-car img{animation:none}.vbg-car img:first-child{opacity:1}}
+.appro{align-items:center}
+.appro h2{max-width:18ch}
+.appro .body{margin-top:16px;max-width:46ch}
+.lvl-strip{display:flex;align-items:center;justify-content:space-between;gap:24px 40px;flex-wrap:wrap;background:var(--blue-soft);border-radius:20px;padding:22px 28px;margin:0 0 26px}.lvl-strip h3{font-size:1.4rem;line-height:1.2;margin:4px 0 2px;letter-spacing:-.02em}.lvl-strip .lvl-txt p:not(.eyebrow){color:var(--g70);font-size:.95rem}.lvl-strip .lvl-btns{display:flex;flex-wrap:wrap;gap:10px;margin:0}.lvl-strip .lvl-b{padding:11px 16px;gap:10px}.appro.center{display:block;text-align:center}.appro.center h2,.appro.center .body{margin-left:auto;margin-right:auto}.appro.center h2{max-width:24ch}@media (max-width:640px){.lvl-strip{padding:20px}.lvl-strip .lvl-btns{width:100%}.lvl-strip .lvl-b{flex:1 1 100%}}.lvl-cta{justify-self:end;width:min(100%,440px);background:#fff;border-radius:24px;padding:clamp(26px,4vw,40px);box-shadow:0 10px 30px rgba(0,60,80,.10);border:1px solid var(--g12)}.lvl-cta h3{font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.15;margin:10px 0 10px;letter-spacing:-.02em}.lvl-cta p:not(.eyebrow){color:var(--g70);font-size:.98rem;line-height:1.5}.lvl-btns{display:grid;gap:10px;margin-top:20px}.lvl-b{display:flex;align-items:center;gap:14px;padding:14px 18px;border-radius:14px;background:linear-gradient(#3BD2F1,#00B2D9);color:var(--ink);font-weight:600;text-decoration:none;box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 3px 0 #00809E}.lvl-b:hover{transform:translateY(1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 2px 0 #00809E}.lvl-b .fl{width:28px;height:19px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.18);flex:none}@media (max-width:900px){.lvl-cta{justify-self:stretch;width:auto}}.appro-img{width:100%;max-width:440px;justify-self:end;aspect-ratio:900/991;object-fit:cover;border-radius:24px}
+@media (max-width:900px){.appro-img{justify-self:stretch;max-width:none;aspect-ratio:4/3}}
+.figs{background:var(--mist);color:var(--ink);border-block:1px solid var(--g12)}
+.figs ul{list-style:none;margin:0;padding:28px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.figs li{display:flex;flex-direction:column;gap:4px;padding-left:18px;border-left:3px solid var(--blue)}
+.figs b{font-size:clamp(1.4rem,2.4vw,1.9rem);font-weight:700;line-height:1.1;color:#00809E}
+.figs span{font-size:.9rem;color:var(--g70);line-height:1.4}
+@media (max-width:820px){.figs ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin-top:8px}.cards .card{flex:0 0 calc((100% - 36px)/3);max-width:calc((100% - 36px)/3)}@media(max-width:760px){.cards .card{flex:0 0 calc((100% - 18px)/2);max-width:calc((100% - 18px)/2)}}@media(max-width:480px){.cards .card{flex:0 0 100%;max-width:100%}}
+.card{display:flex;flex-direction:column;border:1px solid var(--g25);border-radius:22px 22px 4px 22px;overflow:hidden;background:#fff;text-decoration:none;color:var(--ink);transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-3px);border-color:var(--ink)}
+.card .top{height:110px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;padding:14px 18px;font-size:2.1rem;font-weight:700;letter-spacing:-.03em;line-height:1;text-align:center}.card .top .fl{width:28px;height:19px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.14)}
+.card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:1.12rem;line-height:1.25}
+.card p{font-size:.88rem;color:var(--g70);line-height:1.45;flex:1}
+.cards+.cp-note{text-align:center}.card p b.cprice{display:block;color:var(--ink);font-weight:600;margin-bottom:6px}.card .go{font-weight:600;font-size:.9rem;color:var(--ink)}
+.card .go::after{content:" →";color:#00A6CE}
+.t-es{background:var(--blue);color:var(--ink)}
+.t-en{background:#6FE1F7;color:var(--ink)}
+.t-fr{background:var(--blue-soft);color:var(--ink)}
+.t-kids{background:var(--g12);color:var(--ink)}
+.t-ele{background:var(--mist);color:var(--ink);border-bottom:1px solid var(--g12)}
+.steps3{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.steps3 li a{display:flex;gap:14px;align-items:center;padding:18px 20px;border-radius:16px;background:var(--mist);text-decoration:none;color:var(--ink);font-weight:600;height:100%}
+.steps3 li a:hover{background:var(--blue-soft)}
+.steps3 .n{flex:none;width:40px;height:40px;border-radius:50%;background:var(--blue);display:grid;place-items:center;font-weight:700}
+.steps3 small{display:block;font-weight:400;color:var(--g70);font-size:.84rem}
+@media (max-width:820px){.steps3{grid-template-columns:1fr}}
+.faq4{max-width:820px}
+.soft{background:var(--blue-soft)}
+.hello{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:center;background:#fff;border-radius:28px 28px 28px 4px;padding:clamp(22px,4vw,40px);max-width:900px;margin-inline:auto;box-shadow:0 10px 30px rgba(0,110,140,.18)}
+.hello-photo{width:clamp(120px,18vw,190px);aspect-ratio:1;border-radius:50%;object-fit:cover;border:5px solid var(--blue-soft)}
+.hello h2{font-size:clamp(1.6rem,3vw,2.3rem)}
+.hello p{margin-top:10px;color:var(--g85);max-width:46ch}
+.hello .ctas{margin-top:22px}
+.hello-mail{font-size:.92rem}
+@media (max-width:640px){.hello{grid-template-columns:1fr;text-align:center;justify-items:center}.hello .ctas{justify-content:center}}
+.soft .event.light{border-color:#c9eef8}
+footer.lightfoot{background:var(--mist);color:var(--g70);border-top:1px solid var(--g12)}
+footer.lightfoot .motto{color:var(--ink)}
+footer.lightfoot a{color:var(--g85)}
+footer.lightfoot h4{color:var(--g70)}
+
+.hi{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:60;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.hi-card{position:relative;width:min(270px,calc(100vw - 36px));background:#fff;border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,.16);padding:26px 18px 12px;margin-top:22px}
+.hi-card[hidden]{display:none}
+.hi-face{position:absolute;top:-22px;left:50%;transform:translateX(-50%);width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+.hi-x{position:absolute;top:4px;right:4px;width:32px;height:32px;border:0;background:none;font-size:1.3rem;line-height:1;color:var(--g70);cursor:pointer;border-radius:50%}
+.hi-x:hover{background:var(--mist)}
+.hi-msg{font-size:.95rem;line-height:1.5;color:var(--ink);margin:0;padding-right:10px}
+.hi-link{display:block;margin-top:10px;padding-top:9px;border-top:1px solid var(--g12);font-size:.82rem;font-weight:600;color:#00809E;text-decoration:none}
+.hi-link:hover{text-decoration:underline}
+.hi-btn{width:56px;height:56px;border-radius:50%;border:0;background:var(--blue);color:var(--ink);display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 16px rgba(0,110,140,.3)}
+.hi-btn:hover{background:var(--blue-hover)}
+.hi-card:not([hidden]){animation:hiIn .3s ease}
+@keyframes hiIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.hi-card:not([hidden]){animation:none}}
+
+.vhero .vbg-text{width:100%}
+.event .btn.mlogo .mw img{height:1.45em;vertical-align:-.34em;margin-right:1px}
+
+.vhero .vbg-car img,.vhero .vbg-car{filter:saturate(1.12) contrast(1.05)}
+.vhero .vbg-car img{filter:none}
+.vhero .vbg-shade{background:linear-gradient(90deg,rgba(255,255,255,.88) 0%,rgba(255,255,255,.82) 30%,rgba(255,255,255,.66) 46%,rgba(255,255,255,.3) 60%,rgba(255,255,255,.06) 76%,rgba(255,255,255,0) 100%)}
+.vhero .vbg-text h1,.vhero .vbg-text .sub{text-shadow:0 0 14px rgba(255,255,255,.9),0 0 4px rgba(255,255,255,.7)}
+@media (max-width:900px){.vhero .vbg-shade{background:rgba(255,255,255,.74)}}
+
+.vhero .vbg-text h1{max-width:none;font-size:clamp(1.15rem,5.3vw,2.7rem);line-height:1.12}
+.vhero .vbg-text h1 span{display:block;white-space:nowrap}
+.vhero .vbg-text .sub{max-width:none}
+.hz-row{margin-top:64px;display:flex;flex-wrap:wrap;align-items:center;gap:20px 44px}
+.hz-row .promo{margin:0;max-width:29rem}
+.hz-row .ctas{margin:0 0 0 24px;flex-direction:row;flex-wrap:nowrap;align-items:center;gap:16px}
+.hz-row .ctas .btn{justify-content:center;text-align:center}
+/* Portada centrada */
+.vhero .vbg-text{text-align:center}
+.vhero .vbg-text .sub{margin-left:auto;margin-right:auto}
+.vhero .vbg-shade{background:radial-gradient(ellipse at 50% 50%,rgba(255,255,255,.9) 0%,rgba(255,255,255,.82) 42%,rgba(255,255,255,.5) 70%,rgba(255,255,255,.22) 100%)}
+.hz-row{justify-content:center}
+.hz-row .ctas{margin:0}
+/* Portada: texto arriba, foto limpia abajo */
+.vhero{display:flex;flex-direction:column;min-height:0;background:#fff;align-items:stretch}
+.vhero .vbg-text{order:-1;padding-block:44px 36px;background:none}
+.vhero .vbg-text h1,.vhero .vbg-text .sub{text-shadow:none}
+.vhero .vbg-shade{display:none}
+.vhero .vbg-car{position:relative;inset:auto;width:100%;aspect-ratio:16/7;max-height:68vh}
+.hz-row{margin-top:32px}
+.vhero .hero-m{display:block;width:auto;height:190px;margin:0 auto 22px}
+@media (max-width:900px){.vhero .hero-m{height:135px;margin-bottom:16px}}
+@media (max-width:900px){.vhero .vbg-car{aspect-ratio:16/10}.vhero .vbg-text{padding-block:36px 28px}}
+@media (max-width:900px){.hz-row{margin-top:26px}.hz-row .ctas{margin:0;flex-wrap:wrap}}
+
+.getstarted{background:linear-gradient(135deg,#00A9CE 0%,#0088A8 100%);color:#fff}
+.getstarted .gs-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.getstarted .gs-steps li{display:flex;gap:16px;align-items:center}
+.getstarted .gs-ico{flex:none;width:64px;height:64px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.getstarted .gs-ico svg{width:32px;height:32px;fill:none;stroke:#0B3B4A;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.getstarted small{display:block;font-size:1rem;letter-spacing:.04em;opacity:.95}
+.getstarted b{display:block;font-size:1.2rem;line-height:1.25}
+.getstarted .gs-cta{text-align:center;margin-top:68px}
+.getstarted .gs-cta h2{color:#fff;font-size:clamp(1.9rem,3.6vw,2.8rem);margin:0 0 8px}
+.getstarted .gs-cta p{margin:0 0 22px;font-size:1.1rem}
+.getstarted .gs-btn{background:#fff;color:#006B87;box-shadow:0 4px 0 rgba(0,0,0,.18)}
+.getstarted .gs-alt{display:block;margin-top:16px;color:#fff;text-decoration:underline}
+@media (max-width:820px){.getstarted .gs-steps{grid-template-columns:1fr}}
+
+.getstarted .gs-steps{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.getstarted .gs-ico{width:56px;height:56px}
+.getstarted b{font-size:1.08rem}
+.getstarted em{display:block;font-style:normal;font-size:.88rem;opacity:.95;margin-top:3px;line-height:1.3}
+.getstarted .gs-cta{margin-top:56px;margin-bottom:26px}
+.getstarted .gs-form{max-width:780px;margin:0 auto;background:#fff;color:var(--ink);box-shadow:0 18px 40px rgba(0,60,80,.25)}
+.getstarted .gs-form .btn{width:100%;justify-content:center}
+.getstarted .gs-form .check{flex-direction:row;align-items:flex-start;gap:10px;font-weight:400}
+.getstarted .gs-form .check input{width:auto;margin-top:4px}
+.getstarted .gs-form .hp{position:absolute!important;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none}
+.getstarted .gs-alt{text-align:center;margin:22px 0 0;text-decoration:none}
+.getstarted .gs-alt a{color:#fff;text-decoration:underline}
+@media (max-width:980px){.getstarted .gs-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.getstarted .gs-steps{grid-template-columns:1fr}.getstarted .gs-form{grid-template-columns:1fr}}
+
+.stepband{background:#D9DFE3;padding:clamp(24px,3vw,34px) 0;color:var(--ink)}
+.stepband .gs-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.stepband .gs-steps li{display:flex;gap:14px;align-items:center}
+.stepband .gs-ico{flex:none;width:54px;height:54px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.stepband .gs-ico svg{width:28px;height:28px;fill:none;stroke:#006B87;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.stepband small{display:block;font-size:.9rem;letter-spacing:.04em;color:#4B5B63}
+.stepband b{display:block;font-size:1.05rem;line-height:1.25}
+.stepband em{display:block;font-style:normal;font-size:.86rem;color:#4B5B63;margin-top:3px;line-height:1.3}
+.getstarted .gs-cta{margin-top:0}
+@media (max-width:980px){.stepband .gs-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.stepband .gs-steps{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div id="splash" aria-hidden="true"><img class="sp-logo" src="../img/icon-blue.svg" alt="" width="492" height="556"><div class="sp-text"><img src="../img/logo-wordmark.svg" alt="" width="300" height="101"></div></div>
 <header class="site">
   <div class="wrap bar">
     <a class="brand" href="./" aria-label="Monicasa, maison des langues — home">
-      <img class="logo logo-full" src="../img/logo-tagline.svg" alt="" width="164" height="40"><img class="logo logo-short" src="../img/logo.svg" alt="" width="112" height="34">
+      <span class="lockup"><img class="logo logo-big" src="../img/logo.svg" alt="" width="214" height="52"><span class="lockup-tag" aria-hidden="true">maison des langues</span></span>
     </a>
-    <nav class="main" id="nav" aria-label="Main navigation"><a href="spanish-classes-montreal.html">Spanish</a><a href="english-classes-montreal.html">English</a><a href="french-classes-montreal.html">French</a><a href="kids-language-classes-montreal.html">The minis</a><a href="upcoming-groups.html">Calendar</a><a href="cultural-outings-montreal.html">Moments</a><a href="spanish-teacher-training-ele.html">ELE training</a><a href="about.html">Our house</a><a href="contact.html">Contact</a><a class="nav-cta" href="level-test.html">My level</a><a class="lang-switch" href="../" hreflang="fr" lang="fr">FR</a><a class="lang-switch" href="../es/" hreflang="es" lang="es">ES</a></nav>
+    <nav class="main" id="nav" aria-label="Main navigation"><div class="nav-dd"><button type="button" class="nav-dd-btn" aria-expanded="false" aria-haspopup="true">Courses</button><div class="nav-dd-menu"><a href="spanish-classes-montreal.html">Spanish course</a><a href="english-classes-montreal.html">English course</a><a href="french-classes-montreal.html">French course</a><a href="kids-language-classes-montreal.html">Kids’ course</a><a href="spanish-teacher-training-ele.html">Spanish teacher training (ELE)</a></div></div><a href="cultural-outings-montreal.html">Activities</a><a href="upcoming-groups.html">Schedule</a><a href="about.html">Our house</a><a href="contact.html">Contact</a><a class="nav-cta" href="course-enrollment.html">Sign up</a></nav><div class="langs" role="group" aria-label="Français · English · Español"><a href="../" hreflang="fr" lang="fr" aria-label="Français">FR</a><span class="cur" aria-current="true" lang="en">EN</span><a href="../es/" hreflang="es" lang="es" aria-label="Español">ES</a></div>
     <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><strong class="logo-word"><img class="mi" src="../img/m3d-blue.svg" alt="" width="492" height="556"><span class="sr">M</span>enu</strong></button>
   </div>
 </header>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><clipPath id="mclip" clipPathUnits="objectBoundingBox"><path transform="scale(0.0022099 0.0019970) translate(-62.0 -37.5)" d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z"/></clipPath></svg>
 <main>
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <p class="eyebrow">Language school and community in Montreal</p>
-      <h1>Here, you learn a language <span class="hl">in good company.</span></h1>
-      <p class="promo" style="display:inline-block;margin:14px 0 6px;padding:12px 18px;border-left:4px solid #00BAE1;background:#E6F8FC;color:#24282B;font-weight:500;line-height:1.5;border-radius:6px"><strong>Launch price:</strong> Spanish group course at <strong>$300 + tax</strong> (25 h) · sign-ups until January 31, 2027. <strong>No registration fee.</strong> <a href="spanish-classes-montreal.html#formules">See the options</a></p>
-      <p class="lead">No one to practise with? Here, you practise in class and outside it, with workshops, dinners and parties to really speak the language. In a group or in private classes, online or at home, and in person from January 2027, in a renovated, clean and pleasant space.</p>
-      <div class="ctas" style="margin-top:36px">
-        <a class="btn btn-primary" href="#moments">See upcoming activities</a>
-        <a class="btn btn-ghost" href="#cours">See our classes</a>
-      </div>
-      <p class="tel">Questions? <a class="js-wa" href="https://wa.me/14388126767?text=Hello%20Monicasa%21%20I%27d%20like%20some%20information%20about%20your%20classes." target="_blank" rel="noopener">Message us on WhatsApp</a> or call us: <a class="js-tel" href="tel:+14388126767"><strong>+1 438 812 6767</strong></a></p>
-      <p class="test-teaser">Not sure of your level? <a href="level-test.html">Take the free test (10 min max)</a></p>
-    </div>
-    <figure class="hero-mark mphoto"><img src="../img/hero-clase.jpg" alt="Spanish class in Montreal: a teacher presenting to a group of adults in front of the Monicasa screen" width="900" height="992"><svg class="moutline" viewBox="62.00 37.50 452.50 500.75" preserveAspectRatio="none" aria-hidden="true"><defs><mask id="mout" maskUnits="userSpaceOnUse" x="0" y="0" width="620" height="640"><rect width="620" height="640" fill="#fff"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#000"/></mask><linearGradient id="mgf" x1="0" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#6FE1F7"/><stop offset="1" stop-color="#00A6CE"/></linearGradient><filter id="msh" x="-20%" y="-20%" width="150%" height="150%"><feDropShadow dx="2" dy="9" stdDeviation="6" flood-color="#000" flood-opacity=".24"/></filter></defs><g mask="url(#mout)"><g filter="url(#msh)"><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(7.2,13.5)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(6.4,12.0)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(5.6,10.5)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(4.8,9.0)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(4.0,7.5)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(3.2,6.0)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(2.4,4.5)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(1.6,3.0)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(0.8,1.5)"/></g></g><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="none" stroke="url(#mgf)" stroke-width="11" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg></figure>
+<section class="hero vbg vhero">
+  <div class="vbg-car" aria-hidden="true"><div class="uno"><div class="foto"><img class="frente" src="../img/car-1.jpg?v=1215" style="object-position:center 16%" alt="" width="1600" height="900"></div><div class="foto"><img class="frente" src="../img/car-2.jpg" style="object-position:center 30%" alt="" width="1600" height="900"></div><div class="foto"><img class="frente" src="../img/car-10.jpg" style="object-position:center 50%" alt="" width="1600" height="900"></div><div class="foto"><img class="frente" src="../img/car-4.jpg" style="object-position:center 14%" alt="" width="1600" height="900"></div><div class="foto"><img class="frente" src="../img/car-9.jpg" style="object-position:center 54%" alt="" width="1600" height="900"></div></div></div>
+  <div class="vbg-shade" aria-hidden="true"></div>
+  <div class="wrap vbg-text">
+      <img class="hero-m" src="../img/m3d-blue.svg" alt="" width="492" height="556"><h1 class="v2"><span>Language school in Montreal:</span> <span>Spanish, English and French</span></h1>
+      <p class="sub">A new school where you speak <span class="hl">from the very first class.</span></p>
+      <div class="hz-row"><a class="promo" href="#cours">
+        <span class="promo-tag">Launch price</span>
+        <span class="promo-price"><b>$300</b><span class="promo-unit">+ taxes<br>25 h</span><s aria-label="Then $350">$350</s></span>
+        <span class="promo-what"><b>Spanish, English and French</b> · Group classes, online or in person<br>Sign up by January 31, 2027</span>
+      </a>
+      <div class="ctas">
+        <a class="btn btn-primary" href="#cours">See the courses</a>
+        <a class="btn btn-ghost" href="upcoming-groups.html">See the schedule</a>
+      </div></div>
   </div>
 </section>
-<div class="modes">
-  <div class="wrap">
-    <ul>
-      <li><h3><i></i>In a group</h3><p>You learn with other people, not alone in front of a screen.</p></li>
-      <li><h3><i></i>In and out of class</h3><p>Workshops, dinners and parties to really speak the language.</p></li>
-      <li><h3><i></i>Private classes too</h3><p>Private classes follow the same approach and include access to community activities.</p></li>
-      <li><h3><i></i>Online and at home</h3><p>Pick the format that suits you. Our in-person classes start in January 2027 at 1700 Saint-Joseph Blvd. East.</p></li>
-    </ul>
-  </div>
-</div>
-<section class="block dark" id="moments">
-  <div class="wrap split">
+<section class="block soft-gray" id="approche">
+  <div class="wrap appro2">
     <div>
-      <p class="mlabel"><img class="mi" src="../img/m3d-blue.svg" alt="" width="492" height="556"><span class="sr">m</span>oments</p>
-      <h2>Activities to practise the language, open to everyone.</h2>
-      <p class="body muted">An app can correct your grammar. It can't introduce you to anyone. At Monicasa, we get together to speak the language, even if you're not a student. Monicasa students join at no cost (materials extra, where applicable).</p>
-      <div class="ctas" style="margin-top:28px"><a class="btn btn-ghost" href="cultural-outings-montreal.html">See the activities</a></div>
+    <p class="eyebrow">At Monicasa</p>
+    <h2>You understand, but you freeze when it’s time to speak?</h2>
+    <p class="body">It happens to a lot of people, especially after learning a language from books. Here, you speak right away, in groups of 10 people or fewer, with everyday situations.</p>
     </div>
-    <article class="event" data-date="2026-11-08"><img class="event-img" src="../img/taller-5.jpg" alt="Cacao and pre-Columbian designs" loading="lazy" width="900" height="506"><p class="eyebrow">Next activity</p><div class="date"><b>8</b><span>November<br>Sunday · 10:30 a.m.</span></div><h3>Cacao flavours and pre-Columbian design</h3><dl><dt>Place</dt><dd>Bibliothèque interculturelle</dd><dt>Price</dt><dd>Free, for everyone</dd></dl><a class="btn btn-primary msign" href="https://montreal.ca/evenements/ateliers-creatifs-interculturels-francais-espagnol-119999" target="_blank" rel="noopener">Sign me up</a></article><article class="event" data-date="2026-11-29" style="display:none"><img class="event-img" src="../img/taller-6.jpg" alt="Aluminum embossing: milagritos and recycled ex-voto hearts" loading="lazy" width="900" height="506"><p class="eyebrow">Next activity</p><div class="date"><b>29</b><span>November<br>Sunday · 10:30 a.m.</span></div><h3>Aluminium embossing: “Milagritos” and recycled ex-voto hearts</h3><dl><dt>Place</dt><dd>Bibliothèque interculturelle</dd><dt>Price</dt><dd>Free, for everyone</dd></dl><a class="btn btn-primary msign" href="https://montreal.ca/evenements/ateliers-creatifs-interculturels-francais-espagnol-119999" target="_blank" rel="noopener">Sign me up</a></article><article class="event" data-date="2026-12-20" style="display:none"><img class="event-img" src="../img/taller-7.jpg" alt="Christmas Ojos de Dios, a Latin American winter tradition" loading="lazy" width="900" height="506"><small style="opacity:.7;font-size:.72rem;margin-top:-10px">Illustrative image</small><p class="eyebrow">Next activity</p><div class="date"><b>20</b><span>December<br>Sunday · 10:30 a.m.</span></div><h3>Christmas “Ojos de Dios”: winter traditions in Latin America</h3><dl><dt>Place</dt><dd>Bibliothèque interculturelle</dd><dt>Price</dt><dd>Free, for everyone</dd></dl><a class="btn btn-primary msign" href="https://montreal.ca/evenements/ateliers-creatifs-interculturels-francais-espagnol-119999" target="_blank" rel="noopener">Sign me up</a></article><article class="event" data-date="2027-01-30" style="display:none"><img class="event-img" src="../img/taller-1.jpg" alt="Mexican folk art painted on amate paper" loading="lazy" width="900" height="506"><p class="eyebrow">Next activity</p><div class="date"><b>30</b><span>January<br>Saturday</span></div><h3>The Art of Amate and the Words of Nature</h3><dl><dt>Place</dt><dd>Monicasa, 1700 Saint-Joseph Blvd. East, Unit 7</dd></dl><a class="btn btn-primary" href="cultural-outings-montreal.html#ateliers-monicasa">See the workshop</a></article><article class="event" data-date="2027-02-27" style="display:none"><img class="event-img" src="../img/taller-2.jpg" alt="Brightly painted wooden figures, alebrije style" loading="lazy" width="900" height="506"><p class="eyebrow">Next activity</p><div class="date"><b>27</b><span>February<br>Saturday</span></div><h3>Themed bookmarks: “Alebrijes”</h3><dl><dt>Place</dt><dd>Monicasa, 1700 Saint-Joseph Blvd. East, Unit 7</dd></dl><a class="btn btn-primary" href="cultural-outings-montreal.html#ateliers-monicasa">See the workshop</a></article><article class="event" data-date="2027-03-27" style="display:none"><img class="event-img" src="../img/taller-3.jpg" alt="Colourful mini piñatas" loading="lazy" width="900" height="506"><p class="eyebrow">Next activity</p><div class="date"><b>27</b><span>March<br>Saturday</span></div><h3>Popular cardboard craft: traditional mini-piñatas</h3><dl><dt>Place</dt><dd>Monicasa, 1700 Saint-Joseph Blvd. East, Unit 7</dd></dl><a class="btn btn-primary" href="cultural-outings-montreal.html#ateliers-monicasa">See the workshop</a></article><article class="event" data-date="2027-04-24" style="display:none"><img class="event-img" src="../img/taller-5.jpg" alt="Cacao and pre-Columbian designs" loading="lazy" width="900" height="506"><p class="eyebrow">Next activity</p><div class="date"><b>24</b><span>April<br>Saturday</span></div><h3>Cacao flavours and pre-Columbian design</h3><dl><dt>Place</dt><dd>Monicasa, 1700 Saint-Joseph Blvd. East, Unit 7</dd></dl><a class="btn btn-primary" href="cultural-outings-montreal.html#ateliers-monicasa">See the workshop</a></article><article class="event" data-date="2027-05-29" style="display:none"><img class="event-img" src="../img/taller-6.jpg" alt="Aluminum embossing: milagritos and recycled ex-voto hearts" loading="lazy" width="900" height="506"><p class="eyebrow">Next activity</p><div class="date"><b>29</b><span>May<br>Saturday</span></div><h3>Aluminium embossing: “Milagritos” and recycled ex-voto hearts</h3><dl><dt>Place</dt><dd>Monicasa, 1700 Saint-Joseph Blvd. East, Unit 7</dd></dl><a class="btn btn-primary" href="cultural-outings-montreal.html#ateliers-monicasa">See the workshop</a></article>
+    <figure class="cp-photo m mf"><img class="f-atelier" src="../img/foto-atelier.jpg" alt="Monicasa workshop: a participant shows her aluminium heart" width="955" height="1050" loading="lazy"><svg class="moutline" viewBox="62.00 37.50 452.50 500.75" preserveAspectRatio="none" aria-hidden="true"><defs><mask id="mout" maskUnits="userSpaceOnUse" x="0" y="0" width="620" height="640"><rect width="620" height="640" fill="#fff"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#000"/></mask><linearGradient id="mgf" x1="0" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#6FE1F7"/><stop offset="1" stop-color="#00A6CE"/></linearGradient><filter id="msh" x="-20%" y="-20%" width="150%" height="150%"><feDropShadow dx="2" dy="9" stdDeviation="6" flood-color="#000" flood-opacity=".24"/></filter></defs><g mask="url(#mout)"><g filter="url(#msh)"><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(7.2,13.5)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(6.4,12.0)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(5.6,10.5)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(4.8,9.0)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(4.0,7.5)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(3.2,6.0)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(2.4,4.5)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(1.6,3.0)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(0.8,1.5)"/></g></g><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="none" stroke="url(#mgf)" stroke-width="11" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg></figure>
   </div>
 </section>
 <section class="block" id="cours">
   <div class="wrap">
-    <div class="sec-head">
-      <div><div class="lead-mark"><img class="big-m" src="../img/m3d-blue.svg" alt="" width="492" height="556"><div><p class="eyebrow">Our classes in Montreal</p><h2>Three languages, one way of learning: together.</h2></div></div></div>
-      <p>Group or private classes, intensive, online or at home. Every class starts from your level, and all of them include access to community activities so you can practise outside class.</p>
+    <div class="sec-head"><div><p class="eyebrow">Courses</p><h2>Our language courses in Montreal</h2></div><p>From beginner to advanced, in a group or private, online or in class.</p></div>
+    <div class="lvl-strip"><div class="lvl-txt"><p class="eyebrow">Free test · 10 minutes</p><h3>What’s your level?</h3><p>Find out before choosing your course.</p></div><div class="lvl-btns"><a class="lvl-b" href="level-test.html#es"><svg class="fl" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#C60B1E"/><rect y="5" width="30" height="10" fill="#FFC400"/></svg><span>Spanish</span></a><a class="lvl-b" href="level-test.html#en"><svg class="fl" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#C8102E" stroke-width="1.6"/><path d="M15 0V20M0 10H30" stroke="#fff" stroke-width="6"/><path d="M15 0V20M0 10H30" stroke="#C8102E" stroke-width="3.4"/></svg><span>English</span></a><a class="lvl-b" href="level-test.html#fr"><svg class="fl" viewBox="0 0 30 20" aria-hidden="true"><rect width="10" height="20" fill="#0055A4"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#EF4135"/></svg><span>French</span></a></div></div>
+    <div class="cards">
+      <a class="card" href="spanish-classes-montreal.html"><div class="top t-es"><svg class="fl" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#C60B1E"/><rect y="5" width="30" height="10" fill="#FFC400"/></svg><span>Spanish</span></div><div class="body"><h3>Spanish course</h3><p><b class="cprice">From $300 + taxes · launch price</b>25 h · 10 weeks<br>Group or private<br>Online or in class<br>Cultural activities included*</p><span class="go">See the course</span></div></a>
+      <a class="card" href="english-classes-montreal.html"><div class="top t-en"><svg class="fl" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#C8102E" stroke-width="1.6"/><path d="M15 0V20M0 10H30" stroke="#fff" stroke-width="6"/><path d="M15 0V20M0 10H30" stroke="#C8102E" stroke-width="3.4"/></svg><span>English</span></div><div class="body"><h3>English course</h3><p><b class="cprice">From $300 + taxes · launch price</b>25 h · 10 weeks<br>Group or private<br>Online or in class<br>Cultural activities included*</p><span class="go">See the course</span></div></a>
+      <a class="card" href="french-classes-montreal.html"><div class="top t-fr"><svg class="fl" viewBox="0 0 30 20" aria-hidden="true"><rect width="10" height="20" fill="#0055A4"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#EF4135"/></svg><span>French</span></div><div class="body"><h3>French course</h3><p><b class="cprice">From $300 + taxes · launch price</b>25 h · 10 weeks<br>Group or private<br>Online or in class<br>Cultural activities included*</p><span class="go">See the course</span></div></a>
+      <a class="card" href="kids-language-classes-montreal.html"><div class="top t-kids"><span>Kids</span></div><div class="body"><h3>Kids’ course</h3><p><b class="cprice">From $250 + taxes · launch price</b>15 h<br>Group or private<br>Online or in class</p><span class="go">See the course</span></div></a>
+      <a class="card" href="spanish-teacher-training-ele.html"><div class="top t-ele"><span>ELE training</span></div><div class="body"><h3>Spanish teacher training</h3><p><b class="cprice">$1,000 · $800 if you pay in one payment</b>35 h · 10 weeks<br>In a group, with real practice<br>In class at Monicasa</p><span class="go">See the training</span></div></a>
     </div>
-    <div class="langs">
-      <a class="lcard" href="spanish-classes-montreal.html"><span class="tag">Spanish</span><h3>Spanish classes</h3><blockquote>From your first words to fluent conversation, with people who speak Spanish every day.</blockquote><span class="more"><span>→</span> Formats and prices</span></a>
-      <a class="lcard" href="english-classes-montreal.html"><span class="tag">English</span><h3>English classes</h3><blockquote>For work, travel or everyday life in Montreal.</blockquote><span class="more"><span>→</span> Formats and prices</span></a>
-      <a class="lcard" href="french-classes-montreal.html"><span class="tag">French</span><h3>French classes</h3><blockquote>To live Montreal in French: at work, at the market, with friends.</blockquote><span class="more"><span>→</span> Formats and prices</span></a>
-    </div>
-    <a class="kids-band" href="kids-language-classes-montreal.html">
-      <div><span class="tag" style="background:#fff">Kids</span><h3>Language classes for kids</h3><p>Spanish, English and French in groups for children only, never mixed with adults.</p></div>
-      <span class="more"><span>→</span> Discover</span>
-    </a>
+    <p class="cp-note">* For some activities, we only ask for the cost of materials.</p>
   </div>
 </section>
-<section class="block tight">
+<section class="block soft-gray" id="pourquoi">
   <div class="wrap">
-    <div class="sec-head">
-      <div><p class="eyebrow">How it works</p><h2>Getting started is simple.</h2></div>
-      <p>Just 3 steps.</p>
-    </div>
-    <div class="steps">
-      <div class="step"><span class="n">1</span><h3>Find your level</h3><p>Free test, 10 minutes at most, instant result.</p><a class="step-link" href="level-test.html">Take the test <span aria-hidden="true">→</span></a></div><div class="step"><span class="n">2</span><h3>Choose your group</h3><p>Check the calendar: dates, times and available spots.</p><a class="step-link" href="upcoming-groups.html">See the calendar <span aria-hidden="true">→</span></a></div><div class="step"><span class="n">3</span><h3>Sign up and start learning</h3><p>Book your place online. We confirm, and you start.</p><a class="step-link" href="course-enrollment.html">Sign up <span aria-hidden="true">→</span></a></div>
-    </div>
+    <div class="sec-head"><div><p class="eyebrow">Why Monicasa</p><h2>Why study at Monicasa?</h2></div><p>Because a language is learned first and foremost with the right people.</p></div>
+    <ul class="why4 why6 why-frame">
+      <li><svg class="why-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3ZM5 13.2v4L12 21l7-3.8v-4L12 17l-7-3.8Z"/></svg><h3>Teaching is their profession</h3><p class="why-line">University training in education or language teaching.</p></li>
+      <li><svg class="why-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.9 6h-3a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8ZM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.8 1.9-4ZM4.3 14a8 8 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4H4.3Zm.8 2h3a15.7 15.7 0 0 0 1.4 3.6A8 8 0 0 1 5.1 16ZM8.1 8h-3a8 8 0 0 1 4.4-3.6A15.7 15.7 0 0 0 8.1 8ZM12 20c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.8-1.9 4Zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4Zm.3 5.6c.6-1.1 1.1-2.4 1.4-3.6h3a8 8 0 0 1-4.4 3.6Zm1.7-5.6a16.5 16.5 0 0 0 0-4h3.4a8 8 0 0 1 0 4h-3.4Z"/></svg><h3>Spanish with native teachers</h3><p class="why-line">From Spain and Latin America.</p></li>
+      <li><svg class="why-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.3 18.2 21l-1.6-7L22 9.2l-7.2-.6L12 2 9.2 8.6 2 9.2 7.4 14l-1.6 7L12 17.3Z"/></svg><h3>Lively, motivating classes</h3><p class="why-line">A friendly, trusting atmosphere that gives you the confidence to speak.</p></li>
+      <li><svg class="why-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v11H7l-3 3V4Zm4 5h8V7H8v2Zm0 3h5v-2H8v2Z"/></svg><h3>You speak from the first class</h3><p class="why-line">Real-life situations, so you can speak from day one.</p></li>
+      <li><svg class="why-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm0 2c-2.7 0-6 1.3-6 4v2h12v-2c0-2.7-3.3-4-6-4Zm8 0c-.3 0-.7 0-1 .1 1.2.9 2 2.1 2 3.9v2h5v-2c0-2.7-3.3-4-6-4Z"/></svg><h3>A community to practise with</h3><p class="why-line">Workshops, dinners and cultural activities to practise while having fun.</p></li>
+      <li><svg class="why-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 10.4 3.3 3.3-1.4 1.4-3.9-3.9V6h2v6.4Z"/></svg><h3>A schedule that fits you</h3><p class="why-line">Private, online or in class.</p></li>
+    <li class="why-mid" role="presentation"><figure class="cp-photo m"><img src="../img/pourquoi-centro.jpg" alt="Three people smile as they show the mini piñatas they made during a cultural workshop" width="820" height="904" loading="lazy"><svg class="moutline" viewBox="62.00 37.50 452.50 500.75" preserveAspectRatio="none" aria-hidden="true"><defs><mask id="mout" maskUnits="userSpaceOnUse" x="0" y="0" width="620" height="640"><rect width="620" height="640" fill="#fff"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#000"/></mask><linearGradient id="mgf" x1="0" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#6FE1F7"/><stop offset="1" stop-color="#00A6CE"/></linearGradient><filter id="msh" x="-20%" y="-20%" width="150%" height="150%"><feDropShadow dx="2" dy="9" stdDeviation="6" flood-color="#000" flood-opacity=".24"/></filter></defs><g mask="url(#mout)"><g filter="url(#msh)"><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(7.2,13.5)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(6.4,12.0)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(5.6,10.5)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(4.8,9.0)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(4.0,7.5)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(3.2,6.0)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(2.4,4.5)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(1.6,3.0)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(0.8,1.5)"/></g></g><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="none" stroke="url(#mgf)" stroke-width="11" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg></figure></li></ul>
+    <p class="why-safe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Zm-1.2 14.2-3.6-3.6 1.4-1.4 2.2 2.2 5-5 1.4 1.4-6.4 6.4Z"/></svg><span><b>Risk-free enrolment:</b> if you cancel before the first class, you get a full refund.</span></p>
   </div>
 </section>
-<section class="block">
-  <div class="wrap">
-    <div class="ele-grid">
+<section class="block soft" id="moments">
+  <div class="wrap split">
     <div>
-      <p class="eyebrow">Spanish teacher training</p>
-      <h2>Become a teacher of Spanish as a foreign language.</h2>
-      <p class="body muted">A 10-week training in Montreal to learn to teach Spanish, aligned with the CEFR, with practice at Montreal organizations.</p>
-      <div class="facts">
-        <div><b>30 h</b><span>of classroom training</span></div>
-        <div><b>10 h</b><span>minimum practice with real students</span></div>
-        <div><b>CEFR</b><span>as the reference framework</span></div>
-      </div>
-      <div class="ctas" style="margin-top:32px"><a class="btn btn-primary" href="spanish-teacher-training-ele.html">Discover the ELE training</a></div>
+      <p class="mlabel" aria-label="Moments"><span class="sr">moments</span><span aria-hidden="true"><img class="mi" src="../img/m3d-blue.svg" alt="" width="492" height="556">oments</span></p>
+      <h2>Cultural activities to practise outside class</h2>
+      <p class="body muted">Workshops, dinners and parties, open to everyone. It’s often there that you catch yourself speaking without thinking.</p><p class="body muted" style="margin-top:10px">Free for our students (except materials, if any).</p>
+      <div class="ctas" style="margin-top:28px"><a class="btn btn-ghost" href="cultural-outings-montreal.html">See all activities</a></div>
     </div>
-    <img class="ele-photo" src="../img/ele-alumnas.jpg" alt="Participants of the Monicasa Spanish teacher training (ELE)" loading="lazy" width="1000" height="1000">
+<article class="event light" data-date="2026-12-20" data-next="Next activity"><img class="event-img" src="../img/taller-7.jpg" alt="Christmas Ojos de Dios, a winter tradition from Latin America" loading="lazy" width="900" height="506"><p class="eyebrow">Next activity</p><div class="date"><b>20</b><span>December<br>Sunday · 10:30 a.m.</span></div><h3>Christmas “Ojos de Dios”: winter traditions in Latin America</h3><dl><dt>Where</dt><dd>Bibliothèque interculturelle</dd><dt>Price</dt><dd>Free, open to everyone</dd></dl><a  class="btn btn-primary" href="https://montreal.ca/evenements/ateliers-creatifs-interculturels-francais-espagnol-119999" target="_blank" rel="noopener"><span>Sign up</span> <span aria-hidden="true">→</span></a></article><article class="event light" data-date="2027-01-30" data-next="Next activity" style="display:none"><img class="event-img" src="../img/taller-1.jpg" alt="Mexican folk art painted on amate paper" loading="lazy" width="900" height="506"><p class="eyebrow">Upcoming workshop</p><div class="date"><b>30</b><span>January<br>Saturday</span></div><h3>The art of amate and the words of nature</h3><dl><dt>Where</dt><dd>Monicasa, 1700, boul. Saint-Joseph Est, unit 7</dd></dl><a class="btn btn-primary" href="cultural-outings-montreal.html#ateliers-monicasa">See the workshop</a></article><article class="event light" data-date="2027-02-27" data-next="Next activity" style="display:none"><img class="event-img" src="../img/taller-2.jpg" alt="Brightly painted wooden figurines, alebrije style" loading="lazy" width="900" height="506"><p class="eyebrow">Upcoming workshop</p><div class="date"><b>27</b><span>February<br>Saturday</span></div><h3>Themed bookmarks: “Alebrijes”</h3><dl><dt>Where</dt><dd>Monicasa, 1700, boul. Saint-Joseph Est, unit 7</dd></dl><a class="btn btn-primary" href="cultural-outings-montreal.html#ateliers-monicasa">See the workshop</a></article><article class="event light" data-date="2027-03-27" data-next="Next activity" style="display:none"><img class="event-img" src="../img/taller-3.jpg" alt="Colourful mini-piñatas" loading="lazy" width="900" height="506"><p class="eyebrow">Upcoming workshop</p><div class="date"><b>27</b><span>March<br>Saturday</span></div><h3>Folk papier-mâché: traditional mini-piñatas</h3><dl><dt>Where</dt><dd>Monicasa, 1700, boul. Saint-Joseph Est, unit 7</dd></dl><a class="btn btn-primary" href="cultural-outings-montreal.html#ateliers-monicasa">See the workshop</a></article><article class="event light" data-date="2027-04-24" data-next="Next activity" style="display:none"><img class="event-img" src="../img/taller-5.jpg" alt="Cacao and pre-Columbian patterns" loading="lazy" width="900" height="506"><p class="eyebrow">Upcoming workshop</p><div class="date"><b>24</b><span>April<br>Saturday</span></div><h3>Cacao flavours and pre-Columbian design</h3><dl><dt>Where</dt><dd>Monicasa, 1700, boul. Saint-Joseph Est, unit 7</dd></dl><a class="btn btn-primary" href="cultural-outings-montreal.html#ateliers-monicasa">See the workshop</a></article><article class="event light" data-date="2027-05-29" data-next="Next activity" style="display:none"><img class="event-img" src="../img/taller-6.jpg" alt="Aluminum repoussé: milagritos and ex-voto hearts" loading="lazy" width="900" height="506"><p class="eyebrow">Upcoming workshop</p><div class="date"><b>29</b><span>May<br>Saturday</span></div><h3>Aluminum repoussé: “Milagritos” and recycled ex-voto hearts</h3><dl><dt>Where</dt><dd>Monicasa, 1700, boul. Saint-Joseph Est, unit 7</dd></dl><a class="btn btn-primary" href="cultural-outings-montreal.html#ateliers-monicasa">See the workshop</a></article>
+    </div>
+</section>
+<section class="block soft-gray" id="avis">
+  <div class="wrap rev">
+    <div class="rev-head">
+      <div class="score"><span>5,0</span><span class="stars" role="img" aria-label="5 stars out of 5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.8L12 17.7 6 21l1.3-6.8-5-4.7 6.8-.8L12 2.5z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.8L12 17.7 6 21l1.3-6.8-5-4.7 6.8-.8L12 2.5z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.8L12 17.7 6 21l1.3-6.8-5-4.7 6.8-.8L12 2.5z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.8L12 17.7 6 21l1.3-6.8-5-4.7 6.8-.8L12 2.5z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.8L12 17.7 6 21l1.3-6.8-5-4.7 6.8-.8L12 2.5z"/></svg></span></div>
+      <p class="score-sub">Student reviews</p>
+      <h2>What our students say</h2>
+      <div class="rev-nav"><button type="button" id="revPrev" aria-label="Previous review"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="revNext" aria-label="Next review"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+    <div class="rev-track" id="revTrack" tabindex="0" aria-label="Student reviews"><article class="rcard"><svg class="bub" viewBox="62 37 453 502" aria-hidden="true"><defs><linearGradient id="bgA" x1="0" y1="0" x2=".6" y2="1"><stop offset="0" stop-color="#6FE1F7"/><stop offset="1" stop-color="#00A6CE"/></linearGradient></defs><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="url(#bgA)"/><clipPath id="ca"><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z"/></clipPath><image href="../img/alice-foto.jpg" x="62" y="37" width="453" height="453" preserveAspectRatio="xMidYMid slice" clip-path="url(#ca)"/></svg><div class="rate"><span>5,0</span><span class="stars" role="img" aria-label="5 stars out of 5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.8L12 17.7 6 21l1.3-6.8-5-4.7 6.8-.8L12 2.5z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.8L12 17.7 6 21l1.3-6.8-5-4.7 6.8-.8L12 2.5z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.8L12 17.7 6 21l1.3-6.8-5-4.7 6.8-.8L12 2.5z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.8L12 17.7 6 21l1.3-6.8-5-4.7 6.8-.8L12 2.5z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.8L12 17.7 6 21l1.3-6.8-5-4.7 6.8-.8L12 2.5z"/></svg></span></div><h3>Alice L.</h3><div class="who">Spanish student · intermediate 1<br>Private lessons at home · 2 years with Monica</div><blockquote>“I really like that Monica adapts the lessons to my pace and my interests. […] We talk a lot about everything during the lessons to practise pronunciation. I like the varied techniques we use (audio, video, books, etc.).”</blockquote><small class="tr">Translated from Spanish</small><button type="button" class="orig-btn" data-orig="../img/alice-message-original.jpg" data-alt="Alice’s original WhatsApp message, sent on October 30, 2026" data-close="Close">See the original message</button></article><article class="rcard"><svg class="bub" viewBox="62 37 453 502" aria-hidden="true"><defs><clipPath id="cm"><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z"/></clipPath></defs><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#00A6CE"/><image href="../img/michele-visage.jpg" x="62" y="37" width="453" height="453" preserveAspectRatio="xMidYMid slice" clip-path="url(#cm)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="none" stroke="#00A6CE" stroke-width="10" stroke-linejoin="round"/></svg><div class="rate"><span>5,0</span><span class="stars" role="img" aria-label="5 stars out of 5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.8L12 17.7 6 21l1.3-6.8-5-4.7 6.8-.8L12 2.5z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.8L12 17.7 6 21l1.3-6.8-5-4.7 6.8-.8L12 2.5z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.8L12 17.7 6 21l1.3-6.8-5-4.7 6.8-.8L12 2.5z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.8L12 17.7 6 21l1.3-6.8-5-4.7 6.8-.8L12 2.5z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.8L12 17.7 6 21l1.3-6.8-5-4.7 6.8-.8L12 2.5z"/></svg></span></div><h3>Michele P.</h3><div class="who">Spanish student · advanced<br>Private online lessons · 3 years with Monica</div><blockquote>“I really love the Spanish language and it is a great memory exercise. […] On top of that, the option of taking classes online is a great advantage. The classes also include a cultural component about Spanish-speaking countries. I have learned a lot and I feel more and more comfortable speaking the language. The classes are very well structured and the pace is well suited. Monica, my teacher, is very attentive and an excellent educator. I recommend the course to people of all ages, whether for pleasure or for work.”</blockquote></article><article class="rcard"><svg class="bub" viewBox="62 37 453 502" aria-hidden="true"><defs><clipPath id="ce"><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z"/></clipPath></defs><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#00A6CE"/><image href="../img/etienne-visage.jpg" x="62" y="37" width="453" height="453" preserveAspectRatio="xMidYMid slice" clip-path="url(#ce)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="none" stroke="#00A6CE" stroke-width="10" stroke-linejoin="round"/></svg><div class="rate"><span>5,0</span><span class="stars" role="img" aria-label="5 stars out of 5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.8L12 17.7 6 21l1.3-6.8-5-4.7 6.8-.8L12 2.5z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.8L12 17.7 6 21l1.3-6.8-5-4.7 6.8-.8L12 2.5z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.8L12 17.7 6 21l1.3-6.8-5-4.7 6.8-.8L12 2.5z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.8L12 17.7 6 21l1.3-6.8-5-4.7 6.8-.8L12 2.5z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.8L12 17.7 6 21l1.3-6.8-5-4.7 6.8-.8L12 2.5z"/></svg></span></div><h3>Étienne P.</h3><div class="who">Spanish student · advanced<br>Home classes · 2 years with Monica</div><blockquote>“The biggest change has been the continuous refinement and improvement of my spoken and written Spanish. […] I think less before expressing myself and I feel more at ease having conversations on a wider variety of topics. […] I really enjoyed the mix of conversations […] and more classic grammar exercises. […] It’s never too late to start or to improve a language you already know.”</blockquote><small class="tr">Translated from French</small></article></div>
+  </div>
+  <script>(function(){var t=document.getElementById('revTrack');if(!t)return;var cards=[].slice.call(t.querySelectorAll('.rcard'));var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;var L=0,paused=false,timer=0,vis=true,last=0;
+function go(d){var c=t.querySelector('.rcard');hold(4000);t.scrollBy({left:d*(c.offsetWidth+18),behavior:'smooth'})}
+function hold(ms){paused=true;clearTimeout(timer);timer=setTimeout(function(){paused=false},ms)}
+document.getElementById('revPrev').onclick=function(){if(L&&t.scrollLeft<=2)t.scrollLeft+=L;go(-1)};document.getElementById('revNext').onclick=function(){go(1)};
+if(rm||cards.length<2)return;
+cards.forEach(function(c){var k=c.cloneNode(true);k.setAttribute('aria-hidden','true');k.setAttribute('inert','');t.appendChild(k)});
+t.style.scrollSnapType='none';
+function size(){var k=t.querySelectorAll('.rcard')[cards.length];L=k.offsetLeft-cards[0].offsetLeft}
+size();addEventListener('resize',size);
+['mouseenter','focusin','pointerdown','touchstart','wheel'].forEach(function(e){t.addEventListener(e,function(){hold(3500)},{passive:true})});
+t.addEventListener('mouseleave',function(){hold(1200)});
+if(window.IntersectionObserver)new IntersectionObserver(function(a){vis=a[0].isIntersecting}).observe(t);
+var pos=0;
+function tick(ts){var dt=last?Math.min(ts-last,60):16;last=ts;
+if(L){if(paused||!vis){pos=t.scrollLeft}else{pos+=dt*0.05;t.scrollLeft=pos}
+if(t.scrollLeft>=L){t.scrollLeft-=L;pos=t.scrollLeft}}
+requestAnimationFrame(tick)}
+requestAnimationFrame(tick)})();</script>
+</section>
+<section class="stepband" id="etapes"><div class="wrap"><div class="sec-head"><div><p class="eyebrow">In 4 steps</p><h2>How it works</h2></div></div><div class="steps-duo"><div class="cp-photo m gm"><img width="905" height="1002" src="../img/foto-groupe-m.jpg" alt="The Monicasa group with the hearts made in the workshop" loading="lazy"><svg class="moutline" viewBox="62.00 37.50 452.50 500.75" preserveAspectRatio="none" aria-hidden="true"><defs><mask id="mout" maskUnits="userSpaceOnUse" x="0" y="0" width="620" height="640"><rect width="620" height="640" fill="#fff"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#000"/></mask><linearGradient id="mgf" x1="0" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#6FE1F7"/><stop offset="1" stop-color="#00A6CE"/></linearGradient><filter id="msh" x="-20%" y="-20%" width="150%" height="150%"><feDropShadow dx="2" dy="9" stdDeviation="6" flood-color="#000" flood-opacity=".24"/></filter></defs><g mask="url(#mout)"><g filter="url(#msh)"><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(7.2,13.5)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(6.4,12.0)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(5.6,10.5)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(4.8,9.0)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(4.0,7.5)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(3.2,6.0)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(2.4,4.5)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(1.6,3.0)"/><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="#007794" transform="translate(0.8,1.5)"/></g></g><path d="M 514.3 184.1 L 514.3 538.2 L 303.6 405.4 L 62.1 405.4 L 62.1 183.6 C 62.1 103.2 127.5 37.7 207.9 37.7 C 236.5 37.7 264 46 287.9 61.6 C 311.8 46 339.4 37.7 367.9 37.7 C 448.6 37.7 514.3 103.4 514.3 184.1 Z" fill="none" stroke="url(#mgf)" stroke-width="11" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg></div><ol class="gs-steps"><li><span class="gs-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><span><small>Step 1</small><b>Choose your course</b><em>Level test optional, but recommended</em></span></li><li><span class="gs-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4V5z"/><path d="M8 9h8M8 12h5"/></svg></span><span><small>Step 2</small><b>Sign up</b><em>Online, or write to us</em></span></li><li><span class="gs-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span><span><small>Step 3</small><b>Reserve your spot</b><em>By Interac e-Transfer</em></span></li><li><span class="gs-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.5-5-2-8-1.5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-13C17 4 14 4.5 12 6z"/><path d="M12 6v13"/></svg></span><span><small>Step 4</small><b>Come and speak</b><em>Invoice by email, then your first class</em></span></li></ol></div></div></section>
+<section class="block getstarted" id="commencer">
+  <div class="wrap">
+    
+    <div class="gs-cta">
+      <h2>Let’s go!</h2>
+      <p>Tell us what you’re looking for, the Monicasa team will reply quickly.</p>
+    </div>
+    <form class="cf gs-form" id="cf" novalidate>
+      <label>First and last name<input id="f-nom" name="name" type="text" autocomplete="name" maxlength="80" required></label>
+      <label>Email<input id="f-mail" name="email" type="email" autocomplete="email" maxlength="120" required></label>
+      <label>Courses<select id="f-langue" name="course"><option value="es">Spanish</option><option value="en">English</option><option value="fr">French</option><option value="kids">Kids’ course</option><option value="ele">Spanish teacher training (ELE)</option></select></label>
+      <label>Your experience with this language<select id="f-exp" name="experience" required><option value="">Choose an answer</option><option value="none">None: I’m starting out</option><option value="some">A few basics</option><option value="courses">I’ve taken classes before</option><option value="conversation">I can hold a conversation</option><option value="unsure">I don’t know</option></select></label>
+      <label class="full">Format you’re interested in<select id="f-format" name="format"><option value="unsure">I don’t know yet</option><option value="group">Group (10 people max.)</option><option value="private">Private class</option><option value="semi">Semi-private class</option><option value="intensive">Intensive</option><option value="online">Online</option><option value="home">At home (extra fee)</option></select></label>
+      <fieldset class="full" id="f-dispo"><legend>Your availability</legend><div class="opts"><label><input type="checkbox" name="availability" value="weekam">Weekdays, mornings</label><label><input type="checkbox" name="availability" value="weekpm">Weekdays, afternoons</label><label><input type="checkbox" name="availability" value="weekeve">Weekdays, evenings</label><label><input type="checkbox" name="availability" value="weekend">Weekends</label></div></fieldset>
+      <div class="hp" aria-hidden="true"><label>Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+      <label class="check full"><input id="f-ok" type="checkbox" required><span>I agree that this information may be sent to Monicasa by email so they can answer my request, in accordance with its <a href="privacy-policy.html">privacy policy</a>.</span></label>
+      <div class="full"><button class="btn btn-primary" type="submit">Send my request</button></div>
+      <p class="msg full" id="cfmsg" role="status" hidden></p>
+    </form>
+    <p class="gs-alt">Ready? <a href="course-enrollment.html">Sign up directly online</a> or <a href="level-test.html">take the level test</a>.</p>
+  </div>
+</section>
+<section class="block" id="blogue">
+  <div class="wrap">
+    <div class="sec-head"><div><p class="eyebrow">Blog</p><h2>Tips for learning a language in Montreal</h2></div><p><a href="blog.html">See all articles</a></p></div>
+    <div class="posts">
+      <a class="post" href="how-to-choose-spanish-course-montreal.html"><small>Reading time: 4 min</small><h3>How to choose your Spanish course in Montreal</h3><span class="go">Read the article</span></a>
+      <a class="post" href="spanish-spain-or-latin-america.html"><small>Reading time: 5 min</small><h3>Spanish from Spain or Latin America: which one should you learn?</h3><span class="go">Read the article</span></a>
     </div>
   </div>
 </section>
-<section class="contact">
-  <div class="wrap contact-grid">
-    <div><h2>Come talk with us.</h2><p>A question about a class, a level or an activity? We answer you ourselves.</p></div>
-    <div class="ctas"><a href="https://wa.me/14388126767?text=Hello%20Monicasa%21%20I%27d%20like%20some%20information%20about%20your%20classes." target="_blank" rel="noopener" class="js-wa btn btn-dark">Message us on WhatsApp</a><a class="btn btn-ghost js-tel" href="tel:+14388126767">+1 438 812 6767</a></div>
+<section class="block tight" id="faq">
+  <div class="wrap faq4">
+    <div class="sec-head"><div><p class="eyebrow">FAQ</p><h2>Frequently asked questions</h2></div><p></p></div>
+    <div class="faq">
+      <details><summary>How many people does it take for a group to start?</summary><p>A group has 10 people maximum. It starts as soon as there are 5 registrations (Intro and Beginner levels) or 3 (Intermediate and Advanced levels).</p></details>
+      <details><summary>How long before I see progress?</summary><p>It depends on several things: your starting level, how regularly you practise, how much time you spend studying on your own on top of the course, and how often you get to speak outside class (family, friends, work, travel). In general, you feel more at ease speaking after a few weeks if you practise regularly.</p></details>
+      <details><summary>What can I do between classes to progress faster?</summary><p>Little, but often: 15 to 20 minutes a day beats one long session a week. Listen to music, podcasts or series in the language, and speak whenever you get the chance. Monicasa’s workshops, dinners and cultural activities are made for this too: practising while having fun.</p></details>
+      <details><summary>I’m shy: will I dare to speak?</summary><p>That’s very common, and it’s exactly why our groups have a maximum of 10 people and a friendly, trusting atmosphere. You start speaking from the first class, using real-life situations, at your own pace.</p></details>
+      <details><summary>When do the next groups start?</summary><p>The first groups start the week of January 11, 2027 (Monday to Thursday for Spanish), in the evening, from 7 to 9:30 p.m., once a week for 10 weeks. A new group then starts every two weeks, beginning January 25. All the dates are in the <a href="upcoming-groups.html">schedule</a>.</p></details>
+      <details><summary>How do I pay?</summary><p>By Interac e-transfer, after you receive your invoice by email. The details are given when you register.</p></details>
+      <details><summary>What if I need to cancel?</summary><p>If you cancel before the first class, you get a full refund. All the details are in our <a href="terms.html">terms of enrolment</a>.</p></details>
+    </div>
+  </div>
+</section>
+<section class="block soft-gray" id="nous-trouver">
+  <div class="wrap split-map">
+    <div>
+      <p class="eyebrow">Find us</p>
+      <h2>Where to find us</h2>
+      <p class="addr"><b>Monicasa, maison des langues</b><br>1700, boul. Saint-Joseph Est, unit 7<br>Montréal (Québec) H2J&nbsp;1M9</p>
+      <p class="addr-note">Classes in person or online.</p>
+      <p class="addr"><a href="tel:+14388126767">438 812-6767</a></p>
+      <div class="ctas" style="margin-top:20px"><a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&amp;query=1700+boulevard+Saint-Joseph+Est+Montr%C3%A9al+H2J+1M9" target="_blank" rel="noopener">Open in Google Maps</a><a class="btn btn-ghost" href="#commencer">Write to us</a></div>
+    </div>
+    <figure class="mapfig"><div class="mapbox" style="--px:46.8%;--py:56.8%"><img class="mapimg" src="../img/mapa-local.jpg" alt="Neighbourhood map: Monicasa is at 1700 Saint-Joseph Boulevard East, at the corner of Papineau Avenue" width="660" height="500" loading="lazy"><img class="mappin" src="../img/m3d-blue.svg" alt="" width="46" height="52"><span class="maplbl">Monicasa</span><span class="mapst" style="left:36%;top:80%">Saint-Joseph Blvd East</span><span class="mapst" style="left:82%;top:82%">Papineau Ave</span></div><button type="button" class="mapzoom" id="mapZoom">⤢ Enlarge the map</button><figcaption>Map: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a></figcaption></figure>
   </div>
 </section>
 </main>
-<footer>
+<footer class="lightfoot">
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <a class="brand" href="./" aria-label="Monicasa — home"><img class="logo" src="../img/logo-tagline-inverse.svg" alt="" width="229" height="56"></a>
-        <p class="motto">Learn. Meet. Speak.</p>
+        <a class="brand" href="./" aria-label="Monicasa — home"><img class="logo" src="../img/logo-tagline.svg" alt="" width="229" height="56"></a>
+        <p class="motto">Come talk. Make yourself at home.</p>
       </div>
       <div>
         <h4>Classes in Montreal</h4>
-        <ul><li><a href="spanish-classes-montreal.html">Spanish classes</a></li><li><a href="english-classes-montreal.html">English classes</a></li><li><a href="french-classes-montreal.html">French classes</a></li><li><a href="kids-language-classes-montreal.html">Classes for kids</a></li><li><a href="spanish-teacher-training-ele.html">Spanish teacher training (ELE)</a></li><li><a href="level-test.html">My level</a></li><li><a href="upcoming-groups.html">Calendar</a></li></ul>
+        <ul><li><a href="spanish-classes-montreal.html">Spanish course</a></li><li><a href="english-classes-montreal.html">English course</a></li><li><a href="french-classes-montreal.html">French course</a></li><li><a href="kids-language-classes-montreal.html">Kids’ course</a></li><li><a href="spanish-teacher-training-ele.html">Spanish teacher training (ELE)</a></li><li><a href="level-test.html">My level</a></li><li><a href="upcoming-groups.html">Schedule</a></li></ul>
       </div>
       <div>
         <h4>Monicasa</h4>
-        <ul><li><a href="cultural-outings-montreal.html">Moments</a></li><li><a href="testimonials.html">Members and testimonials</a></li><li><a href="about.html">Our house</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=1700+boulevard+Saint-Joseph+Est+Montr%C3%A9al+H2J+1M9" target="_blank" rel="noopener">1700 Saint-Joseph Blvd. East, Unit 7<br>Montreal, Quebec H2J&nbsp;1M9</a></li><li>+1 438 812 6767</li></ul>
+        <ul><li><a href="cultural-outings-montreal.html">Activities</a></li><li><a href="testimonials.html">Members and testimonials</a></li><li><a href="blog.html">Blog</a></li><li><a href="about.html">Our house</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=1700+boulevard+Saint-Joseph+Est+Montr%C3%A9al+H2J+1M9" target="_blank" rel="noopener">1700, boul. Saint-Joseph Est, unit 7<br>Montréal (Québec) H2J&nbsp;1M9</a></li><li>438 812-6767</li></ul>
       </div>
     </div>
-    <div class="legal"><span>© 2026 Monicasa, maison des langues</span><span><a href="privacy-policy.html">Privacy policy</a> · <a href="terms.html">Terms</a> · <button type="button" class="linkbtn" id="manage-cookies">Cookie settings</button></span></div>
+    <div class="legal"><span>© 2026 Monicasa, maison des langues</span><span><a href="privacy-policy.html">Privacy policy</a> · <a href="terms.html">Terms of enrolment</a> · <button type="button" class="linkbtn" id="manage-cookies">Manage cookies</button></span></div>
   </div>
 </footer>
-<a href="https://wa.me/14388126767?text=Hello%20Monicasa%21%20I%27d%20like%20some%20information%20about%20your%20classes." target="_blank" rel="noopener" class="js-wa wa-float" aria-label="Message Monicasa on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z" fill="currentColor"/></svg><span>WhatsApp</span></a>
+<div class="hi" id="hi">
+  <div class="hi-card" id="hiCard" role="dialog" aria-label="Welcome message from Monica" hidden>
+    <img class="hi-face" src="../img/monica-portrait.jpg" alt="" width="44" height="44">
+    <button class="hi-x" id="hiClose" type="button" aria-label="Close">&times;</button>
+    <p class="hi-msg">Hello, welcome to Monicasa! Any questions? Write to us.</p>
+    <a class="hi-link js-wa" href="https://wa.me/14388126767?text=Hello%20Monicasa%21%20I%27d%20like%20some%20information%20about%20your%20classes." target="_blank" rel="noopener">Write on WhatsApp</a>
+  </div>
+  <button class="hi-btn" id="hiBtn" type="button" aria-expanded="false" aria-controls="hiCard" aria-label="A question? Write to Monica"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h11a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H9l-4 3v-3H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M16 9h4a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1h-1v3l-4-3h-4a1 1 0 0 1-1-1v-1"/></svg></button>
+</div>
 <div class="cookie" id="cookie" role="region" aria-label="Analytics cookies" hidden>
-  <p><b>Analytics cookies</b><br>With your permission, we use Google Analytics to see which pages are visited and improve the site. Nothing is turned on until you accept. <a href="privacy-policy.html#cookies">Learn more</a></p>
+  <p><b>Analytics cookies</b>With your permission, we use Google Analytics to see which pages are visited and improve the site. Nothing is turned on until you accept. <a href="privacy-policy.html#temoins">Learn more</a></p>
   <div class="cookie-btns"><button type="button" class="btn btn-ghost" data-consent="denied">Decline</button><button type="button" class="btn btn-primary" data-consent="granted">Accept</button></div>
 </div>
 <script>(function(){var s=document.getElementById('splash');if(!s||!document.documentElement.classList.contains('splash')){if(s)s.remove();return}
@@ -163,6 +512,20 @@ var logo=s.querySelector('.sp-logo');
 setTimeout(function(){var L=[].slice.call(document.querySelectorAll('header.site .brand .logo')).filter(function(e){return e.getBoundingClientRect().width>0})[0];if(!L){end();return}var q=L.getBoundingClientRect(),r=logo.getBoundingClientRect(),iw=q.height*0.876,t={left:q.left,top:q.top,width:iw,height:q.height*0.99};
 s.style.setProperty('--s',t.width/r.width);s.style.setProperty('--dx',(t.left+t.width/2-(r.left+r.width/2))+'px');s.style.setProperty('--dy',(t.top+t.height/2-(r.top+r.height/2))+'px');
 s.classList.add('go');setTimeout(end,900)},1400);setTimeout(end,4500)})();</script>
-<script src="../site.js"></script>
+<script>{
+const card=document.getElementById('hiCard'),btn=document.getElementById('hiBtn'),x=document.getElementById('hiClose'),ck=document.getElementById('cookie');
+const show=v=>{card.hidden=!v;btn.setAttribute('aria-expanded',String(v));};
+let closed=false,timer=null;try{closed=sessionStorage.getItem('hiClosed')==='1'}catch(e){}
+const plan=()=>{clearTimeout(timer);if(closed)return;if(scrollY<innerHeight*.6)return;if(ck&&!ck.hidden){show(false);return}timer=setTimeout(()=>{if(card.hidden&&!closed)show(true)},2500)};
+btn.addEventListener('click',()=>show(card.hidden));
+x.addEventListener('click',()=>{closed=true;show(false);try{sessionStorage.setItem('hiClosed','1')}catch(e){}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!card.hidden)show(false)});
+if(ck)new MutationObserver(plan).observe(ck,{attributes:true,attributeFilter:['hidden']});
+setTimeout(plan,600);addEventListener('scroll',function f(){if(scrollY>=innerHeight*.6){removeEventListener('scroll',f);plan()}},{passive:true});
+}</script>
+<script src="../site.js?v=1218"></script>
+<dialog class="mapdlg" id="mapDlg"><button type="button" class="mapdlg-x" aria-label="Close">×</button><div class="mapbox big" style="--px:48.1%;--py:54.6%"><img class="mapimg" src="../img/mapa-local-grande.jpg" alt="Large map: Monicasa at 1700 Saint-Joseph Boulevard East, at the corner of Papineau Avenue" width="1100" height="740"><img class="mappin" src="../img/m3d-blue.svg" alt="" width="60" height="68"><span class="maplbl">Monicasa · unit 7</span><span class="mapst" style="left:40%;top:78%">Saint-Joseph Blvd East</span><span class="mapst" style="left:79%;top:77%">Papineau Ave</span></div><p class="mapdlg-foot"><span>Map: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a></span></p></dialog>
+<script>(function(){var d=document.getElementById('mapDlg'),b=document.getElementById('mapZoom');if(!d||!b)return;function o(){if(d.showModal)d.showModal();else d.setAttribute('open','')}b.addEventListener('click',o);var m=document.querySelector('.mapfig .mapbox');if(m){m.style.cursor='zoom-in';m.addEventListener('click',o)}d.querySelector('.mapdlg-x').addEventListener('click',function(){d.close()});d.addEventListener('click',function(e){if(e.target===d)d.close()})})();</script>
+<script>(function(){var c=[].slice.call(document.querySelectorAll('article.event[data-date]'));if(!c.length)return;var t=new Date(),d=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2),n=null;for(var i=0;i<c.length;i++){if(c[i].getAttribute('data-date')>=d){n=c[i];break;}}if(!n)return;c.forEach(function(a){a.style.display=a===n?'':'none';});var e=n.querySelector('.eyebrow');if(e&&n.getAttribute('data-next'))e.textContent=n.getAttribute('data-next');})();</script>
 </body>
 </html>
