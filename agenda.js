@@ -78,8 +78,8 @@
 
   function isPast(r) { return r.end && r.end < today0; }
   function occurs(r, day) {
-    if (!r.start || day < r.start || day > r.end) return false;
-    return r.weekly ? day.getDay() === r.start.getDay() : +day === +r.start;
+    // el calendario marca solo el dia de inicio de cada curso o actividad
+    return !!r.start && +day === +r.start;
   }
   var LQ = { espagnol: "es", anglais: "en", francais: "fr" };
   function withLang(url, r) { return LQ[r.cat] && url && url.indexOf("langue=") < 0 ? url + (url.indexOf("?") < 0 ? "?" : "&") + "langue=" + LQ[r.cat] : url; }
