@@ -6,12 +6,6 @@
   <xhtml:link rel="alternate" hreflang="es" href="https://monicasa.ca/es/acerca-de.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://monicasa.ca/a-propos.html"/>
  </url>
- <url><loc>https://monicasa.ca/blogue-choisir-cours-espagnol-montreal.html</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority>
- </url>
- <url><loc>https://monicasa.ca/blogue-espagnol-espagne-ou-amerique-latine.html</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority>
- </url>
- <url><loc>https://monicasa.ca/blogue.html</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority>
- </url>
  <url><loc>https://monicasa.ca/conditions.html</loc><lastmod>2026-12-17</lastmod><priority>0.3</priority>
   <xhtml:link rel="alternate" hreflang="fr-CA" href="https://monicasa.ca/conditions.html"/>
   <xhtml:link rel="alternate" hreflang="en-CA" href="https://monicasa.ca/en/terms.html"/>
@@ -275,5 +269,59 @@
   <xhtml:link rel="alternate" hreflang="en-CA" href="https://monicasa.ca/en/course-enrollment.html"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://monicasa.ca/es/inscripcion-cursos.html"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://monicasa.ca/inscription-cours.html"/>
+ </url>
+ <url><loc>https://monicasa.ca/blogue.html</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority>
+  <xhtml:link rel="alternate" hreflang="fr-CA" href="https://monicasa.ca/blogue.html"/>
+  <xhtml:link rel="alternate" hreflang="en-CA" href="https://monicasa.ca/en/blog.html"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://monicasa.ca/es/blog.html"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://monicasa.ca/blogue.html"/>
+ </url>
+ <url><loc>https://monicasa.ca/en/blog.html</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority>
+  <xhtml:link rel="alternate" hreflang="fr-CA" href="https://monicasa.ca/blogue.html"/>
+  <xhtml:link rel="alternate" hreflang="en-CA" href="https://monicasa.ca/en/blog.html"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://monicasa.ca/es/blog.html"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://monicasa.ca/blogue.html"/>
+ </url>
+ <url><loc>https://monicasa.ca/es/blog.html</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority>
+  <xhtml:link rel="alternate" hreflang="fr-CA" href="https://monicasa.ca/blogue.html"/>
+  <xhtml:link rel="alternate" hreflang="en-CA" href="https://monicasa.ca/en/blog.html"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://monicasa.ca/es/blog.html"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://monicasa.ca/blogue.html"/>
+ </url>
+ <url><loc>https://monicasa.ca/blogue-choisir-cours-espagnol-montreal.html</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority>
+  <xhtml:link rel="alternate" hreflang="fr-CA" href="https://monicasa.ca/blogue-choisir-cours-espagnol-montreal.html"/>
+  <xhtml:link rel="alternate" hreflang="en-CA" href="https://monicasa.ca/en/how-to-choose-spanish-course-montreal.html"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://monicasa.ca/es/como-elegir-curso-de-espanol-montreal.html"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://monicasa.ca/blogue-choisir-cours-espagnol-montreal.html"/>
+ </url>
+ <url><loc>https://monicasa.ca/en/how-to-choose-spanish-course-montreal.html</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority>
+  <xhtml:link rel="alternate" hreflang="fr-CA" href="https://monicasa.ca/blogue-choisir-cours-espagnol-montreal.html"/>
+  <xhtml:link rel="alternate" hreflang="en-CA" href="https://monicasa.ca/en/how-to-choose-spanish-course-montreal.html"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://monicasa.ca/es/como-elegir-curso-de-espanol-montreal.html"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://monicasa.ca/blogue-choisir-cours-espagnol-montreal.html"/>
+ </url>
+ <url><loc>https://monicasa.ca/es/como-elegir-curso-de-espanol-montreal.html</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority>
+  <xhtml:link rel="alternate" hreflang="fr-CA" href="https://monicasa.ca/blogue-choisir-cours-espagnol-montreal.html"/>
+  <xhtml:link rel="alternate" hreflang="en-CA" href="https://monicasa.ca/en/how-to-choose-spanish-course-montreal.html"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://monicasa.ca/es/como-elegir-curso-de-espanol-montreal.html"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://monicasa.ca/blogue-choisir-cours-espagnol-montreal.html"/>
+ </url>
+ <url><loc>https://monicasa.ca/blogue-espagnol-espagne-ou-amerique-latine.html</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority>
+  <xhtml:link rel="alternate" hreflang="fr-CA" href="https://monicasa.ca/blogue-espagnol-espagne-ou-amerique-latine.html"/>
+  <xhtml:link rel="alternate" hreflang="en-CA" href="https://monicasa.ca/en/spanish-spain-or-latin-america.html"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://monicasa.ca/es/espanol-de-espana-o-america-latina.html"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://monicasa.ca/blogue-espagnol-espagne-ou-amerique-latine.html"/>
+ </url>
+ <url><loc>https://monicasa.ca/en/spanish-spain-or-latin-america.html</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority>
+  <xhtml:link rel="alternate" hreflang="fr-CA" href="https://monicasa.ca/blogue-espagnol-espagne-ou-amerique-latine.html"/>
+  <xhtml:link rel="alternate" hreflang="en-CA" href="https://monicasa.ca/en/spanish-spain-or-latin-america.html"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://monicasa.ca/es/espanol-de-espana-o-america-latina.html"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://monicasa.ca/blogue-espagnol-espagne-ou-amerique-latine.html"/>
+ </url>
+ <url><loc>https://monicasa.ca/es/espanol-de-espana-o-america-latina.html</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority>
+  <xhtml:link rel="alternate" hreflang="fr-CA" href="https://monicasa.ca/blogue-espagnol-espagne-ou-amerique-latine.html"/>
+  <xhtml:link rel="alternate" hreflang="en-CA" href="https://monicasa.ca/en/spanish-spain-or-latin-america.html"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://monicasa.ca/es/espanol-de-espana-o-america-latina.html"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://monicasa.ca/blogue-espagnol-espagne-ou-amerique-latine.html"/>
  </url>
 </urlset>
