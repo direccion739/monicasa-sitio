@@ -37,6 +37,7 @@ h1{margin:0 0 16px;font-size:clamp(1.8rem,5vw,2.5rem);line-height:1.15;font-weig
 .field input{font:inherit;font-size:1rem;color:var(--ink);background:var(--paper);border:1px solid var(--g25);border-radius:12px;padding:12px 14px;width:100%}
 .field input:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px var(--blue-soft)}
 .hint{font-size:.84rem;color:var(--g70);margin:0}
+.again{margin:20px 0 0;font-size:.95rem}.again a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .btn{font:inherit;font-weight:600;font-size:1rem;color:var(--ink);background:var(--blue);border:0;border-radius:999px;padding:14px 32px;cursor:pointer;transition:background .15s}
 .btn:hover{background:var(--blue-hover)}
 .btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
@@ -185,7 +186,17 @@ form.addEventListener('submit',function(ev){
 /* Ouverture depuis le code QR : ?ref=CPL-CERT-ELE-002-P07-09-2026 → résultat affiché directement. */
 try{
   var p=new URLSearchParams(window.location.search).get('ref');
-  if(p){qEl.value=p.trim().slice(0,120);check(qEl.value);}
+  if(p){
+    qEl.value=p.trim().slice(0,120);
+    form.style.display='none';
+    check(qEl.value).then(function(){
+      var wrap=el('p','again');
+      var l=el('a',null,'Vérifier un autre certificat');
+      l.href='/verification';
+      wrap.appendChild(l);
+      out.parentNode.appendChild(wrap);
+    });
+  }
 }catch(e){}
 })();
 </script>
