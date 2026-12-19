@@ -1,8 +1,5 @@
 ---
 deployment:
   tasks:
-    - export TESTPATH=/home/monicasa/prueba.monicasa.ca/
     - export LIVEPATH=/home/monicasa/public_html/
-    - /bin/cp -R *.html *.js *.css *.xml *.txt en es img verification $TESTPATH
     - /bin/cp -R real/. $LIVEPATH
-    - "printf 'User-agent: *\\nDisallow: /\\n' > $TESTPATH/robots.txt"
