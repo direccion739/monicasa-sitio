@@ -79,8 +79,10 @@
   /* ===== Suivi des contacts (seulement si accepté) ===== */
   document.addEventListener('click',function(e){
     var a=e.target.closest('a');if(!a)return;
-    if(a.classList.contains('js-wa')){track('contact_whatsapp',{link_location:location.pathname});}
-    else if((a.getAttribute('href')||'').indexOf('tel:')===0){track('contact_phone',{link_location:location.pathname});}
+    var h=a.getAttribute('href')||'';
+    if(a.classList.contains('js-wa')||h.indexOf('wa.me/')>-1){track('contact_whatsapp',{link_location:location.pathname});}
+    else if(h.indexOf('tel:')===0){track('contact_phone',{link_location:location.pathname});}
+    else if(h.indexOf('mailto:')===0){track('contact_email',{link_location:location.pathname});}
   });
 
   /* ===== Copier ===== */
