@@ -61,14 +61,17 @@
 #sesion{scroll-margin-top:100px;padding-top:0}
 #sesion[hidden]{display:none}
 .ses-box{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:center;background:#E8F8FC;border:2px solid #00BAE1;border-radius:24px;padding:40px}
-.ses-box h2{margin:10px 0 14px}
+.ses-box .ses-tit{margin:0 0 10px;font-size:clamp(32px,3.8vw,46px);line-height:1.12;color:#00809E}
+.ses-box .ses-date{margin:0 0 14px;font-size:clamp(21px,2.2vw,27px);font-weight:600;line-height:1.3}
+.ses-note{margin:18px 0 0;font-size:15px}
+.ses-note a{font-weight:600;color:inherit}
 .ses-box .cf{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .ses-wa{display:inline-block;margin-top:14px;font-weight:500;color:inherit}
 @media(max-width:860px){.ses-box{grid-template-columns:1fr;gap:24px;padding:24px}.ses-box .cf{grid-template-columns:1fr}}
 </style>
   <div class="wrap"><div class="ses-box">
-    <div><p class="eyebrow">Free information session</p><h2>Wednesday, January 6, 6 to 7 p.m.</h2><p class="body">Discover the training, see our space and ask your questions. At Monicasa, 1700 Saint-Joseph Blvd. East, unit 7.</p>
-      <a class="ses-wa js-wa" href="https://wa.me/14388126767?text=Hello%20Monicasa%21%20I%20have%20a%20question%20about%20the%20January%206%20information%20session." target="_blank" rel="noopener">Questions? Message us on WhatsApp</a></div>
+    <div><h2 class="ses-tit">Free information session</h2><p class="ses-date">Wednesday, January 6, 6 to 7 p.m.</p><p class="body">Discover the training, see our space and ask your questions. At Monicasa, 1700 Saint-Joseph Blvd. East, unit 7.</p>
+      <a class="ses-wa js-wa" href="https://wa.me/14388126767?text=Hello%20Monicasa%21%20I%20have%20a%20question%20about%20the%20January%206%20information%20session." target="_blank" rel="noopener">Questions? Message us on WhatsApp</a><p class="ses-note">This is not the course registration. <a href="course-enrollment.html?langue=ele">I want to register now</a></p></div>
     <form class="cf" id="ses-form" novalidate data-lang="en">
       <label class="full">First and last name<input name="name" type="text" autocomplete="name" maxlength="80" required></label>
       <label>Email<input name="email" type="email" autocomplete="email" maxlength="120" required></label>

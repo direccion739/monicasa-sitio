@@ -28,6 +28,15 @@ var q=new URLSearchParams(location.search), l=q.get('langue')||({espagnol:'es',s
 if(l){var sl=$('c-langue'); for(var i=0;i<sl.options.length;i++){if(sl.options[i].value===l){sl.selectedIndex=i;break;}}}
 if(n){var sn=$('c-niveau'); for(var j=0;j<sn.options.length;j++){if(sn.options[j].value===n){sn.selectedIndex=j;break;}}}
 }catch(e){}
+// Formación ELE: sin nivel ni modalidad (es presencial y tiene fecha fija)
+var isEle=function(){return $('c-langue').value==='ele';};
+function eleView(){
+$('ele-info').hidden=!isEle();
+['c-niveau','c-format','c-grp'].forEach(function(id){var w=$(id).closest('label')||$(id).parentNode;w.style.display=isEle()?'none':'';});
+}
+$('c-langue').addEventListener('change',eleView);
+form.addEventListener('reset',function(){setTimeout(eleView,0);});
+eleView();
 form.addEventListener('submit',function(e){
 e.preventDefault();
 var nom=$('c-nom').value.trim(), mail=$('c-mail').value.trim(), tel=$('c-tel').value.trim();
@@ -38,6 +47,7 @@ if(!$('c-ok').checked){say(M.noOk);return;}
 say(M.sending);
 var btn=form.querySelector('button[type=submit]'); if(btn) btn.disabled=true;
 function lines(){
+if(isEle())return [M.lg+opt($('c-langue')).text];
 var L=[M.lg+opt($('c-langue')).text,M.nv+opt($('c-niveau')).text,M.fm+opt($('c-format')).text];
 if($('c-grp').value.trim())L.push(M.gp+$('c-grp').value.trim());
 return L;
@@ -55,7 +65,7 @@ if(!mail||!FORM_URL){fallback();return;}
 var d=new URLSearchParams();
 d.append('name',nom);d.append('email',mail);d.append('phone',tel);
 d.append('course',$('c-langue').value);
-d.append('format',FMT[$('c-format').value]||'unsure');
+d.append('format',isEle()?'group':(FMT[$('c-format').value]||'unsure'));
 d.append('experience','unsure');
 d.append('lang',lang);
 d.append('website','');
