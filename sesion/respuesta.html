@@ -16,9 +16,9 @@
 (function () {
   var API = 'https://script.google.com/macros/s/AKfycbwNcN-zqpN7XQiLKmoBUPY-cOuPeyto3lItktLfCITKUbDj8EpthNZvRIFDGXAELpLEDQ/exec';
   var T = {
-    es: { yes: 'Confirmar mi asistencia', no: 'Anular mi asistencia', qy: '¿Confirmas que vienes el 6 de enero a las 18 h?', qn: '¿Quieres anular tu asistencia del 6 de enero?', err: 'No se pudo registrar tu respuesta. Escríbenos por WhatsApp al +1 438 812-6767.' },
-    fr: { yes: 'Confirmer ma présence', no: 'Annuler ma présence', qy: 'Confirmes-tu ta présence le 6 janvier à 18 h ?', qn: 'Veux-tu annuler ta présence du 6 janvier ?', err: 'Ta réponse n’a pas pu être enregistrée. Écris-nous sur WhatsApp au +1 438 812-6767.' },
-    en: { yes: 'Confirm my attendance', no: 'Cancel my attendance', qy: 'Are you coming on January 6 at 6 p.m.?', qn: 'Do you want to cancel your attendance on January 6?', err: 'Your answer could not be saved. Message us on WhatsApp at +1 438 812-6767.' }
+    es: { yes: 'Confirmar mi asistencia', no: 'Anular mi asistencia', qy: '¿Confirmas que vienes el 7 de enero a las 18 h?', qn: '¿Quieres anular tu asistencia del 7 de enero?', err: 'No se pudo registrar tu respuesta. Escríbenos por WhatsApp al +1 438 812-6767.' },
+    fr: { yes: 'Confirmer ma présence', no: 'Annuler ma présence', qy: 'Confirmes-tu ta présence le 7 janvier à 18 h ?', qn: 'Veux-tu annuler ta présence du 7 janvier ?', err: 'Ta réponse n’a pas pu être enregistrée. Écris-nous sur WhatsApp au +1 438 812-6767.' },
+    en: { yes: 'Confirm my attendance', no: 'Cancel my attendance', qy: 'Are you coming on January 7 at 6 p.m.?', qn: 'Do you want to cancel your attendance on January 7?', err: 'Your answer could not be saved. Message us on WhatsApp at +1 438 812-6767.' }
   };
   var q = new URLSearchParams(location.search), l = T[q.get('l')] ? q.get('l') : 'es', t = T[l];
   var token = q.get('t'), r = q.get('r') === 'si' ? 'si' : 'no';
