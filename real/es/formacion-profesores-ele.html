@@ -56,6 +56,30 @@
     <img class="phero-img" src="../img/ele-alumnas-2.jpg?v=1217" alt="Participantes de la formación de profesores de español (ELE) de Monicasa" width="1000" height="1000">
   </div>
 </section>
+<section class="block tight" id="sesion">
+<style>
+#sesion{scroll-margin-top:100px;padding-top:0}
+#sesion[hidden]{display:none}
+.ses-box{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:center;background:#E8F8FC;border:2px solid #00BAE1;border-radius:24px;padding:40px}
+.ses-box h2{margin:10px 0 14px}
+.ses-box .cf{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ses-wa{display:inline-block;margin-top:14px;font-weight:500;color:inherit}
+@media(max-width:860px){.ses-box{grid-template-columns:1fr;gap:24px;padding:24px}.ses-box .cf{grid-template-columns:1fr}}
+</style>
+  <div class="wrap"><div class="ses-box">
+    <div><p class="eyebrow">Sesión informativa gratuita</p><h2>Miércoles 6 de enero, de 18 h a 19 h</h2><p class="body">Conoce la formación y el local, y resuelve tus dudas. En Monicasa, 1700, boul. Saint-Joseph Est, local 7.</p>
+      <a class="ses-wa js-wa" href="https://wa.me/14388126767?text=%C2%A1Hola%2C%20Monicasa%21%20Tengo%20una%20pregunta%20sobre%20la%20sesi%C3%B3n%20informativa%20del%206%20de%20enero." target="_blank" rel="noopener">¿Dudas? Escríbenos por WhatsApp</a></div>
+    <form class="cf" id="ses-form" novalidate data-lang="es">
+      <label class="full">Nombre y apellido<input name="name" type="text" autocomplete="name" maxlength="80" required></label>
+      <label>Correo<input name="email" type="email" autocomplete="email" maxlength="120" required></label>
+      <label>Teléfono (opcional)<input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+      <div class="hp" aria-hidden="true"><label>Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+      <label class="check full"><input name="ok" type="checkbox" required><span>Acepto que estos datos se envíen a Monicasa para organizar la sesión, conforme a su <a href="politica-de-privacidad.html">política de privacidad</a>.</span></label>
+      <div class="full"><button class="btn btn-primary" type="submit">Confirmar mi asistencia</button></div>
+      <p class="msg full" role="status" hidden></p>
+    </form>
+  </div></div>
+</section>
 <section class="block cp-facts" id="en-bref">
   <div class="wrap split cp-split">
     <div>
@@ -183,5 +207,6 @@
   <div class="cookie-btns"><button type="button" class="btn btn-ghost" data-consent="denied">Rechazar</button><button type="button" class="btn btn-primary" data-consent="granted">Aceptar</button></div>
 </div>
 <script src="../site.js?v=1218"></script>
+<script src="../sesion.js?v=1"></script>
 </body>
 </html>

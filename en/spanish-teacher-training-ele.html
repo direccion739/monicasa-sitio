@@ -52,6 +52,30 @@
     <img class="phero-img" src="../img/ele-alumnas-2.jpg?v=1217" alt="Participants of the Monicasa Spanish teacher training (ELE)" width="1000" height="1000">
   </div>
 </section>
+<section class="block tight" id="sesion">
+<style>
+#sesion{scroll-margin-top:100px;padding-top:0}
+#sesion[hidden]{display:none}
+.ses-box{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:center;background:#E8F8FC;border:2px solid #00BAE1;border-radius:24px;padding:40px}
+.ses-box h2{margin:10px 0 14px}
+.ses-box .cf{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ses-wa{display:inline-block;margin-top:14px;font-weight:500;color:inherit}
+@media(max-width:860px){.ses-box{grid-template-columns:1fr;gap:24px;padding:24px}.ses-box .cf{grid-template-columns:1fr}}
+</style>
+  <div class="wrap"><div class="ses-box">
+    <div><p class="eyebrow">Free information session</p><h2>Wednesday, January 6, 6 to 7 p.m.</h2><p class="body">Discover the training, see our space and ask your questions. At Monicasa, 1700 Saint-Joseph Blvd. East, unit 7.</p>
+      <a class="ses-wa js-wa" href="https://wa.me/14388126767?text=Hello%20Monicasa%21%20I%20have%20a%20question%20about%20the%20January%206%20information%20session." target="_blank" rel="noopener">Questions? Message us on WhatsApp</a></div>
+    <form class="cf" id="ses-form" novalidate data-lang="en">
+      <label class="full">First and last name<input name="name" type="text" autocomplete="name" maxlength="80" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" maxlength="120" required></label>
+      <label>Phone (optional)<input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+      <div class="hp" aria-hidden="true"><label>Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+      <label class="check full"><input name="ok" type="checkbox" required><span>I agree that these details be sent to Monicasa to organize the session, as described in its <a href="privacy-policy.html">privacy policy</a>.</span></label>
+      <div class="full"><button class="btn btn-primary" type="submit">Confirm my attendance</button></div>
+      <p class="msg full" role="status" hidden></p>
+    </form>
+  </div></div>
+</section>
 <section class="block cp-facts" id="en-bref">
   <div class="wrap split cp-split">
     <div>
@@ -179,5 +203,6 @@
   <div class="cookie-btns"><button type="button" class="btn btn-ghost" data-consent="denied">Decline</button><button type="button" class="btn btn-primary" data-consent="granted">Accept</button></div>
 </div>
 <script src="../site.js?v=1218"></script>
+<script src="../sesion.js?v=1"></script>
 </body>
 </html>

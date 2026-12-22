@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Monicasa, maison des langues</title>
+<style>body{font-family:Arial,sans-serif;text-align:center;padding:56px 20px;font-size:19px;color:#222}button{font-size:18px;padding:14px 28px;border:0;border-radius:8px;background:#222;color:#fff;cursor:pointer}button:disabled{opacity:.5}a{color:#222}</style>
+</head>
+<body>
+<h1 style="font-size:24px">Monicasa, maison des langues</h1>
+<p id="m" aria-live="polite"></p>
+<button id="b" type="button" hidden></button>
+<p><a href="https://monicasa.ca/">monicasa.ca</a></p>
+<script>
+(function () {
+  var API = 'https://script.google.com/macros/s/AKfycbwNcN-zqpN7XQiLKmoBUPY-cOuPeyto3lItktLfCITKUbDj8EpthNZvRIFDGXAELpLEDQ/exec';
+  var T = {
+    es: { yes: 'Confirmar mi asistencia', no: 'Anular mi asistencia', qy: '¿Confirmas que vienes el 6 de enero a las 18 h?', qn: '¿Quieres anular tu asistencia del 6 de enero?', err: 'No se pudo registrar tu respuesta. Escríbenos por WhatsApp al +1 438 812-6767.' },
+    fr: { yes: 'Confirmer ma présence', no: 'Annuler ma présence', qy: 'Confirmes-tu ta présence le 6 janvier à 18 h ?', qn: 'Veux-tu annuler ta présence du 6 janvier ?', err: 'Ta réponse n’a pas pu être enregistrée. Écris-nous sur WhatsApp au +1 438 812-6767.' },
+    en: { yes: 'Confirm my attendance', no: 'Cancel my attendance', qy: 'Are you coming on January 6 at 6 p.m.?', qn: 'Do you want to cancel your attendance on January 6?', err: 'Your answer could not be saved. Message us on WhatsApp at +1 438 812-6767.' }
+  };
+  var q = new URLSearchParams(location.search), l = T[q.get('l')] ? q.get('l') : 'es', t = T[l];
+  var token = q.get('t'), r = q.get('r') === 'si' ? 'si' : 'no';
+  var m = document.getElementById('m'), b = document.getElementById('b');
+  document.documentElement.lang = l;
+  if (!token) { m.textContent = t.err; return; }
+  m.textContent = r === 'si' ? t.qy : t.qn;
+  b.textContent = r === 'si' ? t.yes : t.no;
+  b.hidden = false;
+  b.onclick = function () {
+    b.disabled = true;
+    fetch(API, { method: 'POST', credentials: 'omit', body: new URLSearchParams({ t: token, r: r }) })
+      .then(function (x) { return x.json(); })
+      .then(function (d) { if (!d.msg) throw 0; m.textContent = d.msg; b.hidden = true; })
+      .catch(function () { m.textContent = t.err; b.disabled = false; });
+  };
+})();
+</script>
+</body>
+</html>

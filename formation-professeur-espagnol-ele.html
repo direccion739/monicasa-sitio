@@ -51,6 +51,30 @@
     <img class="phero-img" src="img/ele-alumnas-2.jpg?v=1217" alt="Participantes de la formation de professeurs d’espagnol (ELE) de Monicasa" width="1000" height="1000">
   </div>
 </section>
+<section class="block tight" id="sesion">
+<style>
+#sesion{scroll-margin-top:100px;padding-top:0}
+#sesion[hidden]{display:none}
+.ses-box{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:center;background:#E8F8FC;border:2px solid #00BAE1;border-radius:24px;padding:40px}
+.ses-box h2{margin:10px 0 14px}
+.ses-box .cf{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ses-wa{display:inline-block;margin-top:14px;font-weight:500;color:inherit}
+@media(max-width:860px){.ses-box{grid-template-columns:1fr;gap:24px;padding:24px}.ses-box .cf{grid-template-columns:1fr}}
+</style>
+  <div class="wrap"><div class="ses-box">
+    <div><p class="eyebrow">Séance d’information gratuite</p><h2>Mercredi 6 janvier, de 18 h à 19 h</h2><p class="body">Découvre la formation et notre local, et pose tes questions. Chez Monicasa, 1700, boul. Saint-Joseph Est, local 7.</p>
+      <a class="ses-wa js-wa" href="https://wa.me/14388126767?text=Bonjour%20Monicasa%20%21%20J%E2%80%99ai%20une%20question%20sur%20la%20s%C3%A9ance%20d%E2%80%99information%20du%206%20janvier." target="_blank" rel="noopener">Une question ? Écris-nous sur WhatsApp</a></div>
+    <form class="cf" id="ses-form" novalidate data-lang="fr">
+      <label class="full">Prénom et nom<input name="name" type="text" autocomplete="name" maxlength="80" required></label>
+      <label>Courriel<input name="email" type="email" autocomplete="email" maxlength="120" required></label>
+      <label>Téléphone (facultatif)<input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+      <div class="hp" aria-hidden="true"><label>Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+      <label class="check full"><input name="ok" type="checkbox" required><span>J’accepte que ces données soient envoyées à Monicasa pour organiser la séance, selon sa <a href="politique-de-confidentialite.html">politique de confidentialité</a>.</span></label>
+      <div class="full"><button class="btn btn-primary" type="submit">Confirmer ma présence</button></div>
+      <p class="msg full" role="status" hidden></p>
+    </form>
+  </div></div>
+</section>
 <section class="block cp-facts" id="en-bref">
   <div class="wrap split cp-split">
     <div>
@@ -178,5 +202,6 @@
   <div class="cookie-btns"><button type="button" class="btn btn-ghost" data-consent="denied">Refuser</button><button type="button" class="btn btn-primary" data-consent="granted">Accepter</button></div>
 </div>
 <script src="site.js?v=1218"></script>
+<script src="sesion.js?v=1"></script>
 </body>
 </html>
