@@ -1044,7 +1044,13 @@ section.vhero .hz-row .ctas .btn{white-space:nowrap}
 .social svg{width:17px;height:17px;fill:currentColor;display:block}
 .social-top{margin-left:10px;flex:none}
 .social-menu{display:none}
-@media (max-width:1180px){.social-top{display:none}.social-menu{display:flex;margin-top:4px}}
+@media (max-width:1180px){
+  header.site .wrap.bar{flex-wrap:wrap;row-gap:10px}
+  .social-menu{display:none}
+  .social-top{order:-1;flex:0 0 auto;width:calc(100% + 2*var(--gutter));margin:-14px calc(var(--gutter)*-1) 0;padding:5px var(--gutter);justify-content:center;gap:16px;background:var(--mist);border-bottom:1px solid var(--g12)}
+  .social-top a{width:28px;height:28px}
+  .social-top svg{width:14px;height:14px}
+}
 /* iconos de redes dentro del menú del celular: conservar el color de cada marca */
 nav.main .social a{color:var(--c);text-decoration:none}
 nav.main .social a:hover,nav.main .social a:focus-visible{background:var(--c);border-color:var(--c);color:#fff;text-decoration:none}
