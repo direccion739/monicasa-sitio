@@ -1035,3 +1035,12 @@ section.vhero .foto:nth-child(5){animation-delay:-4s}
 @media (max-width:900px){section.vhero .vbg-car{flex:none;height:56.25vw;min-height:0}section.vhero.hero{height:auto;min-height:0}}
 @media (prefers-reduced-motion:reduce){section.vhero .foto{animation:none}section.vhero .foto:first-child{opacity:1}}
 section.vhero .hz-row .ctas .btn{white-space:nowrap}
+
+/* iconos de redes sociales (encabezado) */
+.social{display:flex;align-items:center;gap:8px}
+.social a{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;border:1px solid var(--g25);background:#fff;color:var(--ink);text-decoration:none !important;padding:0 !important;transition:background-color .15s ease,border-color .15s ease,color .15s ease,transform .15s ease}
+.social a:hover,.social a:focus-visible{background:var(--blue);border-color:var(--blue);color:#fff;transform:translateY(-1px)}
+.social svg{width:17px;height:17px;fill:currentColor;display:block}
+.social-top{margin-left:10px;flex:none}
+.social-menu{display:none}
+@media (max-width:1180px){.social-top{display:none}.social-menu{display:flex;margin-top:4px}}
