@@ -1038,8 +1038,9 @@ section.vhero .hz-row .ctas .btn{white-space:nowrap}
 
 /* iconos de redes sociales (encabezado) */
 .social{display:flex;align-items:center;gap:8px}
-.social a{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;border:1px solid var(--g25);background:#fff;color:var(--ink);text-decoration:none !important;padding:0 !important;transition:background-color .15s ease,border-color .15s ease,color .15s ease,transform .15s ease}
-.social a:hover,.social a:focus-visible{background:var(--blue);border-color:var(--blue);color:#fff;transform:translateY(-1px)}
+.social a{--c:var(--ink);display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;border:1px solid var(--g25);background:#fff;color:var(--c);text-decoration:none !important;padding:0 !important;transition:background-color .15s ease,border-color .15s ease,color .15s ease,transform .15s ease}
+.social a[href*="instagram.com"]{--c:#E4405F}.social a[href*="facebook.com"]{--c:#0866FF}.social a[href*="wa.me"]{--c:#25D366}
+.social a:hover,.social a:focus-visible{background:var(--c);border-color:var(--c);color:#fff;transform:translateY(-1px)}
 .social svg{width:17px;height:17px;fill:currentColor;display:block}
 .social-top{margin-left:10px;flex:none}
 .social-menu{display:none}
