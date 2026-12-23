@@ -1045,3 +1045,6 @@ section.vhero .hz-row .ctas .btn{white-space:nowrap}
 .social-top{margin-left:10px;flex:none}
 .social-menu{display:none}
 @media (max-width:1180px){.social-top{display:none}.social-menu{display:flex;margin-top:4px}}
+/* iconos de redes dentro del menú del celular: conservar el color de cada marca */
+nav.main .social a{color:var(--c);text-decoration:none}
+nav.main .social a:hover,nav.main .social a:focus-visible{background:var(--c);border-color:var(--c);color:#fff;text-decoration:none}
