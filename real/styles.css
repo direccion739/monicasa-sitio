@@ -1102,3 +1102,18 @@ nav.main .social a:hover,nav.main .social a:focus-visible{background:var(--c);bo
   header.site .menu-btn{margin:0}
   .langs a,.langs .cur{gap:4px;padding:7px 8px}
 }
+
+/* Celular: encabezado más despejado (solo ≤600 px) */
+@media (max-width:600px){
+  header.site .wrap.bar{row-gap:22px;padding-block:22px 22px}
+  header.site .brand .logo-big{height:46px!important;width:auto!important}
+  header.site .brand .lockup-tag{font-size:.7rem!important;margin-top:4px}
+  header.site .langs{padding:4px;gap:6px}
+  header.site .langs a,header.site .langs .cur{padding:9px 12px;font-size:.8rem;gap:6px}
+  header.site .menu-btn{padding:12px 20px;font-size:.95rem;border-radius:12px}
+  header.site .social-top{margin-bottom:0}
+}
+@media (max-width:350px){
+  header.site .langs a,header.site .langs .cur{padding:8px 8px;gap:4px;font-size:.74rem}
+  header.site .menu-btn{padding:11px 14px;font-size:.88rem}
+}
