@@ -1070,3 +1070,22 @@ nav.main .social a:hover,nav.main .social a:focus-visible{background:var(--c);bo
   .why{gap:22px}
   .faq details,.faq .q{padding-block:18px}
 }
+
+/* Celular: encabezado centrado y portada con más aire (solo ≤600 px) */
+@media (max-width:600px){
+  header.site .wrap.bar{justify-content:center;row-gap:14px;padding-block:14px 16px}
+  header.site .brand{flex:0 0 100%;justify-content:center}
+  header.site .langs{margin:0}
+  header.site .menu-btn{margin:0}
+  section.vhero .vbg-text{padding-block:34px 44px}
+  section.vhero .hero-m{margin-bottom:6px}
+  section.vhero h1.v2{margin-top:18px;line-height:1.25}
+  section.vhero .sub{margin-top:18px;line-height:1.5}
+  section.vhero .hz-row{margin-top:46px;gap:44px;flex-direction:column;align-items:center}
+  section.vhero .promo{padding-block:26px 18px;margin:0 auto}
+  section.vhero .promo-what{line-height:1.6;margin-top:12px}
+  section.vhero .hz-row .ctas{width:100%;justify-content:center;flex-wrap:nowrap;gap:12px}
+  section.vhero .hz-row .ctas .btn{flex:0 1 auto;padding-inline:20px;font-size:.92rem;white-space:nowrap}
+  .eyebrow,.sec-head,.appro2 > div{text-align:center}
+  .btn{margin-inline:auto}
+}
