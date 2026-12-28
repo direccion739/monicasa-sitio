@@ -163,6 +163,108 @@
     {s:9,q:"Su discurso fue tan ___ que nadie entendió qué quería decir.",o:["claro", "ambiguo", "conciso", "directo"],a:1},
     {s:9,q:"Tanto si ___ como si no, el resultado será el mismo.",o:["vienes", "vengas", "vendrás", "vinieras"],a:0},
     {s:9,q:"«Estoy listo» significa que ___.",o:["soy inteligente", "estoy preparado", "soy rápido", "estoy contento"],a:1}];
+  /* Banques adaptatives français et anglais (mêmes 10 étapes que l’espagnol, 5 questions par étape). Brouillon à réviser par Mónica. */
+  var FRQ=[{s:0,q:"Je ___ Marie. Et toi, comment tu t’appelles ?",o:["m’appelle", "t’appelle", "s’appelle", "appelle"],a:0},
+    {s:0,q:"Nous ___ canadiens.",o:["sommes", "êtes", "sont", "est"],a:0},
+    {s:0,q:"Il y a un livre sur ___ table.",o:["la", "le", "les", "un"],a:0},
+    {s:0,q:"Tu ___ du café ?",o:["veux", "veut", "voulez", "voulons"],a:0},
+    {s:0,q:"Elle ___ deux frères.",o:["a", "as", "est", "ont"],a:0},
+    {s:1,q:"Mes amis ___ au restaurant le samedi.",o:["mangent", "mange", "mangeons", "manges"],a:0},
+    {s:1,q:"Je ne parle ___ anglais.",o:["pas", "non", "jamais pas", "aucun"],a:0},
+    {s:1,q:"—Tu as des frères ? —Non, je n’ai pas ___ frères.",o:["de", "des", "d’", "du"],a:0},
+    {s:1,q:"Elle ___ à Montréal depuis deux ans.",o:["habite", "habites", "habitons", "habitent"],a:0},
+    {s:1,q:"J’aime ___ musique classique.",o:["la", "le", "les", "l’"],a:0},
+    {s:2,q:"Ce soir, nous ___ au cinéma.",o:["allons", "allez", "vont", "va"],a:0},
+    {s:2,q:"Il est huit heures : je ___ réveille.",o:["me", "te", "se", "nous"],a:0},
+    {s:2,q:"Voici Julie et ___ frère.",o:["son", "sa", "ses", "leur"],a:0},
+    {s:2,q:"Pour aller à la gare, tu tournes ___ droite.",o:["à", "de", "en", "sur"],a:0},
+    {s:2,q:"Il y a beaucoup ___ monde dans le métro.",o:["de", "du", "des", "le"],a:0},
+    {s:3,q:"Demain, il ___ pleuvoir.",o:["va", "vas", "vont", "allons"],a:0},
+    {s:3,q:"Hier, je ___ à la maison toute la journée.",o:["suis resté", "ai resté", "est resté", "reste"],a:0},
+    {s:3,q:"Elle a acheté ___ pommes au marché.",o:["des", "de la", "du", "un"],a:0},
+    {s:3,q:"Ce film est ___ intéressant que le livre.",o:["plus", "aussi que", "autant", "très"],a:0},
+    {s:3,q:"Tu as vu Paul ? —Oui, je ___ ai vu ce matin.",o:["l’", "lui", "le", "y"],a:0},
+    {s:4,q:"Quand je suis arrivé à la gare, le train ___ déjà parti.",o:["était", "a", "avait été", "est"],a:0},
+    {s:4,q:"Pendant que je ___ la télé, le téléphone a sonné.",o:["regardais", "ai regardé", "regarde", "regarderai"],a:0},
+    {s:4,q:"—Tu vas à la boulangerie ? —Oui, j’___ vais maintenant.",o:["y", "en", "le", "la"],a:0},
+    {s:4,q:"Si tu ___ du temps, viens nous voir.",o:["as", "avais", "auras", "aurais"],a:0},
+    {s:4,q:"La femme ___ habite à côté est médecin.",o:["qui", "que", "dont", "où"],a:0},
+    {s:5,q:"Il faut que tu ___ plus tôt demain.",o:["viennes", "viens", "viendras", "venir"],a:0},
+    {s:5,q:"—Tu as donné les clés à Paul ? —Oui, je les ___ ai données.",o:["lui", "leur", "y", "en"],a:0},
+    {s:5,q:"Le film ___ je t’ai parlé passe ce soir.",o:["dont", "que", "qui", "où"],a:0},
+    {s:5,q:"Je voudrais que vous ___ le dossier avant vendredi.",o:["envoyiez", "envoyez", "enverrez", "envoyer"],a:0},
+    {s:5,q:"—Tu as encore du pain ? —Non, je n’___ ai plus.",o:["en", "y", "le", "lui"],a:0},
+    {s:6,q:"Si j’___ riche, je voyagerais partout.",o:["étais", "suis", "serai", "serais"],a:0},
+    {s:6,q:"Bien qu’il ___ malade, il est venu travailler.",o:["soit", "est", "était", "sera"],a:0},
+    {s:6,q:"J’ai deux sœurs : ___ habite à Paris, l’autre à Lyon.",o:["l’une", "une", "un", "celle"],a:0},
+    {s:6,q:"Je n’ai rien ___ dire.",o:["à", "de", "pour", "que"],a:0},
+    {s:6,q:"Après ___ mangé, nous sommes sortis.",o:["avoir", "être", "avons", "avais"],a:0},
+    {s:7,q:"Si j’avais su, je ne ___ pas venu.",o:["serais", "suis", "étais", "serai"],a:0},
+    {s:7,q:"Je doute qu’il ___ la vérité.",o:["dise", "dit", "dira", "disait"],a:0},
+    {s:7,q:"___ la pluie, nous sommes allés à la plage.",o:["Malgré", "Bien que", "Parce que", "Pendant que"],a:0},
+    {s:7,q:"Le médecin m’a conseillé de ne plus ___ de café.",o:["boire", "bois", "buvant", "bu"],a:0},
+    {s:7,q:"Ce sont les enfants ___ j’ai donné les bonbons.",o:["à qui", "que", "dont", "où"],a:0},
+    {s:8,q:"S’il avait fait beau, nous ___ à la plage.",o:["serions allés", "irions", "allions", "sommes allés"],a:0},
+    {s:8,q:"Il est possible qu’elle ___ en retard.",o:["soit", "est", "sera", "serait"],a:0},
+    {s:8,q:"Tu aurais dû me le dire : j’___ aidé.",o:["aurais", "ai", "avais", "aurai"],a:0},
+    {s:8,q:"Le projet, ___ nous avons discuté hier, a été accepté.",o:["dont", "que", "lequel", "où"],a:0},
+    {s:8,q:"Il a réussi ___ passer son examen malgré le stress.",o:["à", "de", "pour", "en"],a:0},
+    {s:9,q:"Je regrette qu’il ne ___ pas venu hier.",o:["soit", "est", "sera", "a"],a:0},
+    {s:9,q:"Quoi que vous ___, nous vous soutiendrons.",o:["décidiez", "décidez", "déciderez", "décideriez"],a:0},
+    {s:9,q:"À peine ___-il arrivé qu’il a dû repartir.",o:["était", "avait", "a", "soit"],a:0},
+    {s:9,q:"Elle agit comme si rien ne ___ passé.",o:["s’était", "s’est", "se soit", "se serait"],a:0},
+    {s:9,q:"Pourvu qu’il ne ___ pas trop tard !",o:["soit", "est", "sera", "serait"],a:0}];
+  var ENQ=[{s:0,q:"Hello! My name ___ Anna.",o:["is", "are", "am", "be"],a:0},
+    {s:0,q:"We ___ from Canada.",o:["are", "is", "am", "be"],a:0},
+    {s:0,q:"There ___ a book on the table.",o:["is", "are", "am", "have"],a:0},
+    {s:0,q:"She ___ two brothers.",o:["has", "have", "is", "does"],a:0},
+    {s:0,q:"Do you ___ coffee?",o:["want", "wants", "wanting", "to want"],a:0},
+    {s:1,q:"My friends ___ pizza on Fridays.",o:["eat", "eats", "eating", "are eat"],a:0},
+    {s:1,q:"I ___ speak Japanese.",o:["don’t", "doesn’t", "not", "no"],a:0},
+    {s:1,q:"He ___ in a bank.",o:["works", "work", "working", "is work"],a:0},
+    {s:1,q:"How ___ apples do you want?",o:["many", "much", "more", "lot"],a:0},
+    {s:1,q:"Anna lives ___ Montreal.",o:["in", "at", "on", "to"],a:0},
+    {s:2,q:"Right now, I ___ for the bus.",o:["am waiting", "wait", "waits", "waited"],a:0},
+    {s:2,q:"Yesterday we ___ a great movie.",o:["saw", "see", "seen", "have saw"],a:0},
+    {s:2,q:"This is my sister. ___ name is Laura.",o:["Her", "She", "Hers", "Hers’"],a:0},
+    {s:2,q:"There isn’t ___ milk in the fridge.",o:["any", "some", "a", "many"],a:0},
+    {s:2,q:"My car is faster ___ yours.",o:["than", "that", "then", "as"],a:0},
+    {s:3,q:"Tomorrow I ___ visit my grandparents.",o:["am going to", "go to", "did", "was"],a:0},
+    {s:3,q:"When I called, she ___ dinner.",o:["was cooking", "cooks", "has cooked", "cook"],a:0},
+    {s:3,q:"I have lived here ___ 2020.",o:["since", "for", "from", "during"],a:0},
+    {s:3,q:"You ___ wear a seatbelt in the car; it’s the law.",o:["must", "can", "might", "would"],a:0},
+    {s:3,q:"She is the tallest girl ___ the class.",o:["in", "of", "on", "at"],a:0},
+    {s:4,q:"I ___ a lot of coffee since I started this job.",o:["have drunk", "drank", "drink", "was drinking"],a:0},
+    {s:4,q:"If it rains tomorrow, we ___ at home.",o:["will stay", "would stay", "stayed", "have stayed"],a:0},
+    {s:4,q:"The man ___ lives next door is a doctor.",o:["who", "which", "whose", "whom"],a:0},
+    {s:4,q:"I ___ to the gym for three years before I stopped.",o:["had been going", "have been going", "was go", "go"],a:0},
+    {s:4,q:"He is used to ___ up early.",o:["getting", "get", "got", "gets"],a:0},
+    {s:5,q:"I wish I ___ more time to study.",o:["had", "have", "would have", "having"],a:0},
+    {s:5,q:"She suggested ___ to the park.",o:["going", "to go", "go", "went"],a:0},
+    {s:5,q:"By the time we arrived, the movie ___.",o:["had started", "started", "has started", "was starting"],a:0},
+    {s:5,q:"The report ___ by the manager yesterday.",o:["was written", "wrote", "has wrote", "is writing"],a:0},
+    {s:5,q:"I look forward to ___ you next week.",o:["seeing", "see", "saw", "seen"],a:0},
+    {s:6,q:"If I ___ rich, I would travel everywhere.",o:["were", "am", "will be", "would be"],a:0},
+    {s:6,q:"He denied ___ the window.",o:["breaking", "to break", "break", "broke"],a:0},
+    {s:6,q:"I’d rather you ___ smoke here.",o:["didn’t", "don’t", "won’t", "not"],a:0},
+    {s:6,q:"We’ve run ___ of milk; I’ll go buy some.",o:["out", "off", "away", "over"],a:0},
+    {s:6,q:"Despite ___ tired, she kept working.",o:["being", "she was", "to be", "of being"],a:0},
+    {s:7,q:"If I had known, I ___ you.",o:["would have told", "would tell", "told", "had told"],a:0},
+    {s:7,q:"Hardly ___ the house when it started to rain.",o:["had we left", "we had left", "we left", "did we left"],a:0},
+    {s:7,q:"The project, ___ was finished last week, was a success.",o:["which", "who", "whose", "what"],a:0},
+    {s:7,q:"She ___ have forgotten; she never misses a meeting.",o:["can’t", "mustn’t", "needn’t", "shouldn’t"],a:0},
+    {s:7,q:"He insisted ___ paying for dinner.",o:["on", "in", "to", "at"],a:0},
+    {s:8,q:"Had I known about the traffic, I ___ earlier.",o:["would have left", "would leave", "had left", "left"],a:0},
+    {s:8,q:"It’s high time you ___ a decision.",o:["made", "make", "will make", "would make"],a:0},
+    {s:8,q:"She is said ___ the best lawyer in town.",o:["to be", "being", "that is", "to being"],a:0},
+    {s:8,q:"No sooner ___ home than the phone rang.",o:["had he arrived", "he had arrived", "did he arrive", "he arrived"],a:0},
+    {s:8,q:"The company went ___ last year after years of losses.",o:["bankrupt", "bankruptcy", "bankrupted", "broke down"],a:0},
+    {s:9,q:"Were it not for your help, we ___ failed.",o:["would have", "would", "will have", "had"],a:0},
+    {s:9,q:"She ___ have known better than to trust him.",o:["should", "must", "can", "need"],a:0},
+    {s:9,q:"Seldom ___ such a beautiful sunset.",o:["have I seen", "I have seen", "did I saw", "I saw"],a:0},
+    {s:9,q:"He was ___ to admit that he had made a mistake.",o:["reluctant", "reluctantly", "reluctance", "reluct"],a:0},
+    {s:9,q:"I’d just as soon ___ at home as go out tonight.",o:["stay", "to stay", "staying", "stayed"],a:0}];
+  var AQ={es:ESQ,fr:FRQ,en:ENQ};
 
   /* ---------- Textes de l'interface ---------- */
   var T={
@@ -195,7 +297,7 @@
   var lang=null, i=0, answers=[];
 
   root.querySelectorAll('[data-test]').forEach(function(b){
-    b.addEventListener('click',function(){lang=b.getAttribute('data-test');i=0;answers=[];picker.hidden=true;track('level_test_start',{test_language:lang});if(lang==='es')startEs();else renderQ();});
+    b.addEventListener('click',function(){lang=b.getAttribute('data-test');i=0;answers=[];picker.hidden=true;track('level_test_start',{test_language:lang});startEs();});
   });
 
   (function(){var h=(location.hash||'').replace('#','');if(/^(es|en|fr)$/.test(h)){var b=root.querySelector('[data-test="'+h+'"]');if(b)b.click();}})();
@@ -205,7 +307,7 @@
   var ES={s:0,passed:-1,failedAt:99,blk:0,right:0,wrong:0,n:0,ok:0,ask:0};
   function startEs(){
     stage.innerHTML='';stage.hidden=false;
-    stage.appendChild(el('p','lt-q',T.startQ));
+    stage.appendChild(el('p','lt-q',T.startQ.replace(T.names.es,T.names[lang])));
     var opts=el('div','lt-opts');
     [[T.s0,0],[T.s1,2],[T.s2,5]].forEach(function(o){
       var b=el('button','lt-opt',o[0]);b.type='button';
@@ -214,17 +316,17 @@
     });
     stage.appendChild(opts);
   }
-  function blockItems(s){return ESQ.filter(function(x){return x.s===s;});}
+  function blockItems(s){return AQ[lang].filter(function(x){return x.s===s;});}
   function renderEs(){
     var item=blockItems(ES.s)[ES.blk];
     stage.innerHTML='';stage.hidden=false;
     var top=el('div','lt-top');
     top.appendChild(el('span','lt-count',T.q+' '+(ES.ask+1)));
     stage.appendChild(top);
-    var q=el('p','lt-q',item.q);q.setAttribute('lang','es');stage.appendChild(q);
+    var q=el('p','lt-q',item.q);q.setAttribute('lang',lang);stage.appendChild(q);
     var opts=el('div','lt-opts');
     shuffle(item.o.map(function(t,k){return {t:t,k:k};})).forEach(function(o){
-      var b=el('button','lt-opt',o.t);b.type='button';b.setAttribute('lang','es');
+      var b=el('button','lt-opt',o.t);b.type='button';b.setAttribute('lang',lang);
       b.addEventListener('click',function(){answerEs(o.k===item.a);});
       opts.appendChild(b);
     });
